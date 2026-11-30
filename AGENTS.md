@@ -1,75 +1,31 @@
 # AGENTS.md
 
-Guidance for AI agents (and scripts) working in this repository. Human
-contributors should start with [README.md](README.md) / [README_ZH.md](README_ZH.md)
-and [guidelines.md](guidelines.md).
+Guidance for AI agents working in this repository. Human contributors should
+start with [README.md](README.md) / [README_ZH.md](README_ZH.md) and
+[guidelines.md](guidelines.md).
 
-## Task: translating a subtitle
+Task-specific workflows live in `.agents/skills/`:
+- `transcribe-subtitle` — transcribe audio with Whisper, then listen and fix timelines/words
+- `translate-subtitle` — translate English `.srt` to Chinese-only `_ZH.srt`
+- `dub-subtitle` — generate Amazon Polly TTS audio dubs with `scripts/tts_dub.py`
 
-1. Copy the pinned English `.srt` to a `_ZH` sibling (do not edit the EN file
-   except for obvious transcription errors; keep words in `()`).
-2. Translate following [guidelines.md](guidelines.md).
-3. **Look up terminology first** (see below) and use the returned EN→ZH pairs.
-4. Lint and auto-fix: `python3 scripts/subtitle_lint.py --fix <path-to.srt>`
+## Terminology
 
-## Terminology lookup
-
-`scripts/terms_lookup.py` merges two sources and prints the terms that
-actually occur in a subtitle, as a compact EN→ZH cheat sheet:
+`scripts/terms_lookup.py` merges two sources (longest-term-first,
+case-insensitive, word-boundary aware):
 
 - `terms.json` — curated EN→CN terms **not** covered by Paratranz, plus
   project-specific conventions. **Curated wins on conflict.**
-- `terms.paratranz.json` — cached copy of the public Paratranz project 4964
-  glossary (https://paratranz.cn/projects/4964/terms). Slim: only
-  `term` / `translation` / `variants` / `note`, deduplicated.
+- `terms.paratranz.json` — cached copy of Paratranz project 4964
+  (https://paratranz.cn/projects/4964/terms).
 
-Run before translating:
-
-```bash
-python3 scripts/terms_lookup.py <path-to.srt>            # terms in this file
-python3 scripts/terms_lookup.py --offline <path-to.srt>  # cache only, no network
-```
-
-Matching is case-insensitive, longest-term-first, word-boundary aware, and
-includes Paratranz `variants` (aliases). Output notes (`# ...`) are
-translation hints.
-
-### Other modes
-
-```bash
-python3 scripts/terms_lookup.py --refresh <path-to.srt>   # re-download cache, then look up
-python3 scripts/terms_lookup.py --dump                    # full merged glossary (JSON)
-python3 scripts/terms_lookup.py --dump --format tsv       # ...as TSV
-python3 scripts/terms_lookup.py --search assembl          # substring search
-python3 scripts/terms_lookup.py --conflicts               # curated vs Paratranz disagreements
-python3 scripts/terms_lookup.py --migrate-cache           # slim/dedupe an existing cache in place
-python3 scripts/terms_lookup.py --prune-curated           # drop terms.json entries Paratranz already has
-```
-
-### Maintenance
-
-- Refresh the upstream cache periodically with `--refresh` (network needed).
-- After refreshing, `--prune-curated` removes any `terms.json` entry now
-  covered by Paratranz and prints a summary (what was dropped, translation
-  conflicts, and any deliberate overrides kept).
-- To keep a curated term that deliberately overrides Paratranz, add it to the
-  `meta._keep` list in `terms.json`; `--prune-curated` never removes those and
-  prints them under "deliberate overrides kept". This is used for English
-  shortcodes and conventions where the spoken form is the English term
-  (voltage tiers `EV`/`IV`/`ZPM`/..., `SFM`, `overclock`, `right click`).
-- Add new project-specific terms to `terms.json` (curated) — they override
-  Paratranz and are the place for terms Paratranz lacks.
-
-## Subtitle lint
-
-`scripts/subtitle_lint.py` checks `.srt` files against `guidelines.md`.
-Run it after translating; `--fix` auto-corrects fixable style issues
-(trailing punctuation, mid-sentence `，` → space, half-width ? ! ... ( ) →
-full-width, flash-frame gaps).
-
-```bash
-python3 scripts/subtitle_lint.py --fix <path-to.srt>
-```
+Maintenance:
+- Refresh the cache periodically: `python3 scripts/terms_lookup.py --refresh <path-to.srt>`
+- Prune `terms.json` entries now covered by Paratranz: `python3 scripts/terms_lookup.py --prune-curated`
+- To keep a deliberate override (e.g., spoken English shortcodes like voltage
+  tiers `EV`/`IV`/`ZPM`, `SFM`, `overclock`, `right click`), add it to
+  `meta._keep` in `terms.json` so `--prune-curated` preserves it.
+- Add new project-specific terms to `terms.json`.
 
 ## Tests
 
