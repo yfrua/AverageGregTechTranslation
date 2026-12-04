@@ -1,0 +1,1475 @@
+1
+00:00:00,210 --> 00:00:01,670
+Welcome back!
+
+2
+00:00:02,250 --> 00:00:05,490
+Today, since our base is literally falling apart
+
+3
+00:00:05,790 --> 00:00:08,370
+it's finally time to start moving to the personal dimension
+
+4
+00:00:11,280 --> 00:00:16,980
+I'm still playing in the betas and I had issues with the random dungeon spawning
+
+5
+00:00:16,980 --> 00:00:18,120
+let's not talk about this
+
+6
+00:00:19,120 --> 00:00:19,640
+Also
+
+7
+00:00:19,900 --> 00:00:24,961
+this base really needs an upgrade, so the first thing I'm going to do for the new base
+
+8
+00:00:24,961 --> 00:00:29,140
+is going to be a better battery so I won't have as many power fails, so
+
+9
+00:00:29,590 --> 00:00:32,969
+let's start with the E2, and while this crafts...
+
+10
+00:00:32,969 --> 00:00:39,590
+okay, I mean, first of all I should turn on at least the EBF that makes the tungsten steel, then
+
+11
+00:00:40,230 --> 00:00:47,540
+while it crafts we can prepare the new personal dimension, where do I put this one? Okay
+
+12
+00:00:49,430 --> 00:00:56,150
+now you can configure this as you like but let's try to figure out a nice way so
+
+13
+00:00:56,820 --> 00:01:02,870
+i want it to be i think they changed something i
+
+14
+00:01:03,480 --> 00:01:07,968
+want a solid rock at the bottom, I don't like void dimensions
+
+15
+00:01:07,968 --> 00:01:12,162
+because I'm afraid of things falling outside of the world
+
+16
+00:01:12,162 --> 00:01:18,930
+so let's have a nice rock at the bottom, oh you can even have this, oh that's so cool, which
+
+17
+00:01:19,960 --> 00:01:25,285
+block should I have? I mean, that doesn't really matter
+
+18
+00:01:25,285 --> 00:01:30,610
+but on the bottom I'm probably going to have dirt, okay
+
+19
+00:01:31,640 --> 00:01:38,527
+then, what is that, is that air? Oh yeah, perfect, I'm going to explain soon what I'm doing
+
+20
+00:01:38,527 --> 00:01:43,220
+is there like a grass? Is grass... oh I think grass causes lag
+
+21
+00:01:46,170 --> 00:01:48,950
+Did they remove grass because of the lag?
+
+22
+00:01:48,950 --> 00:01:50,070
+No idea, okay
+
+23
+00:01:51,300 --> 00:01:52,900
+Now my plan here
+
+24
+00:01:53,420 --> 00:01:55,840
+Oh wait, let's also have this one
+
+25
+00:01:58,200 --> 00:02:08,450
+Okay, more air, and then I like to have green grass so I can touch grass even in game
+
+26
+00:02:09,540 --> 00:02:10,500
+Okay, now the idea
+
+27
+00:02:10,820 --> 00:02:15,380
+This one will be the top layer where I will be walking and doing stuff then i want
+
+28
+00:02:15,380 --> 00:02:23,720
+three of space for cables then a thing where i can walk and then a lot of space
+
+29
+00:02:23,720 --> 00:02:30,450
+where I can have more cables in the end game, maybe let's actually have five, okay so
+
+30
+00:02:32,400 --> 00:02:37,074
+walking, that's going to be the base ground level of my new base
+
+31
+00:02:37,074 --> 00:02:42,990
+five blocks of air so I can have cabling, one dirt block to separate this cabling
+
+32
+00:02:42,990 --> 00:02:47,080
+from the 20 space for more cabling in the late game, and
+
+33
+00:02:47,980 --> 00:02:54,263
+then let's have at the rock bottom one layer of dirt so that nothing will fall off the world
+
+34
+00:02:54,263 --> 00:03:00,000
+maybe I could have this one as bedrock, but I'm also paranoid about not being— maybe
+
+35
+00:03:00,750 --> 00:03:03,370
+bedrock would probably be better i
+
+36
+00:03:04,360 --> 00:03:14,710
+mean why would i want yeah why I can't think of any good reason for not having bedrock at the bottom
+
+37
+00:03:15,110 --> 00:03:19,250
+I guess I will figure out why I should not have used bedrock when it's too late
+
+38
+00:03:21,600 --> 00:03:22,540
+Alright then
+
+39
+00:03:22,820 --> 00:03:25,520
+Sky color, I like the...
+
+40
+00:03:25,520 --> 00:03:29,480
+There is a thing called garden of glass
+
+41
+00:03:32,680 --> 00:03:36,270
+Okay, Flower Field sounds cool
+
+42
+00:03:38,280 --> 00:03:40,700
+I remember a thing about...
+
+43
+00:03:42,300 --> 00:03:44,880
+Well, we will see...
+
+44
+00:03:44,880 --> 00:03:53,240
+Oh wait, this one, Garden of Glass sky, okay this one is cool, now I don't know which biome I want
+
+45
+00:03:56,260 --> 00:04:04,550
+Flower Field sounds so good, let's go with this one, and let's hope I didn't forget anything
+
+46
+00:04:04,550 --> 00:04:12,990
+let's see... oh, that's so— why, why are there flowers? I wanted the biome with (fun), I didn't
+
+47
+00:04:12,990 --> 00:04:20,830
+want the flowers whatever who cares okay that's the cool sky but you can edit okay you
+
+48
+00:04:20,830 --> 00:04:26,370
+can no longer edit this kind of stuff, but you can edit... you can only edit the sky color, oh
+
+49
+00:04:28,800 --> 00:04:36,917
+by the way, if you shift-click it you can change day to night if you need it for bees or whatever
+
+50
+00:04:36,917 --> 00:04:43,360
+whatever, I will remove the flowers when it's needed, when it's a problem, oh
+
+51
+00:04:43,910 --> 00:04:47,290
+no why does it put flowers even there
+
+52
+00:04:47,970 --> 00:04:54,460
+okay i do remember the random rock spawning even in the speed run i did earlier this year
+
+53
+00:04:56,320 --> 00:05:00,890
+and then we have okay i would say that's perfect and
+
+54
+00:05:02,420 --> 00:05:10,440
+we have 100 blocks above us for tall machines, okay, okay I would say that's perfect, but yeah
+
+55
+00:05:11,080 --> 00:05:12,720
+we now have to build a new base there
+
+56
+00:05:14,090 --> 00:05:20,380
+and let's not forget to chunk load all of this okay now
+
+57
+00:05:21,560 --> 00:05:26,480
+to start building there we are going to need some building help i mean we could place all
+
+58
+00:05:26,480 --> 00:05:34,380
+of the blocks by hand but uh even i don't want to do that block by block now most people
+
+59
+00:05:34,380 --> 00:05:40,220
+i will say i don't know if you say some people or most people probably just a few elite
+
+60
+00:05:40,220 --> 00:05:47,480
+speedrunners who will try to get this wand by getting this thing with this recipe by activating
+
+61
+00:05:47,480 --> 00:05:55,900
+the sigil doing all of this mess etc etc but i have played a bunch of mmorpgs i'm used
+
+62
+00:05:55,900 --> 00:06:01,680
+to grinding so it was fun for me to grind every single block in there it's not even rng
+
+63
+00:06:01,680 --> 00:06:07,340
+dependent it's just crafting blocks nothing too special in that i don't like rng there is a
+
+64
+00:06:07,340 --> 00:06:14,330
+thing for the healing axe, that is... okay, now I want to show those two things, no not this one
+
+65
+00:06:15,820 --> 00:06:21,340
+uh, you can do this quest, this is another grindy quest for the healing axe, but
+
+66
+00:06:21,340 --> 00:06:25,340
+i don't like this quest because there are some food that some of those foods
+
+67
+00:06:25,340 --> 00:06:31,820
+require some really annoying things that if you are unlucky i don't know how i
+
+68
+00:06:31,820 --> 00:06:35,760
+don't know how much it could take to get all of those things if you are super unlucky
+
+69
+00:06:35,760 --> 00:06:40,520
+and can't find one of the ingredients because if you have trouble finding even
+
+70
+00:06:40,520 --> 00:06:45,740
+just one ingredient, you can't complete this quest and it becomes a nightmare
+
+71
+00:06:47,700 --> 00:06:52,180
+instead if you go with the if
+
+72
+00:06:54,070 --> 00:06:59,410
+you go with this thing uh you need to know a bunch of tricks on how to get this
+
+73
+00:06:59,410 --> 00:07:03,010
+the enchantment table i think the enchantment table is the issue you have to find
+
+74
+00:07:03,010 --> 00:07:06,370
+the enchantment table in a dungeon that's the only thing about this one but if
+
+75
+00:07:06,370 --> 00:07:11,130
+you get this one you can get both this one and the healing axe anyways i was saying
+
+76
+00:07:11,130 --> 00:07:16,610
+some people instead do the quest for the healing axe other people do the trickery
+
+77
+00:07:16,610 --> 00:07:24,180
+with the division sigil and i am here without a healing axe trying to get they
+
+78
+00:07:24,890 --> 00:07:31,520
+changed so many things, every GTNH version everything is so new and nice
+
+79
+00:07:31,520 --> 00:07:37,230
+okay, somewhere there is a quest that will allow you to get...
+
+80
+00:07:37,680 --> 00:07:44,550
+should cut like half of this video out of the video but at this point i'm too tired
+
+81
+00:07:45,230 --> 00:07:50,210
+okay there's this quest you just grind all the blocks please work and
+
+82
+00:07:50,500 --> 00:07:53,583
+I didn't do the requirements to unlock this quest
+
+83
+00:07:53,583 --> 00:07:57,420
+I prepared every single block and I didn't... Anyways, I also
+
+84
+00:07:57,420 --> 00:08:02,720
+wanted to talk about the Matter Manipulator, because at this tier I could craft this one
+
+85
+00:08:02,720 --> 00:08:11,460
+like, soon I can craft the MK1, yeah, it's not too easy, if one of those is circuit assembler
+
+86
+00:08:11,480 --> 00:08:16,880
+it's going to be annoying, yeah, okay, I'm not doing this
+
+87
+00:08:16,880 --> 00:08:20,900
+but even the MK1 matter manipulator, I remember it being a little bit disappointing
+
+88
+00:08:21,380 --> 00:08:26,860
+it would be good enough to build the foundation of the new base, but this one
+
+89
+00:08:26,860 --> 00:08:29,620
+there is one feature this one doesn't have
+
+90
+00:08:29,620 --> 00:08:33,771
+I don't remember what it is, there was something wrong with that one
+
+91
+00:08:33,771 --> 00:08:36,640
+meanwhile this one could theoretically build uh
+
+92
+00:08:36,990 --> 00:08:42,210
+what i need but i remember this one being so slow and disappointing that it was
+
+93
+00:08:42,210 --> 00:08:45,830
+the only time i tried this matter manipulator it was faster to build by hand
+
+94
+00:08:45,830 --> 00:08:50,650
+but then again that was during the beta of the matter manipulator so much time
+
+95
+00:08:50,650 --> 00:08:55,150
+passed so many betas maybe now it's good but i don't even want to try it i haven't
+
+96
+00:08:55,150 --> 00:08:59,750
+done this, I'm already tired, now I have to figure out where this quest was, and
+
+97
+00:09:00,680 --> 00:09:11,010
+after not figuring this out because i made some unneeded ones we can finally get the correct one i hope oh
+
+98
+00:09:11,870 --> 00:09:17,910
+come on how much longer oh wait uh
+
+99
+00:09:19,510 --> 00:09:23,030
+how many fails... I guess this
+
+100
+00:09:23,640 --> 00:09:30,383
+season is also going to be about showing the fails of the behind the scenes at this point
+
+101
+00:09:30,383 --> 00:09:33,490
+oh, is it this one or the other one? Come
+
+102
+00:09:34,360 --> 00:09:47,000
+on, that one, okay I finally got the wand, now I guess this is useless, and
+
+103
+00:09:48,630 --> 00:09:54,500
+those are the building blocks i'm going to use take all of those make more
+
+104
+00:09:58,590 --> 00:10:06,420
+let's remove this default stone and then let's build it with the nice block i
+
+105
+00:10:06,640 --> 00:10:13,980
+think i'm going to i think i'm going to go with the exact layout i had in season two i really liked
+
+106
+00:10:13,980 --> 00:10:19,220
+the style of season two base, it goes closer to the kind of base I was doing previously
+
+107
+00:10:20,850 --> 00:10:26,610
+also it's probably a good idea to try to have my buildings aligned to the chunk grids
+
+108
+00:10:28,590 --> 00:10:39,030
+and okay i have to decide where to do what i will try to explain the logic behind how I lay down my machines
+
+109
+00:10:39,430 --> 00:10:48,190
+Mostly my base, the way I usually build the base is so I can remember where I put things
+
+110
+00:10:48,630 --> 00:10:53,010
+Like I'm trying to, I'm going to try, I'm going to explain how I decide things
+
+111
+00:10:53,210 --> 00:10:59,470
+but I want it to be easy to figure out where something has to be, because I easily get lost
+
+112
+00:10:59,470 --> 00:11:02,790
+I easily forget things, so I try to have a nice layout
+
+113
+00:11:03,230 --> 00:11:04,850
+Anyway, first of all I want
+
+114
+00:11:04,850 --> 00:11:09,990
+okay the first building will be probably a three by three chunks i guess and it will be kind
+
+115
+00:11:09,990 --> 00:11:15,590
+of the main hall where i will have uh where i will keep things that are not fully automated
+
+116
+00:11:15,590 --> 00:11:23,830
+or small things like a main hub where i can have my stuff that is not uh things that i have to
+
+117
+00:11:23,830 --> 00:11:28,250
+constantly check let's put it like that i'm going to have the main battery and a couple other
+
+118
+00:11:28,250 --> 00:11:34,290
+couple other things, and I think I'm also going to have the main AE2 controller in there
+
+119
+00:11:35,260 --> 00:11:44,480
+i have this right anyway i said three by three chunks for this building so it goes there
+
+120
+00:11:47,920 --> 00:11:57,240
+and there we go, now this layout I'm doing is kind of inspired from Kharax season one, I keep
+
+121
+00:11:57,240 --> 00:12:03,760
+the refining it if you check my previous season you will notice the exact same layout original
+
+122
+00:12:03,760 --> 00:12:09,720
+the idea was to have three by three chunks or some places four by four and have like one
+
+123
+00:12:09,720 --> 00:12:15,140
+for the plat line, one for another thing, one for another, then I refined this and I realized
+
+124
+00:12:15,640 --> 00:12:22,580
+limiting the size is annoying also having buildings that have to go it's annoying
+
+125
+00:12:22,580 --> 00:12:28,140
+to have a building behind another one the way i did it was so the way i figured it
+
+126
+00:12:28,140 --> 00:12:34,260
+out is to simply have it extendable so basically i'm doing the basic building and then
+
+127
+00:12:34,260 --> 00:12:40,040
+i will just extend it in this direction i will have new building in that direction
+
+128
+00:12:40,040 --> 00:12:44,140
+and that one and i will extend them if i need more space in that one and that one
+
+129
+00:12:44,710 --> 00:12:49,370
+also since I'm not doing the plat line because I'm doing it on demand in the main
+
+130
+00:12:49,370 --> 00:12:53,930
+network, I no longer need a building for the plat line, so I have way less building
+
+131
+00:12:53,930 --> 00:12:59,830
+required, but once again you can just design your— your layout however you like it
+
+132
+00:13:00,710 --> 00:13:07,456
+I'm trying to separate things depending on needs, but also to kind of make it easier to find things
+
+133
+00:13:07,456 --> 00:13:14,270
+so the idea is to have here the main controller, main battery, things that are going to be temporary
+
+134
+00:13:15,050 --> 00:13:21,550
+and when I say and you know the most there is nothing as permanent as a temporary thing so you
+
+135
+00:13:21,550 --> 00:13:27,210
+already know how this is going to work out whatever on demand I will have all of the wire mills
+
+136
+00:13:27,210 --> 00:13:34,890
+bending machine, etc. etc., I will— I don't know when I will need bulk processing like
+
+137
+00:13:34,890 --> 00:13:39,690
+when I will need like 100 wire mills I don't know if I'm going to build those there or if I
+
+138
+00:13:39,690 --> 00:13:45,450
+will make a new building i will think about it right now it's too early also okay then here we
+
+139
+00:13:45,450 --> 00:13:52,190
+have ore processing, here EBFs, here the smelting basically, probably here the assembly lines, I'm
+
+140
+00:13:52,190 --> 00:13:58,040
+not sure i don't know what i will need the other thing is that for the cabling like i could just
+
+141
+00:13:58,040 --> 00:14:05,220
+make a straight cable from the battery to wherever i need it but it would have less cable loss
+
+142
+00:14:05,760 --> 00:14:12,400
+cheaper etc but it will end up into a total tangled mess so the idea is to have cables
+
+143
+00:14:12,400 --> 00:14:18,900
+go behind underneath the road that's how i'm going to do cabling uh i had kind of
+
+144
+00:14:18,900 --> 00:14:24,600
+issues last season when i did a really huge base and i had to like i remember i had a 1000
+
+145
+00:14:24,600 --> 00:14:31,240
+block long cable which was a problem but i didn't even show it i didn't really talk
+
+146
+00:14:31,240 --> 00:14:36,720
+or show it but whatever uh this season i'm going to do things with p2ps i'm going to go
+
+147
+00:14:36,720 --> 00:14:43,160
+into it later, other things I have to show or say right now, I got lost, don't remember
+
+148
+00:14:43,160 --> 00:14:49,480
+well whatever anyways i will remember what i have to say whenever i need it hopefully um
+
+149
+00:14:50,020 --> 00:14:55,663
+so let's start from the main building, well the first thing we're going to need is power
+
+150
+00:14:55,663 --> 00:15:02,140
+so I already have an LSC, hopefully I didn't forget that, I keep forgetting things, oh whatever, keep
+
+151
+00:15:02,970 --> 00:15:13,360
+forgetting things but it's not a big deal i hope so the main battery i think i can just have it there yeah
+
+152
+00:15:14,830 --> 00:15:15,570
+okay
+
+153
+00:15:17,140 --> 00:15:24,215
+we also have 64 amps EV, I think those were from IV onward in the last update
+
+154
+00:15:24,215 --> 00:15:29,360
+every GTNH patch so many things change, it's so good, oh
+
+155
+00:15:30,290 --> 00:15:37,160
+come on okay uh
+
+156
+00:15:38,030 --> 00:15:42,130
+magnet what is this here
+
+157
+00:15:42,870 --> 00:15:45,558
+okay, and the cables will go underneath
+
+158
+00:15:45,558 --> 00:15:51,760
+I don't know if I want this one to be like one block taller from ground or like that, well
+
+159
+00:15:52,460 --> 00:15:57,912
+hopefully it will work out like that, uh there should be a maintenance hatch
+
+160
+00:15:57,912 --> 00:16:03,149
+okay, first thing I forgot is the maintenance hatch for the LSC, whatever
+
+161
+00:16:03,149 --> 00:16:05,660
+now what I want to do and say, okay
+
+162
+00:16:06,140 --> 00:16:09,877
+this one needs 17 blocks, I made exactly 17 blocks
+
+163
+00:16:09,877 --> 00:16:14,660
+because that's the minimum requirement, now where to place those
+
+164
+00:16:16,010 --> 00:16:18,630
+this one will be a maintenance uh
+
+165
+00:16:19,750 --> 00:16:25,130
+there are different ways to think about this every time i do it differently so those i
+
+166
+00:16:25,130 --> 00:16:30,610
+want those to be here forever basically and at this point i'm simply okay those are going
+
+167
+00:16:30,610 --> 00:16:39,210
+to be my blocks oh that's how is that 70 oh yeah nine plus eight okay perfect okay and
+
+168
+00:16:39,210 --> 00:16:46,690
+then I'm going to put hatches everywhere yeah that way okay that way that way I'm building
+
+169
+00:16:46,690 --> 00:16:55,430
+it that way because I know that every single casing is required but I can change any hatch I want to that's
+
+170
+00:16:55,720 --> 00:17:01,200
+kind of why i wanted to do it like that and i need more dynamos okay
+
+171
+00:17:02,610 --> 00:17:05,330
+I only have three more (paddings)...
+
+172
+00:17:07,380 --> 00:17:11,740
+don't know i'm still thinking on how to i
+
+173
+00:17:12,120 --> 00:17:16,693
+guess those would be the last added dynamos because those will go deeper with the cable
+
+174
+00:17:16,693 --> 00:17:21,740
+I'm going to start with P2P energy, but we'll talk about this later, I have so many things to do
+
+175
+00:17:22,120 --> 00:17:26,208
+okay, energy hatch, I'm going to have... for the beginning
+
+176
+00:17:26,208 --> 00:17:32,200
+I'm going to have nuclear reactors right there, later on I will change things up, but
+
+177
+00:17:32,720 --> 00:17:36,620
+for the moment this one for nuclear reactors then
+
+178
+00:17:37,100 --> 00:17:42,200
+this one will be to power p2ps we will talk about this later and
+
+179
+00:17:42,840 --> 00:17:48,209
+you know what, let's have this one there, okay this one to— for— to the P2P
+
+180
+00:17:48,209 --> 00:17:54,080
+this one will be to power AE2, and this one will be to power Vacuum Freezers, okay
+
+181
+00:17:54,650 --> 00:17:58,270
+i think that's the layout i wanted then
+
+182
+00:17:59,040 --> 00:18:03,873
+why do I have three? Okay, this one is the good one
+
+183
+00:18:03,873 --> 00:18:13,540
+okay, you need at least half of the things to be actual batteries, and those to complete it, okay, and
+
+184
+00:18:14,180 --> 00:18:17,400
+this glass should work okay
+
+185
+00:18:20,660 --> 00:18:31,050
+then i need a maintenance hatch because i forgot it and three four five
+
+186
+00:18:31,950 --> 00:18:42,530
+six seven seven dynamos okay seven dynamos and one maintenance hatch uh-huh seven
+
+187
+00:18:46,180 --> 00:18:54,260
+of those, go, and maintenance hatch, okay that should complete the LSC, so
+
+188
+00:18:54,810 --> 00:18:59,309
+well okay, and then I'm going to prepare a nuclear reactor
+
+189
+00:18:59,309 --> 00:19:04,040
+there are a couple more things I want to talk about, but okay
+
+190
+00:19:04,710 --> 00:19:07,970
+let me finish this stuff and i will show the done setup
+
+191
+00:19:09,480 --> 00:19:15,480
+and there we have it uh it's basically the same setup i had in the previous base
+
+192
+00:19:16,610 --> 00:19:22,010
+and some people suggested in the comments that you can attach multiple cables to the nuclear
+
+193
+00:19:22,010 --> 00:19:27,930
+reactor to split its amp— the output, the amperage, to split its output into multiple
+
+194
+00:19:27,930 --> 00:19:34,920
+amperage so you don't need the transformer etc uh the thing is that maybe with a transformer it
+
+195
+00:19:34,920 --> 00:19:43,570
+will look better well I think it's fine even like that and uh yeah it's working fine I'm
+
+196
+00:19:43,570 --> 00:19:52,270
+switching from thorium to uranium, but I think I should use at least IV, I'm using EV there, but
+
+197
+00:19:52,850 --> 00:19:54,470
+lot of amps
+
+198
+00:19:54,470 --> 00:20:03,240
+a lot of things, I mean, it works, but it's not the best thing to look at, well, aesthetics
+
+199
+00:20:03,700 --> 00:20:11,010
+we all know how this base is going to turn out, okay, so now we have power in this base
+
+200
+00:20:11,010 --> 00:20:16,930
+and it's time to look into AE2, which I think I'm doing...
+
+201
+00:20:17,590 --> 00:20:18,410
+I
+
+202
+00:20:19,470 --> 00:20:25,807
+don't know if I'm going to do AE2 there or where, could have the main controller there
+
+203
+00:20:25,807 --> 00:20:31,850
+yeah, I mean I'm not going to look into the LSC, I have to get the go— goggle— how
+
+204
+00:20:32,560 --> 00:20:44,700
+is this pronounced a power there is a thing to look at the power oh come on okay
+
+205
+00:20:46,880 --> 00:20:53,368
+this one, Power Goggles, I don't know how it's pronounced, oh it requires an IV sensor
+
+206
+00:20:53,368 --> 00:20:58,725
+okay, with this one you basically don't need to look at the LSC anymore
+
+207
+00:20:58,725 --> 00:21:02,120
+you get the cool power graph on the side, but
+
+208
+00:21:03,400 --> 00:21:06,640
+okay, where do I make the main AE2 controller now?
+
+209
+00:21:06,640 --> 00:21:11,760
+Well, let me figure out what's the worst possible way of placing things in this
+
+210
+00:21:12,910 --> 00:21:15,770
+no longer clean dimension and
+
+211
+00:21:17,270 --> 00:21:22,210
+there we have it of course i'm still building it and for the beginning we're going to have a
+
+212
+00:21:22,210 --> 00:21:27,230
+p2p sub network in the future i'm simply going to keep this controller and i will use wireless
+
+213
+00:21:27,230 --> 00:21:36,090
+but right now wireless costs too much energy uh this cable goes to the p2p network i think and
+
+214
+00:21:36,570 --> 00:21:39,250
+i made it a mistake already and
+
+215
+00:21:39,920 --> 00:21:41,660
+this is to power everything
+
+216
+00:21:43,560 --> 00:21:53,260
+okay it has energy and eternal good now the first mistake i really did is that this is supposed to be this
+
+217
+00:21:53,710 --> 00:21:59,450
+is not supposed to be the p2p this one gotta be the main network so
+
+218
+00:22:00,780 --> 00:22:12,480
+there and to go with a great connection can't wait for wireless okay this
+
+219
+00:22:13,920 --> 00:22:25,030
+one has to connect directly there, someday I will paint cables if it's required
+
+220
+00:22:27,240 --> 00:22:34,680
+should still work, yes it keeps energy, okay good, now the reason why I
+
+221
+00:22:34,680 --> 00:22:38,880
+really need the P2P, okay, of course if you don't have a P2P sub-network
+
+222
+00:22:38,880 --> 00:22:44,420
+you can only carry 32 per cable channels with a p2p you can do 32 times 32
+
+223
+00:22:45,400 --> 00:22:51,894
+anyways, the main thing I'm going to connect now is the other base
+
+224
+00:22:51,894 --> 00:22:55,830
+so I'm going to do Quantum Bridge, let's
+
+225
+00:22:56,470 --> 00:23:01,390
+actually try to make things at least look nice just
+
+226
+00:23:02,640 --> 00:23:06,080
+at least try to make things look nice but
+
+227
+00:23:06,880 --> 00:23:11,500
+oh no wait okay sorry I keep getting lost okay this quantum bridge won't be on the
+
+228
+00:23:11,500 --> 00:23:17,040
+main network but it will be on the P2P network because that way I can reconnect
+
+229
+00:23:17,040 --> 00:23:25,740
+old AE2 system, so this one is on the P2P network, I should have explosions disabled
+
+230
+00:23:26,380 --> 00:23:32,060
+well it's a tiny tnt anyways you should batchcraft oh
+
+231
+00:23:33,440 --> 00:23:36,168
+oh it doesn't batch stuff, it did damage
+
+232
+00:23:36,168 --> 00:23:41,420
+ah whatever, I got what I needed, so this one goes there and now we can build
+
+233
+00:23:41,980 --> 00:23:47,280
+quantum bridge on the other side and i'm already going to take the first p2p
+
+234
+00:23:48,730 --> 00:23:50,970
+from this one which
+
+235
+00:23:53,080 --> 00:24:01,780
+is going to go on the other side in the old base that way i can use this base from the new one
+
+236
+00:24:02,870 --> 00:24:08,580
+let's see how to rewire things up basically this controller was for the
+
+237
+00:24:09,120 --> 00:24:15,470
+p2p sub network of this base which was kind of useless yeah
+
+238
+00:24:16,360 --> 00:24:25,410
+I prepared this thing for a big base, but it's not going to be used, I already removed it, okay
+
+239
+00:24:25,800 --> 00:24:28,200
+now those three here okay
+
+240
+00:24:29,220 --> 00:24:36,700
+I have to find those three p2p's and connect those to the controller in the other base we
+
+241
+00:24:37,820 --> 00:24:47,500
+can remove the energy acceptor I think now you know what better have this one for now and
+
+242
+00:24:48,970 --> 00:25:01,300
+this one is no longer needed, then okay, not many things to connect, uh okay
+
+243
+00:25:02,840 --> 00:25:07,820
+this one was for p2ps so basically the
+
+244
+00:25:08,680 --> 00:25:16,870
+quantum bridge can go down because the quantum bridge is carrying p2p channels so here it's perfect
+
+245
+00:25:17,970 --> 00:25:28,900
+okay this should be a p2p thing and first p2p is going to be the drives so like this okay
+
+246
+00:25:31,230 --> 00:25:40,820
+successfully loaded, why is it not connected? Oh I think, okay
+
+247
+00:25:41,940 --> 00:25:50,700
+it's getting energy it's loaded okay quantum bridge loaded so theoretically if i take a terminal here
+
+248
+00:25:52,490 --> 00:25:56,230
+let's take more p2ps okay
+
+249
+00:25:56,930 --> 00:26:04,580
+if i take a terminal and i go to this base if i put this one like let's
+
+250
+00:26:05,220 --> 00:26:16,680
+have it here oh yeah that is all of my stuff good uh okay so for p2p connected second one
+
+251
+00:26:18,150 --> 00:26:24,670
+basically now i have to connect every i have to find every p2p i had in there and connect it
+
+252
+00:26:25,540 --> 00:26:28,660
+okay this one was a p2p does
+
+253
+00:26:30,320 --> 00:26:34,980
+it load? Oh yeah, there we have channels, so this one should be connected to the other base
+
+254
+00:26:35,740 --> 00:26:38,100
+Let's check if I can craft things
+
+255
+00:26:41,720 --> 00:26:42,160
+Craftable
+
+256
+00:26:43,720 --> 00:26:45,680
+Oh yeah, all of this stuff is already connected
+
+257
+00:26:46,000 --> 00:26:46,220
+Good
+
+258
+00:26:46,820 --> 00:26:49,620
+And this one is already the network in the other base
+
+259
+00:26:50,680 --> 00:26:52,680
+So that was the second one
+
+260
+00:26:56,680 --> 00:26:57,540
+Well, okay
+
+261
+00:26:57,540 --> 00:27:04,480
+basically now I have to connect this controller to all of the P2Ps in the old base, give
+
+262
+00:27:04,740 --> 00:27:10,720
+me a moment all right I connected all of the four p2p's I had in the old base the
+
+263
+00:27:10,720 --> 00:27:17,620
+P2P network is using 2,000 EU per tick, basically it's all the Quantum Bridge, while the main network
+
+264
+00:27:17,620 --> 00:27:27,690
+is using about 1,000 EU per tick, you can also change the controller animation mode, cool, okay
+
+265
+00:27:28,460 --> 00:27:38,920
+so we now have AE2 in this dimension, and the next thing we can do is talk about power, now you
+
+266
+00:27:39,810 --> 00:27:43,254
+can use P2P for energy, it's quite cool
+
+267
+00:27:43,254 --> 00:27:49,083
+like I'm paranoid about using this thing because if for any reason
+
+268
+00:27:49,083 --> 00:27:58,180
+if you misclick and break one of the AE2 cables or if anything happens, this can easily lose power, but
+
+269
+00:27:58,620 --> 00:28:04,360
+it should be fine basically i'm not using the p2p energy on multi blocks i'm
+
+270
+00:28:04,360 --> 00:28:09,020
+only using it on single blocks and battery buffers that way it should never
+
+271
+00:28:09,020 --> 00:28:15,460
+fail hopefully well now that i said that it's going to fail really quickly now
+
+272
+00:28:16,030 --> 00:28:21,970
+anyways the first thing I'm going to connect is basically the power of the old base which
+
+273
+00:28:22,930 --> 00:28:35,380
+is this one so theoretically if I put this one here okay now
+
+274
+00:28:36,110 --> 00:28:40,026
+this is a P2P energy inside the main network
+
+275
+00:28:40,026 --> 00:28:45,811
+this one is the network for ME P2P, the main sub-network for P2Ps
+
+276
+00:28:45,811 --> 00:28:53,020
+but the P2P energy is inside the main network, so it has to go on this one, let's
+
+277
+00:28:54,240 --> 00:29:01,120
+see if it blows up, okay it didn't blow up, and look, 30,000 EU per tick, okay
+
+278
+00:29:01,890 --> 00:29:06,470
+it's getting the energy from the lsc so now i can arrange this reactor
+
+279
+00:29:08,880 --> 00:29:13,970
+let's make a wrench reactor if you don't know what a wrench reactor is don't look it up
+
+280
+00:29:15,440 --> 00:29:25,740
+okay can you do the backup complete please i hope the backup is done okay it didn't blow i
+
+281
+00:29:26,820 --> 00:29:33,250
+forgot there is a glitch that sometimes i think it's good the fuel rods are destroyed
+
+282
+00:29:34,320 --> 00:29:40,020
+when you wrench, I don't know, I'm happy when this... last time this happened I
+
+283
+00:29:40,020 --> 00:29:45,290
+was happy because I had to wrench like 30 reactors and I didn't want my inventory
+
+284
+00:29:45,290 --> 00:29:52,910
+to blow up now i would have liked to save the fuel rods but it's fine and
+
+285
+00:29:53,580 --> 00:29:58,491
+okay, let me clean this up and then let's see what's the next task
+
+286
+00:29:58,491 --> 00:30:04,220
+so my plan was to have battery buffers to buffer the P2P energy, so that if I
+
+287
+00:30:05,080 --> 00:30:10,080
+do something wrong with AE2 or something happens I don't get power fails, because the batteries
+
+288
+00:30:10,080 --> 00:30:16,820
+will keep up the energy, so that will require Glowstone rods to make the sunnarium, and here
+
+289
+00:30:16,820 --> 00:30:24,540
+I realized that I need Glowstone, which means I should start farming some Glowstone crops
+
+290
+00:30:24,970 --> 00:30:31,296
+Greenhouse right now is a little bit out of reach, so I will have to manually plant crops
+
+291
+00:30:31,296 --> 00:30:37,550
+but you know what, let's see if the P2P energy can keep up or if it starts power failing
+
+292
+00:30:38,050 --> 00:30:43,870
+And for whatever reason you only need an LV extruder to make tungsten steel rotors
+
+293
+00:30:45,110 --> 00:30:49,390
+Anyways the stuff I want to make in the new dimension is already going to be IV
+
+294
+00:30:50,010 --> 00:30:52,460
+I'm still manually doing this, I want... okay
+
+295
+00:30:52,460 --> 00:30:55,890
+the first thing I want to get in the new dimension is some EBFs
+
+296
+00:30:56,650 --> 00:31:05,910
+and I figured out the best coil to do that is my favorite coil, the HSS-G one, because TPV requires...
+
+297
+00:31:06,410 --> 00:31:14,530
+I hate the TPV, for... TPV is the coil I hate the most, because to make a TPV you need to
+
+298
+00:31:14,530 --> 00:31:20,730
+mix titanium and platinum platinum at this point of the game is annoying even in small
+
+299
+00:31:20,730 --> 00:31:27,110
+amounts and i hate this titanium because oh wait now i can go on okay i can get this on
+
+300
+00:31:27,110 --> 00:31:34,410
+mars so it's fine it does spawn as a small ore on mars so i can just get it but i hate
+
+301
+00:31:34,410 --> 00:31:41,410
+doing that the first time before tier 2 planets, because you have to macerate titanium ingots
+
+302
+00:31:41,410 --> 00:31:47,690
+and titanium ingots are like the hardest thing to make when this is the stage you
+
+303
+00:31:47,690 --> 00:31:53,370
+are at you are making titanium like that I mean it's not even that it's not even that
+
+304
+00:31:53,370 --> 00:32:00,870
+energy intensive or anything it's just that it feels wrong macerating titanium ingots after
+
+305
+00:32:00,870 --> 00:32:07,050
+you got the ingot like that when you get the dust from Mars who cares about mixing it
+
+306
+00:32:07,590 --> 00:32:11,030
+okay but but anyway
+
+307
+00:32:11,210 --> 00:32:16,470
+HSS-G is better and HSS is a nice material, I don't know why
+
+308
+00:32:16,650 --> 00:32:25,700
+it feels like it's a lot of trash diluted, like, this is half steel, then a bunch of chrome
+
+309
+00:32:25,700 --> 00:32:33,680
+a bunch of molybdenum, a bunch of vanadium, nothing special, okay, so, yeah
+
+310
+00:32:33,720 --> 00:32:41,680
+I was going to say, to make HSS-G coils though I need an IV assembler, which is
+
+311
+00:32:41,680 --> 00:32:48,760
+really IV content so maybe I could split this episode here and make episode dedicated
+
+312
+00:32:48,760 --> 00:32:55,060
+to IV but I wanted to do at least something in the new base I mean technically
+
+313
+00:32:55,060 --> 00:33:00,690
+I already did a bunch of things, but maybe I should actually prepare some sunnarium
+
+314
+00:33:00,690 --> 00:33:06,790
+sunnarium is going to be needed for other stuff too, so I could prepare that, I'm
+
+315
+00:33:07,590 --> 00:33:08,410
+not sure where though
+
+316
+00:33:08,930 --> 00:33:13,670
+like i could make a farming area there also i haven't decided if i'm going to have
+
+317
+00:33:13,670 --> 00:33:20,130
+a single main network or if i or i usually have at least one main network and one
+
+318
+00:33:20,130 --> 00:33:25,110
+storage network still haven't decided i don't know what i'm going to do let's see okay
+
+319
+00:33:25,460 --> 00:33:29,699
+let me figure out what I can do next, and I just realized
+
+320
+00:33:29,699 --> 00:33:36,540
+I never turned on the Vacuum Freezer of this reactor, luckily this system seems to work fine
+
+321
+00:33:37,020 --> 00:33:42,980
+slowly the vents cool it down it has enough heat capacity to not blow up
+
+322
+00:33:43,820 --> 00:33:50,240
+so turn on this one and we should get the coolant soon and
+
+323
+00:33:51,300 --> 00:33:56,020
+yeah of course it doesn't have energy to it gosh what a mess okay
+
+324
+00:33:56,820 --> 00:33:59,580
+we can do that okay
+
+325
+00:34:00,030 --> 00:34:08,037
+thorium doesn't heat up as much, so this should allow it to produce just a little bit of power
+
+326
+00:34:08,037 --> 00:34:16,044
+then maybe I should disconnect AE2, okay, that way all of the power goes to the Vacuum Freezer
+
+327
+00:34:16,044 --> 00:34:18,770
+so that the loop can start, okay
+
+328
+00:34:19,380 --> 00:34:22,680
+another tick of power maybe for the Vacuum Freezer
+
+329
+00:34:22,880 --> 00:34:30,540
+ok, eventually it should be able to start the loop again
+
+330
+00:34:31,100 --> 00:34:33,880
+By the way, that's one more reason why I should get batteries
+
+331
+00:34:34,080 --> 00:34:37,440
+I should have some dedicated batteries to this vacuum freezer
+
+332
+00:34:37,740 --> 00:34:44,200
+this one has dedicated batteries I will not get in this situation where I have to kickstart the power loop
+
+333
+00:34:45,290 --> 00:34:45,970
+Meanwhile
+
+334
+00:34:45,970 --> 00:34:52,930
+everything is perfectly fine in the old base since we have a battery buffer We almost drained it
+
+335
+00:34:52,930 --> 00:34:57,170
+but didn't drain, held up everything and now it's charging up again
+
+336
+00:34:57,860 --> 00:35:00,740
+And so, better get started cultivating Glowstone
+
+337
+00:35:02,290 --> 00:35:05,770
+Those are basic crops, the way I got them just planted like that
+
+338
+00:35:06,030 --> 00:35:12,230
+but hopefully I will do a live stream where I will play with those crops and a world accelerator
+
+339
+00:35:13,550 --> 00:35:16,090
+Also another suggestion I will give you is
+
+340
+00:35:16,090 --> 00:35:21,466
+it's super handy if you want to move between layers
+
+341
+00:35:21,466 --> 00:35:27,580
+to equip Staff of Traveling and then you put a hotkey, and
+
+342
+00:35:30,410 --> 00:35:36,998
+then you put a hotkey and that will allow you to go between layers as you like
+
+343
+00:35:36,998 --> 00:35:39,870
+it's super nice, super handy, okay
+
+344
+00:35:40,320 --> 00:36:05,300
+meanwhile we can get our sunnarium farm going, this is my favorite layout for farming
+
+345
+00:36:05,300 --> 00:36:11,660
+sunnarium, and it works better if you manage to heat up more the reactor, now
+
+346
+00:36:11,660 --> 00:36:18,460
+this heat is not the relative value but what matters this value here is the
+
+347
+00:36:18,460 --> 00:36:21,720
+relative temperature but what matters is not the relative but the absolute
+
+348
+00:36:22,640 --> 00:36:29,504
+by adding more heat capacity plating you can increase the heat capacity of the reactor a lot
+
+349
+00:36:29,504 --> 00:36:35,920
+you can see this one is 50,000 while those that don't have many plates are only 14,000
+
+350
+00:36:36,780 --> 00:36:42,700
+If you go above a certain threshold you start getting debuffs
+
+351
+00:36:42,700 --> 00:36:47,740
+I think at 90% is where it starts turning blocks into lava, so don't go too high
+
+352
+00:36:47,740 --> 00:36:49,900
+Go on the wiki to make sure you don't overdo it
+
+353
+00:36:50,780 --> 00:36:53,160
+Think this is the best layout
+
+354
+00:36:54,020 --> 00:36:58,880
+You can see the speed at which those are converting, and if I move those here
+
+355
+00:36:58,880 --> 00:37:03,750
+even inside the uranium it should be okay
+
+356
+00:37:05,990 --> 00:37:14,296
+this reactor keeps getting halted, but I think it should be way faster inside this one than that one
+
+357
+00:37:14,296 --> 00:37:17,950
+the heat should do a lot of difference, also
+
+358
+00:37:18,810 --> 00:37:25,590
+you can see how much those matter if you remove one the percentage goes up a lot i
+
+359
+00:37:26,010 --> 00:37:31,854
+don't know if you can blow up a reactor by removing those, uh I'm not going to try
+
+360
+00:37:31,854 --> 00:37:36,130
+anyways, the rest of this stuff will be for the next episode
+
+361
+00:37:36,770 --> 00:37:42,650
+because basically now we have to do iv stuff all of the multi blocks most of the multi blocks
+
+362
+00:37:42,650 --> 00:37:48,990
+require an iv machine so i think i'm going to close here for today because the next episode is
+
+363
+00:37:48,990 --> 00:37:56,290
+going to be about IV, and I will do on-demand main network plat line too, hopefully the next episode, also
+
+364
+00:37:56,900 --> 00:38:04,080
+yeah, and it's really time to move on, because I don't even know what blew up here and why it
+
+365
+00:38:04,080 --> 00:38:09,800
+only exploded now after i don't know how long i left this game running afk i don't
+
+366
+00:38:09,800 --> 00:38:17,040
+know why the explosion was only now but yeah i think it's really time to move on but as
+
+367
+00:38:17,040 --> 00:38:23,160
+i just said i want iv machines so i'm going to basically yeah the reason why i waited
+
+368
+00:38:23,160 --> 00:38:27,380
+for moving to this dimension is exactly because i'm not going to move my old base i'm
+
+369
+00:38:27,380 --> 00:38:34,960
+going to build a new one with the new IV technology, and with that I think I can say bye bye
