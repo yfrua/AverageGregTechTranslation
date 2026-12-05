@@ -100,7 +100,7 @@ However, as you can see, the pump is not working
 
 26
 00:01:45,233 --> 00:01:50,333
-The power requirement is 1 kilowatt, which is exactly the power our motor produces
+The power requirement is 1 kW, which is exactly the power our motor produces
 
 27
 00:01:50,600 --> 00:01:53,000
@@ -172,7 +172,7 @@ while the speed will be kept the same
 
 44
 00:02:53,966 --> 00:03:00,733
-This will bring us to a total of 65 kilowatts with a torque of 128 newton meters
+This will bring us to a total of 65 kW with a torque of 128 N·m
 
 45
 00:03:00,733 --> 00:03:02,466
@@ -528,7 +528,7 @@ So, our next option is to make a microturbine
 
 133
 00:09:28,300 --> 00:09:34,200
-that burns jet fuel and works at 131,000 revolutions per minute
+that burns jet fuel and works at 131,000 rpms
 
 134
 00:09:34,966 --> 00:09:38,166
@@ -604,7 +604,7 @@ we can redirect the power from our blast furnace to the jet one
 
 152
 00:10:49,900 --> 00:10:55,533
-This furnace can smelt even steel armors, but we are going to use it for inductive ingots
+This furnace can smelt even steel armours, but we are going to use it for inductive ingots
 
 153
 00:10:56,066 --> 00:11:00,766
@@ -672,7 +672,7 @@ This machine will produce power at low speed but super high torque when water fl
 
 169
 00:12:10,033 --> 00:12:14,266
-When the waterfall is just 4 meters high, the power is really low
+When the waterfall is just 4m high, the power is really low
 
 170
 00:12:14,266 --> 00:12:16,833
@@ -752,7 +752,7 @@ but it looks like someone drank all of the water
 
 189
 00:13:37,000 --> 00:13:40,100
-And that's probably how the King Slime got so big
+And that's probably how the king slime got so big
 
 190
 00:13:40,666 --> 00:13:43,700
@@ -816,7 +816,7 @@ Now that we have a lot of lubricant, we can go back and focus on our main power 
 
 205
 00:14:50,666 --> 00:14:58,333
-We shall bring the torque down to 256 newton meters at a higher speed, 8000 revolutions per minute
+We shall bring the torque down to 256 N⋅m at a higher speed, 8000 rpm
 
 206
 00:14:58,766 --> 00:15:03,233
@@ -860,7 +860,7 @@ Next we add all of the other machines
 
 216
 00:15:42,566 --> 00:15:46,366
-and we even have a jet furnace which runs at 2 million RPM
+and we even have a jet furnace which runs at 2 million rpm
 
 217
 00:15:47,000 --> 00:15:49,266
