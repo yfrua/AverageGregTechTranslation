@@ -204,7 +204,7 @@ we insert here the cold coolant and we will extract brown to say hot coolant
 
 52
 00:03:52,266 --> 00:03:56,400
-then this cell(chest) will be the cold coolant
+then this would be the cold coolant
 
 53
 00:03:57,000 --> 00:04:01,366
@@ -280,7 +280,7 @@ okay that should look nicely
 
 71
 00:05:16,766 --> 00:05:24,100
-now we're going to have two filters and the best spot to put those is inside those two chests
+now we're going to have two filters and the best spot to put those is inside of two chests
 
 72
 00:05:24,100 --> 00:05:30,533
@@ -840,7 +840,7 @@ so once I have...
 
 211
 00:16:30,666 --> 00:16:35,833
-  when I will be able to build the good multi-blocks is when I will not be moving but building a new base
+when I will be able to build the good multi-blocks is when I will not be moving but building a new base
 
 212
 00:16:36,366 --> 00:16:42,533
@@ -1180,7 +1180,7 @@ With that said, the first destination is probably going to be an area with massi
 
 296
 00:22:10,866 --> 00:22:13,200
-which I'm just (throwing?)
+which I'm just throwing
 
 297
 00:22:14,066 --> 00:22:18,966
@@ -1480,7 +1480,7 @@ and here you put what you want to be crafted in that machine
 
 371
 00:27:05,633 --> 00:27:10,666
-the molecular assembler I built earlier up there is supposed to work as a crafting crafting table
+the molecular assembler I built earlier up there is supposed to work as a crafting table
 
 372
 00:27:11,100 --> 00:27:13,600
@@ -1500,7 +1500,7 @@ okay I placed it from the interface terminal and it went there
 
 376
 00:27:23,233 --> 00:27:27,066
-basically this one tells you that if it needs blank patterns it can be crafted there
+basically this one tells you issues that if it needs blank patterns it can be crafted there
 
 377
 00:27:28,933 --> 00:27:31,466
@@ -1764,7 +1764,7 @@ Now, there are many, many, many, many, many ways of dealing with AE2 and multibl
 
 442
 00:31:59,133 --> 00:32:02,300
-  I'm going to show you my solution at this point of the game and (win here, we're here, we will hear?)
+I'm going to show you my solution at this point of the game and (win here, we're here, we will hear?)
 
 443
 00:32:02,600 --> 00:32:05,333
@@ -1872,7 +1872,7 @@ what I'm going to do here is full block interface
 
 469
 00:33:58,200 --> 00:34:02,100
-rotate to the hatch
+rotate to the hatches
 
 470
 00:34:03,000 --> 00:34:07,766
@@ -1916,7 +1916,7 @@ and I don't want to complicate things, so
 
 480
 00:34:45,100 --> 00:34:49,600
- I'm just going to use GregTech pipes, it should work hopefully
+I'm just going to use GregTech pipes, it should work hopefully
 
 481
 00:34:50,366 --> 00:34:52,900
@@ -1960,7 +1960,7 @@ guess I will find out
 
 491
 00:35:32,300 --> 00:35:39,066
- okay, uh, with an LCR, it should still have perfect overclock if that game update didn't mess it up
+okay, uh, with an LCR, it should still have perfect overclock if that game update didn't mess it up
 
 492
 00:35:40,466 --> 00:35:47,300
@@ -2252,7 +2252,7 @@ I have seen other things appear, but
 
 564
 00:40:29,700 --> 00:40:31,933
- yeah if you play you will notice those things
+yeah if you play you will notice those things
 
 565
 00:40:31,933 --> 00:40:35,133
