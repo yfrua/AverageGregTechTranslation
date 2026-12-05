@@ -274,6 +274,8 @@ optional arguments:
                         CPU fallback: int8)
   --language            Language code (default: en)
   --beam-size           Beam width (default: 5)
+  --initial-prompt      Prompt to anchor punctuation, casing, and domain terms
+                        (defaults to GTNH terms; pass '' to disable)
   --reuse-words         Skip ASR; rebuild cues from the existing .words.json
 ```
 
@@ -292,12 +294,13 @@ Implemented in `transcribe_semantic.py::build_cues`; limits mirror
 `scripts/subtitle_lint.py`:
 
 - **One line per cue** — no two-line wrapping (guidelines.md).
+- **Silence splitting** — gaps >= 0.8s split utterances before sentence grouping.
 - **Split priority**: sentence end (`.?!…`) > clause boundary (`,` `;` `:` `—`)
-  > speech pause (≥0.35 s) > breath-point force-split (pathological runs only).
-- **Lengths**: pack to ≤95 chars per cue (leaves headroom so the Chinese
-  translation sharing the timecode fits <32 CJK chars); 110 is the hard cap.
-  A single clause with no boundary inside may exceed 110 rather than be
-  force-split mid-thought (lint warns; accepted case-by-case).
+  > speech pause (>= 0.25s) > breath-point force-split (penalizing dangling end words).
+- **Lengths & duration**: pack to <= 70 chars per cue (leaves headroom so the
+  Chinese translation sharing the timecode fits < 32 CJK chars); 105 is the hard
+  cap and 8.0s is the max cue duration. A single clause with no boundary inside
+  may exceed 105 rather than be force-split mid-thought.
 - **Timing**: raw word timestamps — no minimum duration, no gap chaining;
   flash-frame warnings from the linter are accepted.
 - **Punctuation**: trailing `.` and `,` stripped, `?` `!` `...` `—` kept,
