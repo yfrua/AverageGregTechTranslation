@@ -3,39 +3,50 @@ name: transcribe-subtitle
 description: Transcribe audio to an English .srt using whisper/transcribe_semantic.py, then listen to the audio to fix timelines and mis-transcribed words. Use when transcribing audio/video or polishing an English .srt transcription.
 ---
 
-Produce an accurate, lint-clean English `.srt` from an audio or video file in two stages: automated `faster-whisper` transcription with semantic cue splitting, followed by direct audio listening and manual correction.
+Produce an accurate, lint-clean English `.srt` from an audio or video file in three stages: automated `faster-whisper` transcription with semantic cue splitting, focused 1–2 minute audio listening with word-timestamp-aligned cue rewriting, and strict linting.
 
-## Step 1: Generate raw `.srt` with `transcribe_semantic.py`
+## Step 1: Generate raw `.srt` and `.words.json`
 
-Run [whisper/transcribe_semantic.py](../../../whisper/transcribe_semantic.py) on the media file:
+Run [whisper/transcribe_semantic.py](../../../whisper/transcribe_semantic.py) on the media file (use the `whisper` conda environment Python if system `python3` lacks `faster_whisper`):
 
 ```bash
 python3 whisper/transcribe_semantic.py <media> --model-dir whisper/models/faster-whisper-large-v3
 ```
 
 - Pass `--out-prefix <path-prefix>` to write outputs elsewhere (defaults to the input stem).
-- Pass `--reuse-words` if `<stem>.words.json` already exists and you only want to rebuild cues.
-- If a raw `.srt` is already provided, skip to Step 2.
+- Pass `--initial-prompt` to override the default GTNH prompt when transcribing non-GTNH series (such as RDR or TFG), or `--initial-prompt ''` to disable it.
+- Pass `--reuse-words` if `<prefix>.words.json` already exists and you only want to rebuild cues.
+- Keep `<prefix>.words.json` on disk through Step 2 for exact word-level timestamps. If a raw `.srt` is already provided, skip to Step 2.
 
-## Step 2: Listen to the audio and fix timelines & words
+## Step 2: Listen in 1–2 minute windows and review every cue
 
 1. **Check domain terminology** to spot phonetic Whisper errors on GregTech/Minecraft terms:
    ```bash
-   python3 scripts/terms_lookup.py --offline <en.srt>
+   python3 scripts/terms_lookup.py --offline <raw.srt>
    ```
-2. **Listen directly to the audio** (read the audio file—or `ffmpeg`-sliced segments around suspect cues—with `read_file`) and compare against `<en.srt>`:
-   - **Fix timelines**: align cue start/end times to actual speech, split overly long cues, and remove silent/hallucinated cues.
-   - **Fix mis-transcribed words**: correct speech-to-text errors (especially mod/item names), while keeping the speaker's natural grammar and contractions (`I'm`, `don't`, `He don't know`).
-   - **Mark uncertainty**: wrap unclear words in `()` so downstream translators know what was ambiguous in the audio.
-   - **Follow EN style** in [guidelines.md](../../../guidelines.md) (Section 三): lowercase on split continuation cues, no trailing `.` or `,`, keep `?`, `!`, `...`, `—`.
-3. **Lint and auto-fix**:
+2. **Partition audio and cues into 90–120s windows**:
+   - Slice the media into 90–120s audio chunks in a scratch directory using `ffmpeg -y -v error -ss <pad_start> -to <pad_end> -i <media> -c copy <out>`, adding ~3s of audio padding before the window's first cue and after its last cue.
+   - Partition `<raw.srt>` cues strictly by start time so each cue belongs to exactly one window, and attach the overlapping slice of `<prefix>.words.json` plus 1-cue `prev`/`next` read-only text context.
+   - For episodes longer than ~10 minutes, process windows in parallel with `run_workflow` (batched in groups of 5–6 to respect rate limits) using `model="pro"` so each worker gives focused attention to its 1–2 minute clip.
+3. **Review and rewrite every cue in every window**:
+   - **Full-window review**: Listen to the entire window audio via `read_file` and verify every cue (only transcribe cues assigned to the window; leave padded context cues untouched).
+   - **Exact timestamps from `.words.json`**: Derive `start` and `end` times from spoken word boundaries in `<prefix>.words.json` whenever splitting, merging, or adjusting cues (never interpolate timestamps proportionally by character count).
+   - **Pacing & phrasing**: Keep each cue to 1–2 natural clauses (~2–4s, target 30–75 chars, under 105 chars and <= 8s), split multi-sentence or >8s cues at spoken pauses, and keep words like `and`, `so`, `which`, `I`, `the` attached to the clause they begin.
+   - **Accuracy & style**: Fix mis-transcribed words and mod/item names; preserve natural spoken grammar and contractions (`I'm`, `don't`, `He don't know`); wrap genuinely unclear words in `()`. Follow [guidelines.md](../../../guidelines.md) (Section 三): capitalize `I`/`I'm` and sentence starts, keep split continuation cues lowercase, omit leading/trailing spaces and trailing `.` or `,`, and keep `?`, `!`, `...`, `—`.
+4. **Stitch windows**: Concatenate window cues in chronological order, clamp any tiny boundary overlap if adjacent windows meet, renumber `1..N`, and write `<en.srt>`.
+
+## Step 3: Lint, resolve warnings, and clean up
+
+1. Run auto-fix and lint:
    ```bash
    python3 scripts/subtitle_lint.py --fix <en.srt>
+   python3 scripts/subtitle_lint.py <en.srt>
    ```
-   Resolve any remaining reported issues until `subtitle_lint.py` exits with code 0.
+2. Resolve every hard violation and every `style/en-case`, `timing/duration`, `style/length`, and `timing/flash-frame` warning (only leave a `style/length` warning if a single indivisible fast clause genuinely exceeds 110 chars).
+3. Remove intermediate `<prefix>.raw.srt`, `<prefix>.raw.txt`, and `<prefix>.words.json` from the repo directory once `<en.srt>` is finalized.
 
 ## Done when
 
-- Cue timelines match the spoken audio and mis-transcribed words are corrected.
-- Spoken grammar and `()` uncertainty markers are preserved.
-- `python3 scripts/subtitle_lint.py <en.srt>` exits 0.
+- Every 1–2 minute audio window was listened to and every cue reviewed.
+- All split/merged cue timestamps come from `.words.json` / actual speech timing.
+- `python3 scripts/subtitle_lint.py <en.srt>` exits 0 with 0 hard violations and 0 `style/en-case`, `timing/duration`, or `timing/flash-frame` warnings.

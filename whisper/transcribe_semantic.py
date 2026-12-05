@@ -3,10 +3,12 @@
 
 Cue-building policy (see whisper/README.md):
   * one line per cue, no wrapping
+  * split on silence gaps >= 0.8s before sentence grouping
   * break priority: sentence end > clause boundary > speech pause
-  * pack to <= 95 chars (translation headroom for <32 CJK chars);
-    110 is the hard cap; a clause with no boundary inside may exceed it
-    (lint warns, that is accepted) rather than being force-split
+  * pack to <= 70 chars (translation headroom for <32 CJK chars);
+    105 is the hard cap and 8.0s is the max cue duration; a single
+    clause with no boundary inside may exceed 105 chars rather than
+    being force-split mid-thought
   * timing = raw word timestamps (no min/max duration, no gap chaining)
   * guidelines-compliant punctuation: trailing "." and "," stripped,
     "?"/"!"/"..."/"—" kept; casing comes from ASR plus the manual review pass
@@ -19,12 +21,25 @@ from pathlib import Path
 
 from faster_whisper import WhisperModel
 
-TARGET_CHARS = 95
-HARD_CHARS = 110
-PAUSE_THRESHOLDS = (0.8, 0.5, 0.35)
+TARGET_CHARS = 70
+HARD_CHARS = 105
+SILENCE_SPLIT_SECONDS = 0.8
+MAX_CUE_SECONDS = 8.0
+PAUSE_THRESHOLDS = (0.6, 0.4, 0.25)
 
 SENTENCE_ENDINGS = (".", "?", "!", "。", "？", "！")
 CLAUSE_ENDINGS = (",", ";", ":", "—", "–")
+DANGLING_END_WORDS = {
+    "i", "a", "an", "the", "and", "or", "but", "so",
+    "to", "of", "in", "on", "for", "with", "that",
+    "which", "because", "if", "when",
+}
+DEFAULT_INITIAL_PROMPT = (
+    "Welcome back to GTNH, GregTech: New Horizons. "
+    "Today we're working on AE2, P2P tunnels, EBF, LSC, Vacuum Freezer, "
+    "LV, MV, HV, EV, IV, LuV, ZPM, tungsten steel, plat line, sunnarium, "
+    "HSS-G, TPV, Matter Manipulator, and personal dimension."
+)
 
 
 def joined_text(words: list[dict]) -> str:
@@ -94,7 +109,8 @@ def force_split_breaths(words: list[dict], n_parts: int) -> list[list[dict]]:
             if acc > goal + target:
                 break
             gap = words[i + 1]["start"] - words[i]["end"]
-            cost = abs(acc - goal) - min(gap, 0.25) * 80.0
+            end_penalty = 25.0 if normalize_word(words[i]["word"]) in DANGLING_END_WORDS else 0.0
+            cost = abs(acc - goal) - min(gap, 0.25) * 80.0 + end_penalty
             if cost < best_cost:
                 best_cost, best_i = cost, i
         if best_i is None:
@@ -111,34 +127,47 @@ def force_split_breaths(words: list[dict], n_parts: int) -> list[list[dict]]:
 
 
 def split_oversize(chunk: list[dict]) -> list[list[dict]]:
-    """Reduce an over-HARD chunk: split at the coarsest pause threshold that
-    yields >1 part, pack, then recurse into parts still over the cap. A run
-    with no boundary inside is kept when <= 2x hard cap (accepted over-length
-    per policy) and force-split at breath points beyond that."""
+    """Reduce an over-HARD or over-MAX_CUE_SECONDS chunk: split at the coarsest
+    pause threshold that yields >1 part, pack, then recurse into parts still
+    over the limits. A run with no pause inside is kept when <= 2x hard cap
+    and <= MAX_CUE_SECONDS, and force-split at breath points beyond that."""
     total = len(joined_text(chunk))
-    if total <= HARD_CHARS:
+    dur = chunk[-1]["end"] - chunk[0]["start"]
+    if total <= HARD_CHARS and dur <= MAX_CUE_SECONDS:
         return [chunk]
     for threshold in PAUSE_THRESHOLDS:
         parts = split_pauses(chunk, threshold)
         if len(parts) > 1:
+            packed = pack(parts, TARGET_CHARS, MAX_CUE_SECONDS)
+            if len(packed) <= 1:
+                continue
             out = []
-            for p in pack(parts, TARGET_CHARS):
-                if len(joined_text(p)) <= HARD_CHARS:
+            for p in packed:
+                p_dur = p[-1]["end"] - p[0]["start"]
+                if len(joined_text(p)) <= HARD_CHARS and p_dur <= MAX_CUE_SECONDS:
                     out.append(p)
                 else:
                     out.extend(split_oversize(p))
             return out
-    if total <= 2 * HARD_CHARS:
+    if total <= 2 * HARD_CHARS and dur <= MAX_CUE_SECONDS:
         return [chunk]
-    return force_split_breaths(chunk, math.ceil(total / TARGET_CHARS))
+    n_parts = max(math.ceil(total / TARGET_CHARS), math.ceil(dur / MAX_CUE_SECONDS))
+    return force_split_breaths(chunk, n_parts)
 
 
-def pack(items: list[list[dict]], limit: int) -> list[list[dict]]:
+def pack(
+    items: list[list[dict]], limit: int, max_seconds: float = None
+) -> list[list[dict]]:
     packed = []
     current: list[dict] = []
     for item in items:
         candidate = current + item
-        if current and len(joined_text(candidate)) > limit:
+        over_chars = len(joined_text(candidate)) > limit
+        over_dur = (
+            max_seconds is not None
+            and (candidate[-1]["end"] - candidate[0]["start"]) > max_seconds
+        )
+        if current and (over_chars or over_dur):
             packed.append(current)
             current = list(item)
         else:
@@ -149,7 +178,7 @@ def pack(items: list[list[dict]], limit: int) -> list[list[dict]]:
 
 
 def make_cue(words: list[dict]) -> dict:
-    text = joined_text(words)
+    text = joined_text(words).strip()
     stripped = text.rstrip()
     if stripped.endswith("..."):
         pass
@@ -157,7 +186,7 @@ def make_cue(words: list[dict]) -> dict:
         text = stripped[:-1].rstrip()
     elif stripped.endswith(","):
         text = stripped[:-1].rstrip()
-    return {"start": words[0]["start"], "end": words[-1]["end"], "text": text}
+    return {"start": words[0]["start"], "end": words[-1]["end"], "text": text.strip()}
 
 
 def normalize_word(token: str) -> str:
@@ -194,6 +223,8 @@ def merge_fragments(cues: list[dict]) -> list[dict]:
             and len(words_cur) <= 3
             and words_cur
             and words_cur[0][:1].islower()
+            and cue["start"] - out[-1]["end"] < SILENCE_SPLIT_SECONDS
+            and cue["end"] - out[-1]["start"] <= MAX_CUE_SECONDS
             and len(out[-1]["text"]) + 1 + len(cue["text"]) <= HARD_CHARS
         ):
             prev = out[-1]
@@ -219,7 +250,11 @@ def merge_fragments(cues: list[dict]) -> list[dict]:
             and i + 1 < len(out)
         ):
             nxt = out[i + 1]
-            if len(cue["text"]) + 1 + len(nxt["text"]) <= TARGET_CHARS:
+            if (
+                nxt["start"] - cue["end"] < SILENCE_SPLIT_SECONDS
+                and nxt["end"] - cue["start"] <= MAX_CUE_SECONDS
+                and len(cue["text"]) + 1 + len(nxt["text"]) <= TARGET_CHARS
+            ):
                 merged.append(
                     dict(
                         cue,
@@ -240,18 +275,20 @@ def build_cues(words: list[dict]) -> list[dict]:
         if chunk:
             cues.append(make_cue(chunk))
 
-    for sentence in group_sentences(words):
-        if len(joined_text(sentence)) <= TARGET_CHARS:
-            emit(sentence)
-            continue
-        clauses = split_clauses(sentence)
-        if len(clauses) == 1:
-            for chunk in split_oversize(sentence):
-                emit(chunk)
-            continue
-        for chunk in pack(clauses, TARGET_CHARS):
-            for piece in split_oversize(chunk):
-                emit(piece)
+    for utterance in split_pauses(words, SILENCE_SPLIT_SECONDS):
+        for sentence in group_sentences(utterance):
+            dur = sentence[-1]["end"] - sentence[0]["start"]
+            if len(joined_text(sentence)) <= TARGET_CHARS and dur <= MAX_CUE_SECONDS:
+                emit(sentence)
+                continue
+            clauses = split_clauses(sentence)
+            if len(clauses) == 1:
+                for chunk in split_oversize(sentence):
+                    emit(chunk)
+                continue
+            for chunk in pack(clauses, TARGET_CHARS, MAX_CUE_SECONDS):
+                for piece in split_oversize(chunk):
+                    emit(piece)
     return merge_fragments(dedup_echoes(cues))
 
 
@@ -289,6 +326,11 @@ def main():
     ap.add_argument("--language", default="en")
     ap.add_argument("--beam-size", type=int, default=5)
     ap.add_argument(
+        "--initial-prompt",
+        default=DEFAULT_INITIAL_PROMPT,
+        help="Prompt to anchor punctuation, casing, and domain terms (pass '' to disable)",
+    )
+    ap.add_argument(
         "--reuse-words",
         action="store_true",
         help="skip ASR; rebuild cues from the existing .words.json",
@@ -317,6 +359,7 @@ def main():
             beam_size=args.beam_size,
             temperature=0.0,
             condition_on_previous_text=False,
+            initial_prompt=args.initial_prompt or None,
             word_timestamps=True,
             vad_filter=True,
             vad_parameters={"min_silence_duration_ms": 500},
@@ -338,14 +381,16 @@ def main():
         print()
         info_duration = info.duration
 
+    json_path = stem.with_suffix(".words.json")
+    if not args.reuse_words:
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(words, f)
+
     cues = build_cues(words)
     srt_path = stem.with_suffix(".raw.srt")
     txt_path = stem.with_suffix(".raw.txt")
-    json_path = stem.with_suffix(".words.json")
     write_srt(cues, srt_path)
     write_txt(cues, txt_path)
-    with open(json_path, "w", encoding="utf-8") as f:
-        json.dump(words, f)
 
     lengths = [len(c["text"]) for c in cues]
     print(f"Duration: {info_duration:.1f}s")

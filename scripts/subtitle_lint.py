@@ -9,28 +9,28 @@ Structure checks:
 
 Style checks (per text line, from guidelines.md):
   English:
+    * no leading or trailing whitespace
     * no trailing "." or "," (but "...", "?", "!", "—" are kept)
   Chinese:
+    * no leading or trailing whitespace
     * no trailing "。"
     * no mid-sentence "，" (use spaces instead)
     * full-width "？" "！" "……" "（）" (no half-width "?" "!" "..." "(" ")")
     * a space separates Chinese from non-Chinese characters
 
-Length checks (soft warnings, do not affect exit code):
-  English: < 110 characters (spaces counted)
-  Chinese: < 32 CJK characters
+Length, casing, and timing checks (soft warnings, do not affect exit code):
+  * style/length: English < 110 chars (spaces counted); Chinese < 32 CJK chars
+  * style/en-case: standalone lowercase pronoun "i" / "i'm" / "i've" / "i'll" / "i'd"
+  * timing/duration: cue lasts > 10s
+  * timing/flash-frame: gap between two consecutive cues is 2-4 frames at 30 fps
 
-Flash frame check (soft warning, does not affect exit code):
-  warns when the gap between two consecutive cues is 2-4 frames at 30 fps,
-  which may cause a visible flash on screen
+With --fix, auto-fixable style violations (EN/leading-space, EN/punct,
+ZH/leading-space, ZH/punct, ZH/comma, ZH/halfwidth, ZH/space) and flash
+frame gaps (2-3 frames snapped to 0, 4 frames expanded to 5) are rewritten
+in place. Structure issues and soft warnings are never auto-fixed.
 
-With --fix, auto-fixable style violations (EN/punct, ZH/punct, ZH/comma,
-ZH/halfwidth, ZH/space) and flash frame gaps (2-3 frames snapped to 0,
-4 frames expanded to 5) are rewritten in place. Structure issues and
-length warnings are never auto-fixed.
-
-Exit code is non-zero if any hard violation is found. Soft length warnings,
-flash frame warnings, and EN/CN pairing warnings (count or timecode) do not fail.
+Exit code is non-zero if any hard violation is found. Soft warnings
+and EN/CN pairing warnings (count or timecode) do not fail.
 """
 
 import argparse
@@ -43,6 +43,9 @@ LATIN_RE = re.compile(r"[\u0041-\u024f]")
 NOT_SPACED_CJK = re.compile(
     r"(?<=[\u4e00-\u9fff])[\u0041-\u024f0-9]|[\u0041-\u024f0-9](?=[\u4e00-\u9fff])"
 )
+LOWERCASE_I_RE = re.compile(
+    r"(?<![A-Za-z0-9_'/.\(-])i(?:'(?:m|ve|ll|d))?(?![A-Za-z0-9_'/.\)-])"
+)
 
 TIMECODE_RE = re.compile(
     r"^\d{2}:\d{2}:\d{2}[,.]\d{3}\s*-->\s*\d{2}:\d{2}:\d{2}[,.]\d{3}$"
@@ -51,6 +54,7 @@ INDEX_RE = re.compile(r"^\d+$")
 
 EN_CHAR_LIMIT = 110
 ZH_CJK_LIMIT = 32
+MAX_CUE_DURATION_MS = 10000
 
 FPS = 30
 FLASH_FRAME_MIN_FRAMES = 2
@@ -76,31 +80,27 @@ class Cue:
 
 
 def fix_english(line):
-    new = line.rstrip()
-    stripped = new.strip()
-    lead = new[: len(new) - len(new.lstrip())]
+    stripped = line.strip()
     if not stripped:
-        return new
+        return line.rstrip()
     if stripped.endswith(","):
         stripped = stripped[:-1]
     elif stripped.endswith(".") and not stripped.endswith("..."):
         stripped = stripped[:-1]
-    return lead + stripped
+    return stripped
 
 
 def fix_chinese(line):
-    new = line.rstrip()
-    stripped = new.strip()
-    lead = new[: len(new) - len(new.lstrip())]
+    stripped = line.strip()
     if not stripped:
-        return new
+        return line.rstrip()
     if stripped.endswith("。"):
         stripped = stripped[:-1]
     stripped = stripped.replace("，", " ")
     stripped = stripped.replace("...", "……").replace("?", "？").replace("!", "！")
     stripped = stripped.replace("(", "（").replace(")", "）")
     stripped = space_cjk_latin(stripped)
-    return lead + stripped
+    return stripped
 
 
 def space_cjk_latin(text):
@@ -220,6 +220,10 @@ def style_english(line, lineno, filepath, errors, start_time=None):
     stripped = line.strip()
     if not stripped:
         return
+    if line != line.lstrip():
+        errors.append(
+            (filepath, lineno, "EN/leading-space", "remove leading whitespace", start_time)
+        )
     if stripped.endswith(","):
         errors.append(
             (filepath, lineno, "EN/punct", "remove trailing comma", start_time)
@@ -234,6 +238,10 @@ def style_chinese(line, lineno, filepath, errors, start_time=None):
     stripped = line.strip()
     if not stripped:
         return
+    if line != line.lstrip():
+        errors.append(
+            (filepath, lineno, "ZH/leading-space", "remove leading whitespace", start_time)
+        )
     if stripped.endswith("。"):
         errors.append(
             (filepath, lineno, "ZH/punct", "remove trailing 。", start_time)
@@ -394,6 +402,16 @@ def lint_one(filepath):
                 style_english(
                     text_line, lineno, filepath, errors, cue.start_time
                 )
+                if LOWERCASE_I_RE.search(text_line):
+                    warnings.append(
+                        (
+                            filepath,
+                            lineno,
+                            "style/en-case",
+                            "capitalize standalone pronoun 'I'",
+                            cue.start_time,
+                        )
+                    )
 
     # --- length warnings (soft) per cue ---
     for cue in cues:
@@ -445,6 +463,18 @@ def lint_one(filepath):
         if ms is None:
             continue
         start_ms, end_ms = ms
+        dur_ms = end_ms - start_ms
+        if dur_ms > MAX_CUE_DURATION_MS:
+            warnings.append(
+                (
+                    filepath,
+                    cue.idx_lineno,
+                    "timing/duration",
+                    "cue lasts %.1fs (limit <= %.0fs)"
+                    % (dur_ms / 1000.0, MAX_CUE_DURATION_MS / 1000.0),
+                    cue.start_time,
+                )
+            )
         if prev_end is not None and start_ms > prev_end:
             gap_ms = start_ms - prev_end
             if (

@@ -18,8 +18,13 @@ def test_fix_english_keeps_kept_punctuation():
     assert sl.fix_english("I was gonna\u2014") == "I was gonna\u2014"
 
 
-def test_fix_english_keeps_leading_whitespace():
-    assert sl.fix_english("  Hello.") == "  Hello"
+def test_fix_english_drops_leading_whitespace():
+    assert sl.fix_english("  Hello.") == "Hello"
+    assert sl.fix_english("\tHello") == "Hello"
+
+
+def test_fix_chinese_drops_leading_whitespace():
+    assert sl.fix_chinese("  我们走吧。") == "我们走吧"
 
 
 # ---------------------------------------------------------------------------
@@ -104,6 +109,18 @@ def test_style_english_accepts_kept_punct():
     for l in ("Really?", "Run!", "Wait...", "I was gonna\u2014"):
         sl.style_english(l, 1, "f.srt", errors)
     assert errors == []
+
+
+def test_style_english_flags_leading_space():
+    errors = []
+    sl.style_english("  Hello", 1, "f.srt", errors)
+    assert [e[2] for e in errors] == ["EN/leading-space"]
+
+
+def test_style_chinese_flags_leading_space():
+    errors = []
+    sl.style_chinese("  你好", 1, "f.srt", errors)
+    assert [e[2] for e in errors] == ["ZH/leading-space"]
 
 
 def test_style_chinese_flags_each_violation():
@@ -591,3 +608,50 @@ def test_fix_flash_frames_ignores_comment_cues(tmp_path):
     assert "00:00:00,000 --> 00:00:01,100" in content
     assert "00:00:01,100 --> 00:00:02,000" in content
     assert "00:00:02,100 --> 00:00:03,000" in content
+
+
+def test_fix_one_drops_leading_space(tmp_path):
+    srt = (
+        "1\n00:00:00,000 --> 00:00:02,000\n  hello world\n\n"
+        "2\n00:00:00,000 --> 00:00:02,000\n\t大家好\n\n"
+    )
+    p = _write(tmp_path, srt)
+    assert sl.fix_one(p) == 2
+    with open(p, encoding="utf-8") as fh:
+        content = fh.read()
+    assert "\nhello world\n" in content
+    assert "\n大家好\n" in content
+    errors, warnings = sl.lint_one(p)
+    assert errors == []
+    assert warnings == []
+
+
+def test_lint_en_case_warning(tmp_path):
+    srt = (
+        "1\n00:00:00,000 --> 00:00:02,000\ni think\n\n"
+        "2\n00:00:02,000 --> 00:00:04,000\nthen i'm going\n\n"
+        "3\n00:00:04,000 --> 00:00:06,000\nI think so\n\n"
+        "4\n00:00:06,000 --> 00:00:08,000\ni.e. foo (i) x-i\n\n"
+    )
+    errors, warnings = sl.lint_one(_write(tmp_path, srt))
+    assert errors == []
+    case_warns = [w for w in warnings if w[2] == "style/en-case"]
+    assert len(case_warns) == 2
+    assert case_warns[0][1] == 3
+    assert case_warns[1][1] == 7
+
+
+def test_lint_duration_warning(tmp_path):
+    srt = (
+        "1\n00:00:00,000 --> 00:00:12,000\nway too long\n\n"
+        "2\n00:00:12,000 --> 00:00:22,000\njust fine\n\n"
+        "3\n00:00:00,000 --> 00:00:12,000\n太长了\n\n"
+        "4\n00:00:12,000 --> 00:00:22,000\n刚好\n\n"
+        "5\n00:00:25,000 --> 00:00:40,000\n（注释超过十秒忽略）\n\n"
+    )
+    errors, warnings = sl.lint_one(_write(tmp_path, srt))
+    assert errors == []
+    dur_warns = [w for w in warnings if w[2] == "timing/duration"]
+    assert len(dur_warns) == 1
+    assert dur_warns[0][1] == 1
+    assert "12.0s" in dur_warns[0][3]
