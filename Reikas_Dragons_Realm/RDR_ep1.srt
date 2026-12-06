@@ -464,7 +464,7 @@ And, exactly when we finished the setup, something went wrong
 
 117
 00:08:08,466 --> 00:08:15,466
-It looks like shaft junctions can't merge the power of more than 4 generatorsuntil we gain access to Bedrockium
+It looks like shaft junctions can't merge the power of more than 4 generators until we gain access to Bedrockium
 
 118
 00:08:15,966 --> 00:08:17,600
@@ -536,7 +536,7 @@ So, our next option is to make a microturbine
 
 135
 00:09:28,300 --> 00:09:34,200
-that burns jet fuel and works at 131,000 rpms
+that burns jet fuel and works at 131,000 RPMs
 
 136
 00:09:34,966 --> 00:09:38,166
