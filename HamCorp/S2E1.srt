@@ -1,0 +1,2428 @@
+1
+00:00:00,210 --> 00:00:04,670
+In 2024, I started this company to play GregTech New Horizons
+
+2
+00:00:05,300 --> 00:00:10,120
+I wanted to produce a training manual for HamCorp employees such as yourself to learn from
+
+3
+00:00:10,120 --> 00:00:14,460
+to show you that GTNH is not this impassable wall that couldn't be overcome
+
+4
+00:00:16,240 --> 00:00:18,220
+Over the course of the next year and a half
+
+5
+00:00:18,380 --> 00:00:22,520
+I learned a lot of new things, improved my building skills, problem-solving skills
+
+6
+00:00:22,720 --> 00:00:25,440
+and even ended up becoming a developer for GTNH
+
+7
+00:00:25,600 --> 00:00:28,980
+And ultimately, we went all the way to the end
+
+8
+00:00:29,550 --> 00:00:30,160
+We did it
+
+9
+00:00:30,340 --> 00:00:34,200
+We maximized profits for shareholders by finally constructing a Stargate
+
+10
+00:00:35,620 --> 00:00:38,260
+I've finished a few other modpacks since then as well
+
+11
+00:00:38,260 --> 00:00:39,980
+but there are still more that I want to do
+
+12
+00:00:40,200 --> 00:00:41,780
+But those are going to have to wait
+
+13
+00:00:42,080 --> 00:00:44,500
+Because this modpack... man
+
+14
+00:00:45,470 --> 00:00:48,730
+Just when I thought I was out, they pull me back in
+
+15
+00:00:49,610 --> 00:00:52,570
+GTNH has been updated to version 2.9
+
+16
+00:00:53,030 --> 00:00:55,450
+The old training manual is now outdated
+
+17
+00:00:55,750 --> 00:00:59,350
+And of course, all employees must go through periodic retraining
+
+18
+00:00:59,650 --> 00:01:03,010
+So, welcome to the new and improved HamCorp training manual
+
+19
+00:01:03,840 --> 00:01:05,240
+Welcome back to the office
+
+20
+00:01:33,650 --> 00:01:34,990
+Welcome back, employees
+
+21
+00:01:35,730 --> 00:01:37,190
+This might be a bit of a surprise
+
+22
+00:01:37,630 --> 00:01:41,290
+I said I was going to do Supersymmetry, but 2.9 came out
+
+23
+00:01:41,290 --> 00:01:44,110
+and I, to be honest, I just couldn't resist
+
+24
+00:01:44,450 --> 00:01:47,750
+So, apologies to everyone who was hoping for Supersymmetry
+
+25
+00:01:47,790 --> 00:01:50,830
+That will probably happen in the future, but for now, we're back home
+
+26
+00:01:51,210 --> 00:01:55,370
+In a fresh new world, with a whole bunch of quests to complete
+
+27
+00:01:55,370 --> 00:01:57,930
+Now, I don't have a lot of time before nighttime
+
+28
+00:01:57,930 --> 00:02:00,330
+so I'm actually going to get a shelter together
+
+29
+00:02:00,790 --> 00:02:04,570
+I'm gonna get my wood tools, I'm gonna get my soft mallet, I'm gonna get my bed
+
+30
+00:02:04,730 --> 00:02:07,703
+The bed would be huge, of course, because it allows me to skip the night
+
+31
+00:02:07,870 --> 00:02:11,690
+Oh, and if you are new to my channel, welcome, and welcome to GTNH
+
+32
+00:02:12,070 --> 00:02:13,430
+This is the recipe for a bed
+
+33
+00:02:13,910 --> 00:02:15,570
+Needs planks, carpets, and a fence
+
+34
+00:02:16,090 --> 00:02:19,050
+And as you can see, I need another tool here, a soft mallet
+
+35
+00:02:19,290 --> 00:02:21,110
+This can be made with a bunch of different materials
+
+36
+00:02:21,270 --> 00:02:22,710
+I will be making a wood one to start
+
+37
+00:02:22,710 --> 00:02:25,830
+so, just a whole lot of wood and a little bit of wool
+
+38
+00:02:25,830 --> 00:02:28,270
+I don't know if I'm gonna get the wool, but we'll see
+
+39
+00:02:29,230 --> 00:02:29,880
+I'm gonna get started
+
+40
+00:02:30,620 --> 00:02:33,960
+Now, as I'm exploring, or as you're exploring, I should say
+
+41
+00:02:33,960 --> 00:02:35,660
+this is a training manual, after all
+
+42
+00:02:35,950 --> 00:02:37,400
+you're going to find a bunch of gardens
+
+43
+00:02:38,150 --> 00:02:39,320
+Right click these to pick them up
+
+44
+00:02:39,320 --> 00:02:40,880
+You can also left click them to break them
+
+45
+00:02:40,880 --> 00:02:42,620
+but that makes a bunch of different crops
+
+46
+00:02:43,030 --> 00:02:44,480
+I do want those, but not yet
+
+47
+00:02:44,480 --> 00:02:46,360
+so I'm gonna right click them to pick them up instead
+
+48
+00:02:47,150 --> 00:02:49,320
+Now, I will say, I did scout the seed out
+
+49
+00:02:49,700 --> 00:02:52,400
+It is the usual HamCorp seed that I always use
+
+50
+00:02:52,620 --> 00:02:54,960
+but I did look for a nice location, and this is what I found
+
+51
+00:02:56,120 --> 00:02:57,690
+There's a nice village here, some mountains
+
+52
+00:02:58,620 --> 00:03:01,210
+Distant Horizons to make things look so nice
+
+53
+00:03:01,780 --> 00:03:03,990
+I'll talk about all the different config changes I've made as well
+
+54
+00:03:03,990 --> 00:03:06,650
+later on in the night, when I'm just waiting for daytime
+
+55
+00:03:06,900 --> 00:03:08,370
+For now, I am going to raid this village
+
+56
+00:03:10,080 --> 00:03:12,350
+Some food... Gonna take the chest as well, actually
+
+57
+00:03:13,280 --> 00:03:15,140
+I'm also gonna move my Waila to the top
+
+58
+00:03:15,380 --> 00:03:16,220
+I like having it up here
+
+59
+00:03:16,700 --> 00:03:17,440
+I'm gonna take this door
+
+60
+00:03:18,550 --> 00:03:19,980
+Oh, and this carpet, for the bed
+
+61
+00:03:20,680 --> 00:03:23,900
+In fact, these fence posts, I might just be able to make a bed right now
+
+62
+00:03:24,730 --> 00:03:26,680
+The only thing I haven't found is flint
+
+63
+00:03:27,080 --> 00:03:30,680
+and I need flint because the crafting table recipe is two
+
+64
+00:03:30,680 --> 00:03:31,620
+flint and two logs
+
+65
+00:03:32,340 --> 00:03:35,180
+Ooh, if you find any cotton on your travels, pick that up
+
+66
+00:03:35,560 --> 00:03:38,140
+You are going to need a lot of cotton in your playthrough
+
+67
+00:03:39,280 --> 00:03:42,880
+Also, while you're traveling, you may see some trees with fruits on them
+
+68
+00:03:43,680 --> 00:03:46,820
+If you happen to see one with coconut, make note of that
+
+69
+00:03:47,220 --> 00:03:49,560
+Coconut is very important for a specific quest
+
+70
+00:03:50,320 --> 00:03:53,080
+We'll talk about what that quest is pretty soon, actually
+
+71
+00:03:53,600 --> 00:03:56,500
+But for now, I'm going to stick to my singular-minded goal
+
+72
+00:03:56,500 --> 00:03:58,560
+of getting some gravel so I can make a bed
+
+73
+00:03:59,560 --> 00:04:02,260
+Aha! Here is a brick house
+
+74
+00:04:02,440 --> 00:04:07,100
+It seems that my search for a bed has actually come to a conclusion
+
+75
+00:04:07,100 --> 00:04:10,660
+because these houses have beds inside
+
+76
+00:04:11,080 --> 00:04:13,360
+I just need to find a way in... maybe here
+
+77
+00:04:15,980 --> 00:04:18,400
+I am still going to have to actually craft a bed, though
+
+78
+00:04:18,580 --> 00:04:20,080
+So this isn't going to finish the quest
+
+79
+00:04:20,260 --> 00:04:22,740
+but at least I have a bed, and that is important
+
+80
+00:04:23,200 --> 00:04:25,080
+There's also a bunch of loot in this chest
+
+81
+00:04:25,320 --> 00:04:27,360
+some nice stuff, some armor, a weapon
+
+82
+00:04:27,660 --> 00:04:31,260
+The bricks are also going to be very useful, but not for a little while
+
+83
+00:04:31,740 --> 00:04:33,260
+This cake is gonna be useful right now, though
+
+84
+00:04:34,300 --> 00:04:36,080
+Uh-oh, sun's about to set
+
+85
+00:04:36,620 --> 00:04:40,600
+It's about to get a lot more dangerous here, and a lot harder to see
+
+86
+00:04:41,100 --> 00:04:44,300
+and it's going to absolutely, absolutely destroy the bitrate on this video
+
+87
+00:04:44,840 --> 00:04:45,780
+So, bedtime
+
+88
+00:04:48,600 --> 00:04:50,820
+Now, I did say I made some config changes
+
+89
+00:04:51,100 --> 00:04:54,880
+Most important one is that pollution is off
+
+90
+00:04:55,540 --> 00:04:59,380
+Now, I'm known for being a big, I guess you could call it, fan of pollution
+
+91
+00:04:59,380 --> 00:05:03,460
+but realistically, I, as a video maker, should not be using it
+
+92
+00:05:03,460 --> 00:05:06,100
+because it makes the game look really, really bad
+
+93
+00:05:06,440 --> 00:05:09,920
+I will be sacrificing that entire mechanic, if you can even call it that
+
+94
+00:05:09,920 --> 00:05:11,960
+There's not really much to pollution at the moment
+
+95
+00:05:12,160 --> 00:05:16,480
+but I will be sacrificing pollution in favor of making the video a little bit more watchable
+
+96
+00:05:16,940 --> 00:05:19,960
+Besides that, I have turned off Game of Light in LootGames
+
+97
+00:05:20,220 --> 00:05:24,280
+and I'm using a custom version of the Realistic World Generation 2 mod
+
+98
+00:05:24,280 --> 00:05:26,193
+which was added to this version of GTNH
+
+99
+00:05:26,360 --> 00:05:30,020
+My version has a biome size multiplier config option
+
+100
+00:05:30,020 --> 00:05:33,280
+and I've set that to 1.7, because with Distant Horizons
+
+101
+00:05:33,280 --> 00:05:36,100
+the base biome size is just too small
+
+102
+00:05:36,100 --> 00:05:37,520
+It looks very unrealistic
+
+103
+00:05:37,920 --> 00:05:41,340
+This change will probably come to the next stable version of GTNH
+
+104
+00:05:41,340 --> 00:05:44,720
+so 2.9.1, whenever that happens to come out
+
+105
+00:05:44,720 --> 00:05:48,140
+A list of all my config changes are available on my Discord
+
+106
+00:05:48,140 --> 00:05:51,220
+so just feel free to join, ping me, and I will send them to you
+
+107
+00:05:51,980 --> 00:05:53,500
+And here's some gravel
+
+108
+00:05:54,180 --> 00:05:56,120
+Found near the water, of course, that makes sense
+
+109
+00:05:57,000 --> 00:05:58,280
+And some clay too, that's nice
+
+110
+00:05:59,350 --> 00:05:59,880
+Some flint
+
+111
+00:06:01,890 --> 00:06:02,820
+Two crafting tables
+
+112
+00:06:03,740 --> 00:06:06,380
+Don't ask why I made two, I don't really have a reason
+
+113
+00:06:06,640 --> 00:06:11,040
+A wooden pickaxe, wooden axe, wooden hoe, and wooden shovel
+
+114
+00:06:13,320 --> 00:06:14,680
+Now, here's a wooden sword quest
+
+115
+00:06:14,960 --> 00:06:18,933
+I already have a stone sword, so this quest feels a little pointless, but whatever
+
+116
+00:06:19,100 --> 00:06:19,900
+It's just a bit of wood
+
+117
+00:06:19,900 --> 00:06:20,820
+No big deal
+
+118
+00:06:21,200 --> 00:06:21,720
+Wooden sword
+
+119
+00:06:22,240 --> 00:06:22,920
+Soft mallet
+
+120
+00:06:24,020 --> 00:06:25,820
+Now, I gotta go kill some sheep
+
+121
+00:06:29,510 --> 00:06:31,410
+Ooh, here is a Thaumcraft structure
+
+122
+00:06:31,730 --> 00:06:32,810
+There is loot in there
+
+123
+00:06:33,620 --> 00:06:36,210
+Um, I'm extremely full, so I'm not going to loot it yet
+
+124
+00:06:36,210 --> 00:06:39,310
+We can do a big looting run later on once I have a little bit more shelter
+
+125
+00:06:39,310 --> 00:06:42,410
+but I want to kill some sheep
+
+126
+00:06:43,550 --> 00:06:45,260
+And now I'm going to make myself a white bed
+
+127
+00:06:47,400 --> 00:06:49,510
+The mallet isn't consumed, but it does lose some durability
+
+128
+00:06:52,580 --> 00:06:54,300
+So cool, two beds, red and white
+
+129
+00:06:54,680 --> 00:06:56,580
+Uh... kind of silly, but sure
+
+130
+00:06:57,100 --> 00:07:00,000
+And that is very nearly the entire first quest page
+
+131
+00:07:00,000 --> 00:07:02,240
+Now I am going to go set up in the village, I think
+
+132
+00:07:02,260 --> 00:07:04,540
+because that's pre-existing shelter, so I may as well
+
+133
+00:07:05,260 --> 00:07:07,380
+And then I'm going to go through all of these quests
+
+134
+00:07:07,580 --> 00:07:09,520
+probably checkmark all the information ones
+
+135
+00:07:09,740 --> 00:07:12,100
+and then we'll see where to go from there
+
+136
+00:07:16,420 --> 00:07:19,140
+Hey, I found the perfect little hole to put my shit in
+
+137
+00:07:19,820 --> 00:07:21,900
+Just gonna put down two chests right here
+
+138
+00:07:22,600 --> 00:07:25,420
+Dump all this stuff inside, I don't need like any of this
+
+139
+00:07:25,680 --> 00:07:27,800
+And now I'm going to claim all my quest rewards
+
+140
+00:07:28,460 --> 00:07:31,320
+I've gone through every single checkbox quest, I've read all of them
+
+141
+00:07:31,680 --> 00:07:35,340
+and I'm starting to set up a plan for where I want to set up the starter base
+
+142
+00:07:35,860 --> 00:07:36,800
+More on that soon
+
+143
+00:07:37,220 --> 00:07:41,040
+Let's also talk about my next progression goal, which will be the Coke Oven
+
+144
+00:07:41,380 --> 00:07:45,320
+This is going to need me to gather quite a bit of sand, gravel, and clay
+
+145
+00:07:45,640 --> 00:07:49,120
+for which I'd rather have stone tools, so let's make some stone tools
+
+146
+00:07:49,870 --> 00:07:54,060
+In fact, there is a quest here to gather 64 cobblestone
+
+147
+00:07:54,560 --> 00:07:57,030
+I should probably gather a little bit more than that
+
+148
+00:07:57,390 --> 00:07:59,390
+I've run into my first rock hive
+
+149
+00:07:59,770 --> 00:08:01,020
+This has bees in it
+
+150
+00:08:01,720 --> 00:08:05,540
+which I will actually be investing in in this playthrough
+
+151
+00:08:06,120 --> 00:08:07,290
+which I didn't really do last time
+
+152
+00:08:07,470 --> 00:08:09,590
+But for right now, I can't really mine this hive
+
+153
+00:08:09,630 --> 00:08:11,430
+so I'm just going to leave it and dig around it
+
+154
+00:08:11,630 --> 00:08:15,240
+And just like that, I have discovered a rock salt vein
+
+155
+00:08:15,620 --> 00:08:17,260
+Not the most useful thing right this moment
+
+156
+00:08:17,480 --> 00:08:20,140
+or really for about a tier of progression
+
+157
+00:08:20,360 --> 00:08:21,940
+but I am glad to have found this
+
+158
+00:08:22,280 --> 00:08:26,000
+Now, I do see on my minimap that there is a loot game nearby
+
+159
+00:08:26,600 --> 00:08:28,420
+You know what? I am going to dig my way towards that
+
+160
+00:08:30,200 --> 00:08:32,610
+Why, why did I think I could make a stone pickaxe?
+
+161
+00:08:33,560 --> 00:08:34,600
+This is GTNH
+
+162
+00:08:34,860 --> 00:08:35,620
+I need a compressor
+
+163
+00:08:36,300 --> 00:08:37,340
+I'm making a fool of myself
+
+164
+00:08:37,980 --> 00:08:41,760
+I went out and gathered some flint as well, at the cost of my entire wooden shovel
+
+165
+00:08:42,380 --> 00:08:43,560
+and now I can make a furnace
+
+166
+00:08:46,950 --> 00:08:47,500
+Grandpa?
+
+167
+00:08:48,870 --> 00:08:49,470
+Not that old
+
+168
+00:08:49,950 --> 00:08:52,400
+Well, since I can't make a stone pickaxe
+
+169
+00:08:52,400 --> 00:08:54,150
+I guess I'm going to have to make a wooden one
+
+170
+00:08:54,470 --> 00:08:55,970
+It is nearly nighttime
+
+171
+00:08:56,680 --> 00:08:58,570
+Almost another, uh, in-game hour
+
+172
+00:08:58,870 --> 00:09:00,870
+which should be enough time for me to get a little bit of wood
+
+173
+00:09:01,120 --> 00:09:02,570
+before returning home to go to bed
+
+174
+00:09:03,370 --> 00:09:06,870
+Okay, another two wooden pickaxes, a wooden shovel
+
+175
+00:09:07,600 --> 00:09:09,420
+and I'm actually going to use the rest of these planks
+
+176
+00:09:09,420 --> 00:09:12,110
+uh, as fuel for making some stone
+
+177
+00:09:12,110 --> 00:09:15,550
+When the clock strikes 18:32, I'm in bed
+
+178
+00:09:15,980 --> 00:09:18,450
+Okay, time for another day of backbreaking labor at HamCorp
+
+179
+00:09:18,950 --> 00:09:19,820
+Ooh, here it is
+
+180
+00:09:20,150 --> 00:09:21,720
+Here is the loot game
+
+181
+00:09:21,950 --> 00:09:23,850
+Uh, I think I'm a little bit too low though
+
+182
+00:09:24,350 --> 00:09:26,530
+Now, it's just a matter of digging around the walls
+
+183
+00:09:26,530 --> 00:09:29,570
+until I find two cracked walls that I can walk through
+
+184
+00:09:29,570 --> 00:09:31,230
+Oh, I think, yeah, this right here
+
+185
+00:09:32,070 --> 00:09:32,670
+I can break this
+
+186
+00:09:34,220 --> 00:09:35,060
+So, that's done
+
+187
+00:09:35,060 --> 00:09:36,820
+This is basically just a minigame
+
+188
+00:09:37,070 --> 00:09:39,450
+which is very, very, very powerful in the early game, because—
+
+189
+00:09:40,240 --> 00:09:41,680
+Oh, Sudoku!
+
+190
+00:09:44,820 --> 00:09:46,020
+You get some loot at the end of this
+
+191
+00:09:46,420 --> 00:09:48,160
+Okay, I'm gonna do this Sudoku
+
+192
+00:09:48,160 --> 00:09:48,940
+I'll see you soon
+
+193
+00:09:48,940 --> 00:09:52,070
+I was hoping for Minesweeper because I'm kind of a Minesweeper demon
+
+194
+00:09:52,720 --> 00:09:53,370
+but Sudoku it is
+
+195
+00:09:57,370 --> 00:09:58,620
+Oh, shit, it's nighttime
+
+196
+00:09:59,450 --> 00:10:01,220
+Um... that's a little scary
+
+197
+00:10:02,010 --> 00:10:03,470
+Okay, well, I'm gonna finish this up
+
+198
+00:10:04,020 --> 00:10:05,620
+I think this is the last board I need to clear
+
+199
+00:10:06,120 --> 00:10:06,720
+Enemy detected
+
+200
+00:10:09,050 --> 00:10:11,490
+Oh, the red lighting is a bit weird
+
+201
+00:10:11,490 --> 00:10:14,520
+I might— I might turn off the colored lighting, it's a bit much
+
+202
+00:10:15,000 --> 00:10:16,420
+And... done!
+
+203
+00:10:18,750 --> 00:10:20,370
+That took a painfully long amount of time
+
+204
+00:10:20,570 --> 00:10:21,720
+I might disable Sudoku
+
+205
+00:10:21,900 --> 00:10:22,320
+It's fun...
+
+206
+00:10:23,470 --> 00:10:24,420
+but it's really slow
+
+207
+00:10:24,750 --> 00:10:25,370
+Ooh, battery
+
+208
+00:10:25,800 --> 00:10:27,470
+Also some diamond spikes, that's nice
+
+209
+00:10:27,650 --> 00:10:29,050
+Red alloy ingots, that's huge
+
+210
+00:10:29,050 --> 00:10:30,370
+Rubber sheets, that's also huge
+
+211
+00:10:30,700 --> 00:10:31,820
+Mold is really nice
+
+212
+00:10:32,500 --> 00:10:32,850
+What...
+
+213
+00:10:33,900 --> 00:10:34,600
+What the hell is this?
+
+214
+00:10:34,900 --> 00:10:38,850
+And... all right, some nice giga foods
+
+215
+00:10:39,950 --> 00:10:43,070
+Item conduits are huge, diamond tanks are also really nice
+
+216
+00:10:43,550 --> 00:10:45,100
+Reinforced obsidian, eh...
+
+217
+00:10:45,600 --> 00:10:46,770
+Let me eat these Cosmic Meatballs
+
+218
+00:10:48,770 --> 00:10:52,230
+So, the more different types of food you eat in this pack, the more hearts you get
+
+219
+00:10:52,230 --> 00:10:55,910
+I think very soon I'm going to get my first additional heart
+
+220
+00:10:56,100 --> 00:10:57,400
+Also, I'm gonna take these chests
+
+221
+00:10:58,300 --> 00:10:59,910
+I think probably, once I'm in the Steam Age
+
+222
+00:10:59,910 --> 00:11:02,810
+I'm gonna go explore and do a whole bunch of these LootGames
+
+223
+00:11:03,300 --> 00:11:05,750
+And I'll show you how you can find them pretty easily on your minimap
+
+224
+00:11:06,200 --> 00:11:08,020
+Okay, but now I really need to sleep
+
+225
+00:11:11,300 --> 00:11:13,920
+And now I have a bunch of stone, so that's that quest done
+
+226
+00:11:13,920 --> 00:11:17,160
+Uh, before I go out and collect a bunch of sand and gravel
+
+227
+00:11:17,160 --> 00:11:19,400
+I'm actually going to progress down this quest path a bit
+
+228
+00:11:19,400 --> 00:11:23,420
+because at the end of it, I will get to Tinkers' tools
+
+229
+00:11:23,850 --> 00:11:25,840
+which will actually allow me to make better tools
+
+230
+00:11:25,840 --> 00:11:27,440
+Wooden tools are not cutting it
+
+231
+00:11:27,440 --> 00:11:29,480
+This means making a flint mortar
+
+232
+00:11:30,950 --> 00:11:33,210
+It also means gathering some clay, so I'm gonna go do that
+
+233
+00:11:33,600 --> 00:11:34,450
+Hey, it's an employee
+
+234
+00:11:36,420 --> 00:11:38,150
+Why aren't you in your cubicle?
+
+235
+00:11:41,030 --> 00:11:43,250
+That is the punishment for slacking here at HamCorp
+
+236
+00:11:47,580 --> 00:11:49,520
+Found my first basaltic mineral sand vein
+
+237
+00:11:49,700 --> 00:11:52,380
+This has gypsum, which is going to be very important soon
+
+238
+00:11:52,630 --> 00:11:56,800
+But, uh, I was digging down because I wanted to get some gravel while I'm here
+
+239
+00:11:57,450 --> 00:12:00,820
+because there's a way to get gravel without using durability on your shovel, right?
+
+240
+00:12:00,820 --> 00:12:02,930
+I can just... do that
+
+241
+00:12:03,620 --> 00:12:05,180
+I can press V to place the shovel
+
+242
+00:12:06,920 --> 00:12:08,660
+and entities that fall on it will just get broken
+
+243
+00:12:08,840 --> 00:12:12,780
+So I could probably get all my sand and gravel right now
+
+244
+00:12:13,450 --> 00:12:14,450
+I don't need better tools
+
+245
+00:12:14,750 --> 00:12:15,180
+Let's do that
+
+246
+00:12:17,400 --> 00:12:19,330
+So, the sun is about to set and I'm walking home
+
+247
+00:12:19,330 --> 00:12:20,830
+and I just had the realization
+
+248
+00:12:20,830 --> 00:12:24,910
+that having a second bed means I can just sleep out in the wild
+
+249
+00:12:24,910 --> 00:12:26,570
+I don't need to return home every day
+
+250
+00:12:26,980 --> 00:12:29,850
+So actually, it was very good that I found a bed in that brick house
+
+251
+00:12:30,520 --> 00:12:33,070
+If only I remembered to, uh, to bring it with me
+
+252
+00:12:33,450 --> 00:12:35,100
+but I will not forget again
+
+253
+00:12:35,820 --> 00:12:37,350
+Oh, looks like I had enough clay at home
+
+254
+00:12:38,880 --> 00:12:42,150
+And now to grind up a bunch of this clay into small piles
+
+255
+00:12:43,520 --> 00:12:45,810
+Convert the small piles into normal clay dust
+
+256
+00:12:45,810 --> 00:12:48,650
+and then use these to make unfired clay buckets
+
+257
+00:12:48,650 --> 00:12:51,150
+and then these can be smelted into clay buckets
+
+258
+00:12:51,150 --> 00:12:52,510
+and then I can pick up water
+
+259
+00:12:52,780 --> 00:12:53,800
+Also, bedtime
+
+260
+00:12:54,260 --> 00:12:56,380
+Okay, clay buckets, very cool
+
+261
+00:12:57,220 --> 00:12:59,890
+Next step is to make paper, which needs wood pulp
+
+262
+00:12:59,890 --> 00:13:02,930
+so I'm going to spend a little bit of time chopping down some trees
+
+263
+00:13:05,350 --> 00:13:08,580
+After spending a day just chopping down trees with my bare fist
+
+264
+00:13:09,100 --> 00:13:11,120
+I have less than a stack of wood
+
+265
+00:13:11,700 --> 00:13:13,500
+but that should be plenty for what I want to do
+
+266
+00:13:13,960 --> 00:13:16,460
+And what I want to do is make a bunch of wood pulp
+
+267
+00:13:17,080 --> 00:13:18,960
+make my way towards the local lake
+
+268
+00:13:19,920 --> 00:13:21,320
+take a quick nap on the job
+
+269
+00:13:21,980 --> 00:13:24,740
+And I'm going to start using this water to make paper
+
+270
+00:13:25,380 --> 00:13:27,820
+And I'm gonna do a little NEI auto crafting trick
+
+271
+00:13:27,820 --> 00:13:31,220
+where I make a crafting chain, and then I press Shift and C
+
+272
+00:13:31,620 --> 00:13:32,820
+and it just makes the paper
+
+273
+00:13:33,950 --> 00:13:37,500
+I will go way more into depth about how to do this pretty soon
+
+274
+00:13:38,020 --> 00:13:42,220
+But for now, if you can figure out how to make a crafting chain, then you're good
+
+275
+00:13:42,440 --> 00:13:43,220
+But don't worry
+
+276
+00:13:43,580 --> 00:13:46,800
+Like I said, I— I will explain everything when it makes sense to
+
+277
+00:13:46,800 --> 00:13:49,980
+I think right now, this isn't really a complicated recipe
+
+278
+00:13:49,980 --> 00:13:52,360
+it's just tedious, so I'm using it to get around that
+
+279
+00:13:53,040 --> 00:13:54,100
+Okay, back to base
+
+280
+00:13:54,950 --> 00:13:59,420
+Okay, actually, maybe now is a good time for me to talk about NEI auto crafting, so...
+
+281
+00:14:00,120 --> 00:14:01,780
+Let me show you how to do this
+
+282
+00:14:01,780 --> 00:14:05,380
+We're going to craft all four of these items with one button press very soon
+
+283
+00:14:05,380 --> 00:14:06,760
+but we need to set this up
+
+284
+00:14:06,760 --> 00:14:09,100
+I hover over my Part Builder recipe
+
+285
+00:14:09,620 --> 00:14:12,500
+I switch the sticks to the type of sticks I want to use
+
+286
+00:14:12,500 --> 00:14:14,120
+I'm not sure that actually matters anymore
+
+287
+00:14:14,140 --> 00:14:16,840
+I hover over the output and I press Ctrl+Shift+A
+
+288
+00:14:17,440 --> 00:14:19,240
+That favorites the entire recipe
+
+289
+00:14:19,560 --> 00:14:21,840
+I'm going to do the same for the Stencil Table
+
+290
+00:14:21,840 --> 00:14:24,280
+and the Tool Station, and the Pattern Chest
+
+291
+00:14:24,560 --> 00:14:26,660
+Next, I'm going to make a bookmark group
+
+292
+00:14:26,660 --> 00:14:29,113
+by hovering over the left side here and dragging down
+
+293
+00:14:29,280 --> 00:14:30,940
+This groups all these things together
+
+294
+00:14:30,940 --> 00:14:34,000
+and I'm going to right click it to turn it into a crafting chain
+
+295
+00:14:34,160 --> 00:14:37,420
+Now, if you hold Shift, it shows you what all the inputs are in green
+
+296
+00:14:37,420 --> 00:14:41,060
+and what all the outputs are in blue, and this can be nested
+
+297
+00:14:41,060 --> 00:14:45,580
+So now, if I look at the recipe for Oak Barricade, and I Ctrl+Shift+A this
+
+298
+00:14:45,580 --> 00:14:49,160
+and I extend the group to contain this, and you hold Shift
+
+299
+00:14:49,160 --> 00:14:52,560
+you can see that the Oak Barricade is no longer marked as an input
+
+300
+00:14:52,560 --> 00:14:56,980
+The inputs for the Oak Barricade are now the inputs for the recipe as a whole
+
+301
+00:14:56,980 --> 00:15:02,840
+So I'm going to continue on and favorite kind of all of these microcrafting subcomponents
+
+302
+00:15:02,840 --> 00:15:05,880
+like the Blank Patterns and the Oak Fence, make it all part of the chain
+
+303
+00:15:05,880 --> 00:15:08,180
+And now, if you hold Shift over the bookmark group
+
+304
+00:15:08,180 --> 00:15:11,580
+it shows you all the required ingredients and basically everything
+
+305
+00:15:11,580 --> 00:15:16,080
+Now I'm gonna go get my oak logs, paper, cotton, flint, and my Soft Mallet
+
+306
+00:15:16,080 --> 00:15:19,280
+and I will show you the magic that is going to happen at the end of all this
+
+307
+00:15:19,280 --> 00:15:20,880
+Okay, I have all the items
+
+308
+00:15:20,880 --> 00:15:23,480
+I'm now going to hover over the bookmarks group
+
+309
+00:15:23,480 --> 00:15:25,540
+press Shift, and then I'm gonna press C
+
+310
+00:15:26,140 --> 00:15:27,120
+and this is just magical
+
+311
+00:15:28,400 --> 00:15:28,640
+Done
+
+312
+00:15:29,140 --> 00:15:29,920
+All four things crafted
+
+313
+00:15:31,900 --> 00:15:32,300
+Quest done
+
+314
+00:15:32,690 --> 00:15:34,130
+This is insanely powerful
+
+315
+00:15:34,130 --> 00:15:37,830
+Once you have full mastery of NEI and NEI auto crafting
+
+316
+00:15:38,050 --> 00:15:41,950
+the early game can absolutely just be blasted through
+
+317
+00:15:42,250 --> 00:15:44,323
+Now with these Tinkers' tools, I need a bit more space
+
+318
+00:15:44,490 --> 00:15:45,110
+I'm gonna dig a bit
+
+319
+00:15:46,980 --> 00:15:50,000
+Why do I have such an insane amount of haste? What the hell?
+
+320
+00:15:51,480 --> 00:15:52,040
+Cool
+
+321
+00:15:52,520 --> 00:15:53,720
+Wait, I'm silly. I have space down here
+
+322
+00:15:54,080 --> 00:15:57,880
+Okay, stencil table, part builder, pattern chest, tool station
+
+323
+00:15:58,260 --> 00:16:01,600
+I need to get some blank patterns so I can make these different patterns
+
+324
+00:16:01,600 --> 00:16:05,560
+but I think in the village I saw a tinker's house
+
+325
+00:16:05,560 --> 00:16:08,860
+so I'm gonna go look and see if I can pick up some patterns over there
+
+326
+00:16:08,860 --> 00:16:09,900
+and maybe even some tool parts
+
+327
+00:16:10,760 --> 00:16:12,240
+I should take over this little village
+
+328
+00:16:12,520 --> 00:16:14,660
+This could be a really nice company town
+
+329
+00:16:15,170 --> 00:16:17,060
+I'm also gonna help myself to their grapes
+
+330
+00:16:18,060 --> 00:16:22,160
+So here is the tinker's hut with a whole bunch of patterns
+
+331
+00:16:22,480 --> 00:16:23,860
+I don't really need every single one of these
+
+332
+00:16:23,860 --> 00:16:25,460
+I'm just gonna take one of each variant
+
+333
+00:16:26,560 --> 00:16:27,550
+Do I even need the pan one?
+
+334
+00:16:27,730 --> 00:16:28,240
+I don't know
+
+335
+00:16:28,740 --> 00:16:29,700
+I guess I'll take it because it's here
+
+336
+00:16:30,200 --> 00:16:31,740
+All right, away we go
+
+337
+00:16:32,410 --> 00:16:34,740
+One pattern I need that I don't have is the tool binding
+
+338
+00:16:35,060 --> 00:16:38,200
+so I'll make one of those, and I think I have everything else, actually
+
+339
+00:16:38,720 --> 00:16:41,660
+So here in the part builder, I'm gonna make some tool bindings
+
+340
+00:16:42,160 --> 00:16:43,720
+and I'm also gonna make an axe head
+
+341
+00:16:45,160 --> 00:16:46,060
+and a shovel head
+
+342
+00:16:46,540 --> 00:16:48,760
+And finally, I will assemble everything together
+
+343
+00:16:49,120 --> 00:16:53,740
+like so, to make a pickaxe, a hatchet, and a shovel
+
+344
+00:16:57,140 --> 00:16:59,640
+Technically not my first tools, they are my second tools
+
+345
+00:17:00,480 --> 00:17:03,820
+And also, with a knife, I'm gonna make a brick wooden form
+
+346
+00:17:04,100 --> 00:17:06,700
+This has 300 uses, which should be more than enough
+
+347
+00:17:08,760 --> 00:17:12,720
+With this wooden form and the sand I talked about earlier, I can make some Coke Ovens
+
+348
+00:17:13,300 --> 00:17:13,960
+Let's get digging
+
+349
+00:17:14,700 --> 00:17:18,880
+I spent quite a while just digging up sand and clay on the shore
+
+350
+00:17:18,880 --> 00:17:22,660
+I had to go to the river to the west, all the way over here
+
+351
+00:17:23,360 --> 00:17:28,000
+And I'm using kind of an experimental version of the Replay Mod for 1.7
+
+352
+00:17:28,000 --> 00:17:30,620
+and I tried to record it, and I wanted to do this cool montage
+
+353
+00:17:30,820 --> 00:17:32,840
+but I'm invisible in the recording
+
+354
+00:17:33,200 --> 00:17:34,160
+It's really silly
+
+355
+00:17:34,460 --> 00:17:36,820
+But anyway, I have my clay, and I have my sand
+
+356
+00:17:37,120 --> 00:17:40,360
+Hopefully, as time goes on, such bugs will get fixed
+
+357
+00:17:40,360 --> 00:17:42,640
+and, uh, I'll be able to make it a little more cinematic
+
+358
+00:17:42,940 --> 00:17:44,700
+I had some lofty goals for this series
+
+359
+00:17:44,980 --> 00:17:46,900
+Anyway, here's three stacks of unfired bricks
+
+360
+00:17:47,160 --> 00:17:48,440
+Um, just gonna make some more
+
+361
+00:17:48,880 --> 00:17:50,040
+Another three stacks
+
+362
+00:17:50,380 --> 00:17:52,460
+That is six stacks in total
+
+363
+00:17:52,900 --> 00:17:55,380
+quite a bit more than I need, so I can make some extra Coke Ovens
+
+364
+00:17:55,860 --> 00:17:56,600
+Now, I gotta smelt these
+
+365
+00:17:56,600 --> 00:17:59,380
+I do not at all have enough furnaces
+
+366
+00:17:59,380 --> 00:18:02,020
+or wood as fuel for that matter
+
+367
+00:18:02,260 --> 00:18:04,180
+so, bit of woodcutting needs to happen
+
+368
+00:18:05,140 --> 00:18:06,860
+But cool, seven more furnaces should be good
+
+369
+00:18:07,340 --> 00:18:10,480
+I think soon, once I have a little bit more quality of life
+
+370
+00:18:10,480 --> 00:18:14,240
+like a little food supply, for example, and movement
+
+371
+00:18:14,240 --> 00:18:16,440
+I'll actually build a proper starter house
+
+372
+00:18:16,820 --> 00:18:20,280
+I hope I can do that today, but the more important goal for me is the Coke Oven
+
+373
+00:18:46,980 --> 00:18:49,460
+Coke Ovens are done, now it's time to place them
+
+374
+00:18:49,880 --> 00:18:51,540
+Now, I did say I'm playing with pollution off
+
+375
+00:18:51,840 --> 00:18:53,400
+but I do have experience with pollution
+
+376
+00:18:53,400 --> 00:18:56,740
+and pollution has not changed from the version of GTNH that I played
+
+377
+00:18:56,740 --> 00:18:59,720
+so I can kind of tell you how to deal with it, even though I have it off
+
+378
+00:19:00,120 --> 00:19:01,040
+And it's really simple
+
+379
+00:19:01,540 --> 00:19:02,600
+This is a polluting multiblock
+
+380
+00:19:03,200 --> 00:19:05,520
+and not many things really are affected by pollution
+
+381
+00:19:05,520 --> 00:19:08,320
+just your player character and your farms
+
+382
+00:19:08,840 --> 00:19:12,980
+And it's as simple as building your farms on the opposite side of your base
+
+383
+00:19:13,180 --> 00:19:15,380
+as the Coke Ovens and your Brick Blast Furnace
+
+384
+00:19:16,240 --> 00:19:16,520
+That's it
+
+385
+00:19:16,920 --> 00:19:18,300
+That is how you deal with pollution
+
+386
+00:19:19,030 --> 00:19:20,830
+After that, you can ignore it
+
+387
+00:19:20,830 --> 00:19:22,250
+Anyway, Coke Ovens are done
+
+388
+00:19:22,250 --> 00:19:23,550
+You can wall share them now
+
+389
+00:19:23,550 --> 00:19:25,590
+This is a new feature of 2.9
+
+390
+00:19:25,590 --> 00:19:28,330
+because these are now GregTech multis, not Railcraft multis
+
+391
+00:19:28,330 --> 00:19:29,910
+So they wall share perfectly fine
+
+392
+00:19:30,070 --> 00:19:34,290
+You may hear some misinformation online about having to care about chunk boundaries
+
+393
+00:19:34,290 --> 00:19:36,210
+making sure everything is inside of one chunk
+
+394
+00:19:36,530 --> 00:19:37,610
+That's all horseshit
+
+395
+00:19:37,610 --> 00:19:40,050
+You can absolutely just place this wherever you want
+
+396
+00:19:40,450 --> 00:19:43,690
+Now, it just so happens that I placed all of mine within one chunk
+
+397
+00:19:43,690 --> 00:19:48,690
+But all that really matters is that all the chunks that this is in are all loaded
+
+398
+00:19:48,690 --> 00:19:52,020
+If, for example, I had placed this Coke Oven on this boundary
+
+399
+00:19:52,450 --> 00:19:56,030
+I would have to make sure that both this chunk and this chunk are both loaded
+
+400
+00:19:56,720 --> 00:19:58,240
+If they're both loaded, you are totally good
+
+401
+00:19:58,480 --> 00:20:01,530
+I will say, though, that this is probably only true for GregTech multis
+
+402
+00:20:02,200 --> 00:20:04,430
+For other multiblocks like Infusion Altars and stuff
+
+403
+00:20:05,000 --> 00:20:06,410
+those I would try to keep in one chunk
+
+404
+00:20:06,410 --> 00:20:08,970
+because I don't trust any mod besides GregTech
+
+405
+00:20:08,970 --> 00:20:12,100
+I don't have much wood, I'm gonna have to go woodcutting again
+
+406
+00:20:12,450 --> 00:20:13,700
+but I wanted to get these down
+
+407
+00:20:14,000 --> 00:20:17,110
+so that I could start processing these into charcoal and creosote
+
+408
+00:20:17,310 --> 00:20:21,000
+It is a pretty slow craft, one and a half minutes for each log
+
+409
+00:20:21,200 --> 00:20:25,410
+So... 10 logs is gonna last 15 minutes, which is actually not that long
+
+410
+00:20:25,900 --> 00:20:28,810
+But, uh, I need to start thinking about where I'm going to put my base
+
+411
+00:20:28,810 --> 00:20:31,510
+and I also need to start thinking about what it's gonna look like
+
+412
+00:20:32,100 --> 00:20:34,000
+and honestly, I have no idea what I'm gonna do
+
+413
+00:20:34,350 --> 00:20:36,990
+So, I'm, I'm gonna just think about it while I go chop down some trees
+
+414
+00:20:37,470 --> 00:20:40,210
+and probably clear out a space, probably around here
+
+415
+00:20:40,210 --> 00:20:43,450
+and maybe see if I can deal with this Thaumcraft structure and get rid of it
+
+416
+00:20:43,450 --> 00:20:46,980
+because I don't really want it there, but I'm not sure
+
+417
+00:20:47,230 --> 00:20:50,980
+I need to just like zone out and just think for a bit
+
+418
+00:20:51,450 --> 00:20:53,250
+so... see you soon
+
+419
+00:20:55,580 --> 00:20:58,530
+After a bit of planning, I have decided on what I want to do
+
+420
+00:20:58,920 --> 00:21:01,530
+and I've also partially decided on a block palette
+
+421
+00:21:01,530 --> 00:21:02,470
+We'll go
+
+422
+00:21:02,470 --> 00:21:04,990
+into detail about exactly what it is I'm going to do soon
+
+423
+00:21:05,410 --> 00:21:07,830
+but for now, I'm gonna need some of these eucalyptus logs
+
+424
+00:21:08,990 --> 00:21:10,310
+Also some of this quarried stone
+
+425
+00:21:10,310 --> 00:21:15,950
+and to really finish off the build, I need paper wall blocks
+
+426
+00:21:16,770 --> 00:21:19,210
+This needs a ton of paper, which I'm not gonna make by hand
+
+427
+00:21:19,210 --> 00:21:21,450
+because there is the paperbark sapling
+
+428
+00:21:22,090 --> 00:21:24,290
+The only issue is I need a jungle sapling to make this
+
+429
+00:21:24,290 --> 00:21:26,730
+so this means a bit of an adventure
+
+430
+00:21:27,190 --> 00:21:30,050
+but, based on the size of the biomes here
+
+431
+00:21:30,050 --> 00:21:32,350
+it's gonna be quite a long adventure
+
+432
+00:21:32,890 --> 00:21:34,370
+but it's definitely gonna be worth it
+
+433
+00:22:30,880 --> 00:22:32,750
+Now that I have the jungle saplings in hand
+
+434
+00:22:32,750 --> 00:22:35,380
+I feel more comfortable in looting these villages
+
+435
+00:22:35,380 --> 00:22:38,270
+especially this one, because it has a smeltery
+
+436
+00:22:38,630 --> 00:22:39,550
+That's huge
+
+437
+00:22:41,740 --> 00:22:42,710
+Oh boy
+
+438
+00:22:43,170 --> 00:22:45,540
+This is some good loot, um, I'm not gonna take all of it
+
+439
+00:22:45,540 --> 00:22:50,240
+but I think I will take the sword and the pickaxe
+
+440
+00:22:50,240 --> 00:22:53,800
+I might regret the bronze one because I need bronze to repair it
+
+441
+00:22:53,800 --> 00:22:55,720
+so I'll keep my flint one as well
+
+442
+00:22:56,360 --> 00:22:58,500
+As for everything else, I just don't have space
+
+443
+00:22:58,500 --> 00:23:00,140
+so... I guess I'm gonna leave it
+
+444
+00:23:01,560 --> 00:23:02,720
+That's not a flint sword
+
+445
+00:23:03,720 --> 00:23:05,780
+Ooh, an early blast furnace
+
+446
+00:23:06,930 --> 00:23:08,830
+Normally this needs iron plates and a wrench
+
+447
+00:23:09,130 --> 00:23:09,610
+Nice
+
+448
+00:23:10,420 --> 00:23:12,760
+Also happened to loot my first steel
+
+449
+00:23:13,480 --> 00:23:16,860
+I really have to be picky with what I take, 'cause I— I don't have a lot of space
+
+450
+00:23:17,660 --> 00:23:19,580
+I have found a wizard tower
+
+451
+00:23:20,140 --> 00:23:21,360
+This is a big find
+
+452
+00:23:21,360 --> 00:23:25,020
+These only spawn in biomes that are tagged with hills or mountains
+
+453
+00:23:25,700 --> 00:23:28,260
+which sometimes are not even hills or mountains
+
+454
+00:23:28,460 --> 00:23:30,280
+So, this is important
+
+455
+00:23:30,280 --> 00:23:32,080
+Uh, I will come back to this
+
+456
+00:23:32,080 --> 00:23:35,200
+but I'm not gonna be looking into this just yet, but I am gonna make a waypoint
+
+457
+00:23:35,940 --> 00:23:38,980
+Back home, I made a paperbark sapling, planted it
+
+458
+00:23:40,160 --> 00:23:41,740
+and we have a paperbark tree
+
+459
+00:23:42,160 --> 00:23:44,910
+I'm gonna get rid of the leaves, hopefully get some more jungle saplings
+
+460
+00:23:45,980 --> 00:23:48,610
+and then I can harvest paper from the wood
+
+461
+00:23:49,580 --> 00:23:54,410
+This does regenerate, and I'm pretty sure I can bone meal it
+
+462
+00:23:55,280 --> 00:23:58,640
+which is a little expensive because I don't have like infinite bone meal or anything
+
+463
+00:23:59,100 --> 00:24:01,270
+but it's an option, and I'm gonna need a lot of paper
+
+464
+00:24:01,270 --> 00:24:03,490
+so I'm gonna make as many paperbark trees as I can
+
+465
+00:24:05,110 --> 00:24:06,550
+Not a single sapling, dude
+
+466
+00:24:07,030 --> 00:24:11,330
+This jungle tree is problem, like... we need to fix this in GTNH
+
+467
+00:24:12,570 --> 00:24:14,870
+Okay, my backup saplings were a bit more lucky
+
+468
+00:24:15,210 --> 00:24:16,070
+I got some more
+
+469
+00:24:16,370 --> 00:24:19,290
+I'm gonna keep four so I can make a giant jungle tree
+
+470
+00:24:19,290 --> 00:24:22,610
+so I can definitely get more, and I'm gonna keep making more paperbarks
+
+471
+00:24:22,960 --> 00:24:24,910
+I really underestimated how much paper I need
+
+472
+00:24:24,910 --> 00:24:26,350
+I am gonna need quite a bit
+
+473
+00:24:26,650 --> 00:24:30,930
+Oh, I found some marble too, and this needs a better pickaxe
+
+474
+00:24:30,930 --> 00:24:33,690
+The flint one isn't able to mine this, which is kind of surprising
+
+475
+00:24:34,400 --> 00:24:36,730
+There's a little bit of magnetite too, and some copper
+
+476
+00:24:36,730 --> 00:24:39,810
+Cool, this marble is going to be useful for texturing
+
+477
+00:24:41,150 --> 00:24:43,150
+I just found this entrance to the loot game
+
+478
+00:24:43,930 --> 00:24:44,790
+There was a hole
+
+479
+00:24:45,120 --> 00:24:46,750
+I didn't make this, this was here the whole time
+
+480
+00:24:47,380 --> 00:24:49,810
+That's so funny, I could have just like found this, but I didn't
+
+481
+00:24:50,510 --> 00:24:51,350
+Skill issue, I guess
+
+482
+00:24:51,970 --> 00:24:53,610
+While I continue to gather resources...
+
+483
+00:24:53,610 --> 00:24:56,200
+Uh-oh, that's not a— that's not a friendly
+
+484
+00:24:56,680 --> 00:24:59,280
+Anyway, while I continue to gather resources for the building
+
+485
+00:24:59,720 --> 00:25:02,800
+I just wanted to say I have some charcoal now
+
+486
+00:25:03,260 --> 00:25:03,860
+Nice
+
+487
+00:25:04,520 --> 00:25:06,150
+Oh boy, I wasn't recording
+
+488
+00:25:06,500 --> 00:25:08,660
+Uh, I had a little creeper accident
+
+489
+00:25:09,860 --> 00:25:12,460
+But this does mean that I have a Rocky Drone
+
+490
+00:25:12,460 --> 00:25:14,720
+because it— it destroyed the hive
+
+491
+00:25:15,260 --> 00:25:16,840
+Um, I'm gonna be turning off mob griefing
+
+492
+00:25:16,840 --> 00:25:19,520
+I don't think it's a mechanic that should exist
+
+493
+00:25:19,800 --> 00:25:21,500
+especially because I'm gonna be building stuff
+
+494
+00:25:21,500 --> 00:25:24,460
+and I just— if a building of mine gets blown up
+
+495
+00:25:24,460 --> 00:25:25,740
+that just means I'm gonna roll a backup
+
+496
+00:25:25,740 --> 00:25:28,040
+which is like, just a waste of everyone's time
+
+497
+00:25:28,040 --> 00:25:30,840
+So yeah, so I decided I— I'm just gonna turn off mob griefing
+
+498
+00:25:31,390 --> 00:25:33,700
+Anyway, um, it did break my Pattern Chest
+
+499
+00:25:33,700 --> 00:25:36,040
+and I think something else...
+
+500
+00:25:36,590 --> 00:25:38,700
+My Tool Station? Where's my Tool Station?
+
+501
+00:25:39,600 --> 00:25:40,500
+Yeah, I think those are broken
+
+502
+00:25:40,500 --> 00:25:42,860
+I'll— I'll make those again legit
+
+503
+00:25:43,750 --> 00:25:46,120
+as punishment, but I will not be punished again
+
+504
+00:25:47,150 --> 00:25:48,420
+Oh, it also broke my bed
+
+505
+00:25:48,620 --> 00:25:50,750
+That's so fucked up, and it, like, totally destroyed it
+
+506
+00:25:51,550 --> 00:25:52,450
+Put down a door
+
+507
+00:25:52,960 --> 00:25:54,640
+Oh, and for this charcoal quest
+
+508
+00:25:54,880 --> 00:25:57,040
+I think I'm actually gonna take the bucket
+
+509
+00:25:57,280 --> 00:25:59,180
+That's gonna be nice for picking up lava
+
+510
+00:25:59,650 --> 00:26:00,750
+Base has been fixed, by the way
+
+511
+00:26:01,700 --> 00:26:03,250
+It's kind of nice, it's more spacious now
+
+512
+00:26:03,650 --> 00:26:07,550
+I'm gonna spend some time in a creative test world to plan out my build
+
+513
+00:26:07,550 --> 00:26:09,850
+and also just so I can see how many things I need
+
+514
+00:26:10,050 --> 00:26:12,460
+I will continue my quest for resource gathering
+
+515
+00:26:12,460 --> 00:26:15,000
+and I will see you soon to actually construct the house
+
+516
+00:26:18,240 --> 00:26:19,140
+Alright, guys
+
+517
+00:26:19,640 --> 00:26:21,700
+I have an amazing build
+
+518
+00:26:21,700 --> 00:26:23,840
+I planned something really, really cool
+
+519
+00:26:23,840 --> 00:26:27,560
+but I do need to do a little bit more progression because I need shears
+
+520
+00:26:27,560 --> 00:26:29,380
+And this is the recipe for shears
+
+521
+00:26:29,380 --> 00:26:31,220
+I need some tools and some iron
+
+522
+00:26:31,220 --> 00:26:33,890
+so we're going to do a little bit more progression
+
+523
+00:26:34,390 --> 00:26:38,140
+Pretty much basically just the iron quest and the tools quest
+
+524
+00:26:38,140 --> 00:26:40,900
+I mean, if I find some copper and tin along the way
+
+525
+00:26:40,900 --> 00:26:43,500
+of course I'm gonna get it along with, you know, everything else
+
+526
+00:26:43,500 --> 00:26:46,080
+but the primary goal is to get some iron and some tools
+
+527
+00:26:46,080 --> 00:26:49,020
+I also need to get a little bit of acacia wood
+
+528
+00:26:49,020 --> 00:26:51,080
+which means another adventure
+
+529
+00:26:51,080 --> 00:26:55,240
+but, uh, two exploration montages might be too much for one episode
+
+530
+00:26:55,460 --> 00:26:58,400
+I'll just go find some and it's not gonna be super cinematic or anything
+
+531
+00:26:58,580 --> 00:27:01,260
+but I will show you how far on the map I'm gonna have to go
+
+532
+00:27:01,260 --> 00:27:02,140
+It's gonna be rough
+
+533
+00:27:02,480 --> 00:27:04,100
+Okay, I got some work to do now
+
+534
+00:27:04,100 --> 00:27:06,080
+I am... highly motivated
+
+535
+00:27:22,950 --> 00:27:24,390
+Here we go, acacia
+
+536
+00:27:24,970 --> 00:27:25,790
+Wasn't too bad
+
+537
+00:27:25,790 --> 00:27:28,650
+I went just a little bit further than I did for the jungle trees
+
+538
+00:27:29,190 --> 00:27:31,710
+Here's a little trick I kind of forgot about
+
+539
+00:27:31,710 --> 00:27:35,950
+but to pillar up, placing blocks and then breaking them is kind of annoying
+
+540
+00:27:35,950 --> 00:27:38,550
+so what you can do instead is spread out your items
+
+541
+00:27:38,830 --> 00:27:41,660
+Draconic place them, and they have a hitbox
+
+542
+00:27:41,880 --> 00:27:43,850
+so you can jump on top of them
+
+543
+00:27:47,560 --> 00:27:48,760
+And now you can reach your stuff
+
+544
+00:27:48,940 --> 00:27:51,740
+and then when you're done
+
+545
+00:27:52,550 --> 00:27:54,980
+you can very easily just right-click these to pick them back up
+
+546
+00:27:55,600 --> 00:27:59,290
+Ooh, I found another smeltery on my way home, nice
+
+547
+00:28:01,020 --> 00:28:02,880
+As part of my resource gathering mission
+
+548
+00:28:03,080 --> 00:28:05,680
+I'm also gonna have to get quite a bit of deepslate
+
+549
+00:28:06,440 --> 00:28:09,040
+So I am gonna start digging down, and while I do this
+
+550
+00:28:09,040 --> 00:28:12,760
+I'm also gonna start making kind of a branching cave network here
+
+551
+00:28:13,400 --> 00:28:14,940
+and I'm gonna start looking for ores
+
+552
+00:28:15,480 --> 00:28:19,400
+Ore generation in GT is just... it spawns every three chunks
+
+553
+00:28:19,400 --> 00:28:22,480
+I would just hit every valid location as I'm digging down
+
+554
+00:28:23,020 --> 00:28:25,760
+Got my hands on some raw basaltic mineral sand
+
+555
+00:28:26,740 --> 00:28:28,880
+This can be smelted directly into iron ingots
+
+556
+00:28:29,640 --> 00:28:31,640
+so I will do just that using some creosote
+
+557
+00:28:32,140 --> 00:28:35,500
+Each bucket of creosote can smelt 32 items, so that is pretty nice
+
+558
+00:28:35,760 --> 00:28:38,440
+I've listed out all the different things I need
+
+559
+00:28:38,440 --> 00:28:41,560
+so I'm gonna fill up these chests, and I will see when I have them
+
+560
+00:28:41,560 --> 00:28:43,860
+I'm also, by the way, gonna make the tools
+
+561
+00:28:43,860 --> 00:28:46,160
+and I'm going to make a decorator's trowel
+
+562
+00:28:46,620 --> 00:28:48,560
+I will probably make this out of iron
+
+563
+00:29:13,900 --> 00:29:15,640
+Now, it is time to place block
+
+564
+00:30:35,280 --> 00:30:36,320
+Here it is
+
+565
+00:30:37,080 --> 00:30:38,880
+Do you want to see the original design?
+
+566
+00:30:39,580 --> 00:30:40,240
+Look at this
+
+567
+00:30:41,930 --> 00:30:42,830
+Isn't that so funny?
+
+568
+00:30:43,070 --> 00:30:44,050
+It worked out though
+
+569
+00:30:44,050 --> 00:30:47,630
+I managed to actually realize this, and I added this tower at the back
+
+570
+00:30:47,630 --> 00:30:50,490
+because I thought that would make it a little more interesting to look at
+
+571
+00:30:50,490 --> 00:30:53,310
+A lot of cool, cool design concepts here
+
+572
+00:30:53,310 --> 00:30:57,910
+I think I watched like six hours of cinematography and color theory
+
+573
+00:30:57,910 --> 00:31:02,070
+and like how to build mega buildings, and how to detail stuff
+
+574
+00:31:02,070 --> 00:31:05,350
+I did a lot... I put a lot of effort into this
+
+575
+00:31:05,350 --> 00:31:07,810
+Unfortunately, it's not completely finished
+
+576
+00:31:07,810 --> 00:31:09,950
+As you can see, there is one block missing here
+
+577
+00:31:09,950 --> 00:31:12,950
+This is supposed to be the Railcraft Smoker
+
+578
+00:31:12,950 --> 00:31:16,710
+It needs too much steel, and I don't have enough steel, so I couldn't make it
+
+579
+00:31:16,710 --> 00:31:18,970
+That's gonna go there, that just emits smoke
+
+580
+00:31:18,970 --> 00:31:20,490
+You can see it in the thumbnail
+
+581
+00:31:20,490 --> 00:31:22,730
+The thumbnail is a screenshot of the test world
+
+582
+00:31:22,730 --> 00:31:24,630
+Um, also, lanterns over here
+
+583
+00:31:24,630 --> 00:31:26,350
+I couldn't make lanterns or chains
+
+584
+00:31:26,350 --> 00:31:28,710
+because it needed machines and glass
+
+585
+00:31:28,710 --> 00:31:31,310
+so for now, I just have torches here as
+
+586
+00:31:31,310 --> 00:31:33,610
+placeholders, and also so that mobs don't spawn
+
+587
+00:31:33,610 --> 00:31:37,230
+These torches aren't really supposed to just be on the floor, but it is what it is
+
+588
+00:31:37,230 --> 00:31:40,270
+As for the tower here, one concept was to turn it into a windmill
+
+589
+00:31:40,270 --> 00:31:42,790
+but it— I don't know, it didn't really look right
+
+590
+00:31:42,790 --> 00:31:46,230
+so instead I decided to kind of make it an observatory?
+
+591
+00:31:46,490 --> 00:31:48,350
+But there's like a tree growing through it
+
+592
+00:31:48,370 --> 00:31:51,030
+so it's kind of an arboretum at the same time, I don't know
+
+593
+00:31:51,450 --> 00:31:53,370
+Anyway, this is basically just decoration
+
+594
+00:31:53,830 --> 00:31:57,630
+Kind of a... sort of janky custom tree
+
+595
+00:31:57,630 --> 00:32:00,490
+but it's still one central pillar at the middle
+
+596
+00:32:00,490 --> 00:32:02,910
+which could be improved on a little bit, but I'm not too bothered
+
+597
+00:32:03,150 --> 00:32:04,390
+And of course, a basement
+
+598
+00:32:05,050 --> 00:32:08,710
+Not very well lit, but luckily, mobs can't spawn on these blocks
+
+599
+00:32:08,710 --> 00:32:10,430
+So, this is mob-proof
+
+600
+00:32:10,830 --> 00:32:14,370
+This space is not large enough for GregTech New Horizons
+
+601
+00:32:14,370 --> 00:32:16,590
+but it is large enough to get to the Steam Age
+
+602
+00:32:16,590 --> 00:32:19,150
+where I will make an even bigger building
+
+603
+00:32:19,370 --> 00:32:20,730
+But for now, that is that
+
+604
+00:32:20,730 --> 00:32:21,690
+I hope you enjoyed
+
+605
+00:32:21,910 --> 00:32:25,830
+If you'd like to see these videos one day early, consider becoming a member
+
+606
+00:32:25,830 --> 00:32:28,170
+Thank you for watching, and I will see you next time
+
+607
+00:32:28,610 --> 00:32:29,730
+Get back to work, employee
+
