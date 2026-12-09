@@ -208,7 +208,7 @@ Distant Horizons to make things look so nice
 
 53
 00:03:01,766 --> 00:03:03,966
-I'll talk about all the different config changes I've made as well 
+I'll talk about all the different config changes I've made as well
 
 54
 00:03:03,966 --> 00:03:06,600
@@ -223,7 +223,7 @@ For now, I am going to raid this village
 Some food... Gonna take the chest as well, actually
 
 57
-00:03:13,266 --> 00:03:15,233
+00:03:13,266 --> 00:03:15,199
 I'm also gonna move my Waila to the top
 
 58
@@ -380,7 +380,7 @@ Besides that, I have turned off Game of Light in LootGames
 
 96
 00:05:20,566 --> 00:05:24,233
-and I'm using a custom version of the Realistic World Generation 2 mod 
+and I'm using a custom version of the Realistic World Generation 2 mod
 
 97
 00:05:24,266 --> 00:05:26,400
@@ -979,7 +979,7 @@ Let's do that
 So, the sun is about to set and I'm walking home
 
 246
-00:12:19,600 --> 00:12:25,066
+00:12:19,600 --> 00:12:25,033
 and I just had the realization that having a second bed means I can just sleep out in the wild
 
 247
@@ -1087,7 +1087,7 @@ I will go way more into depth about how to do this pretty soon
 But for now, if you can figure out how to make a crafting chain, then you're good
 
 273
-00:13:42,733 --> 00:13:43,500
+00:13:42,733 --> 00:13:43,566
 But don't worry
 
 274
@@ -1471,7 +1471,7 @@ I hope I can do that today, but the more important goal for me is the Coke Oven
 Coke Ovens are done, now it's time to place them
 
 369
-00:18:49,866 --> 00:18:51,700
+00:18:49,866 --> 00:18:51,666
 Now, I did say I'm playing with pollution off
 
 370
