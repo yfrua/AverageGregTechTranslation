@@ -420,7 +420,7 @@ Okay, nichrome
 
 106
 00:07:27,433 --> 00:07:30,066
-At this point of the game that's not even worth being got
+At this point of the game that's not even worth the ingots
 
 107
 00:07:31,533 --> 00:07:34,166
@@ -940,7 +940,7 @@ and I really had the one ready for the tungstate processing
 
 236
 00:16:17,800 --> 00:16:22,200
-Now, do I make this or do I passivate?
+Now, do I make this or do I passivate...
 
 237
 00:16:22,533 --> 00:16:24,500
@@ -1096,7 +1096,7 @@ I'm going to make it craft it one time
 
 275
 00:18:26,633 --> 00:18:32,066
-but then, like, then you should use the leftover from the (?) craft
+but then, like, then you should use the leftover from the previous craft
 
 276
 00:18:32,666 --> 00:18:36,966
@@ -1212,7 +1212,7 @@ ok, it should be processing
 
 304
 00:20:20,566 --> 00:20:26,000
-Next (?) option, ok, and then 24 tungsten trioxide
+Next, all are option, ok, and then 24 tungsten trioxide
 
 305
 00:20:27,333 --> 00:20:31,433
@@ -1220,7 +1220,7 @@ Of course, it was not working because I forgot to click on the outputs
 
 306
 00:20:32,600 --> 00:20:36,233
-but after that, (H?), I got it
+but after that stage, I got it
 
 307
 00:20:36,933 --> 00:20:39,833
@@ -1356,7 +1356,7 @@ Anyways, let's do things one at a time
 
 340
 00:23:03,366 --> 00:23:09,166
-starting from the (?), I can't even do the (?), I need bigger CPUs
+starting from the two, I can't even do the two field generators, I need bigger CPUs
 
 341
 00:23:10,266 --> 00:23:10,966
@@ -1452,15 +1452,15 @@ I think, nah, that should be easy, come on, I have skill issues
 
 364
 00:24:46,133 --> 00:24:49,700
-Okay, come on, grab the key
+Okay, come on, drop the key
 
 365
 00:24:50,766 --> 00:24:52,633
-grab the key
+drop the key
 
 366
 00:24:53,800 --> 00:24:57,766
-okay that key is invisible while in the hot pot
+okay that key is invisible while in the hotbar
 
 367
 00:24:58,800 --> 00:25:04,733
@@ -1888,7 +1888,7 @@ We could... I could miss
 
 473
 00:32:15,966 --> 00:32:18,000
-The first time I build this, the third mini game
+The first time I build this, at the mid game
 
 474
 00:32:18,000 --> 00:32:22,300
@@ -2168,7 +2168,7 @@ because I tried it a little bit earlier a few episodes ago
 
 543
 00:37:10,566 --> 00:37:11,833
-it doesn't look like that much (?)
+it doesn't look like that much...
 
 544
 00:37:11,833 --> 00:37:15,966
@@ -2524,7 +2524,7 @@ because I redid EV the previous livestream
 
 632
 00:42:13,933 --> 00:42:17,700
-Yeah I'm managing this season as if it was a live stream (?)
+Yeah I'm managing this season as if it was a live stream
 
 633
 00:42:17,700 --> 00:42:20,333
