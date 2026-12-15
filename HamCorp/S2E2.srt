@@ -1,0 +1,2656 @@
+1
+00:00:00,850 --> 00:00:04,010
+Hello employees, and welcome to the HamCorp training manual
+
+2
+00:00:04,470 --> 00:00:06,370
+This is GregTech: New Horizons
+
+3
+00:00:06,410 --> 00:00:09,370
+and today I'm going to show you how I like to set up my steelworks
+
+4
+00:00:09,990 --> 00:00:13,970
+Steel is very slow to produce, taking 6 minutes for 1 ingot
+
+5
+00:00:13,970 --> 00:00:16,390
+so we'll need some beefy infrastructure to get anywhere
+
+6
+00:00:17,430 --> 00:00:20,810
+In this series, I really want to build a world that feels lived in
+
+7
+00:00:20,850 --> 00:00:23,150
+even if that life is one of toil and struggle
+
+8
+00:00:23,310 --> 00:00:27,030
+One where you're crushed by HamCorp's unrelenting demand for profit and growth
+
+9
+00:00:27,450 --> 00:00:31,190
+One where your only purpose is to provide labor or become biomass
+
+10
+00:00:31,190 --> 00:00:33,510
+for the unknowable machinations of our shareholders
+
+11
+00:00:35,120 --> 00:00:37,340
+Anyway, we'll be doing quite a lot of building today
+
+12
+00:00:37,640 --> 00:00:40,300
+and to make building a bit faster, a bit more fun
+
+13
+00:00:40,300 --> 00:00:43,340
+we'll get some progress in and invest in some quality of life upgrades
+
+14
+00:00:50,780 --> 00:00:55,460
+Let's start with the obvious move of actually moving the old base over to the new building
+
+15
+00:00:55,460 --> 00:00:58,400
+and after that we can work on making some tanned leather
+
+16
+00:00:58,600 --> 00:01:01,240
+This is made on a drying rack with bound leather
+
+17
+00:01:01,240 --> 00:01:04,220
+and it takes 10 minutes for each tanned leather
+
+18
+00:01:04,220 --> 00:01:06,040
+So I'm gonna make quite a few drying racks
+
+19
+00:01:06,040 --> 00:01:08,260
+They're pretty easy to make, just wooden screws and slabs
+
+20
+00:01:08,260 --> 00:01:11,000
+and of course I can NEI auto-craft all of this
+
+21
+00:01:11,000 --> 00:01:13,600
+Bound leather needs four leather for each one
+
+22
+00:01:13,600 --> 00:01:15,700
+also a bunch of string and woven cotton
+
+23
+00:01:15,700 --> 00:01:17,720
+both of which need, you know, cotton
+
+24
+00:01:17,720 --> 00:01:20,980
+So I'm gonna have to start making a pretty large cotton plantation nearby
+
+25
+00:01:20,980 --> 00:01:22,560
+I don't know where to put it
+
+26
+00:01:22,560 --> 00:01:24,140
+Maybe like right here is pretty nice, actually
+
+27
+00:01:24,140 --> 00:01:27,980
+But the reason I want this tanned leather is because, one, I can get a saddle
+
+28
+00:01:27,980 --> 00:01:30,260
+which makes this guy a little bit more useful to me
+
+29
+00:01:30,260 --> 00:01:32,280
+Makes this guy useful too, I suppose
+
+30
+00:01:32,950 --> 00:01:34,663
+Two, I can make a sleeping bag
+
+31
+00:01:34,830 --> 00:01:36,630
+I no longer need to bring a bed with me
+
+32
+00:01:36,650 --> 00:01:38,450
+I can just carry around the sleeping bag instead
+
+33
+00:01:38,450 --> 00:01:40,863
+which automatically breaks itself when I wake up
+
+34
+00:01:41,030 --> 00:01:44,150
+And three, and most importantly, some backpacks
+
+35
+00:01:44,150 --> 00:01:47,290
+The digger's backpack, a couple of other types like the Forester's
+
+36
+00:01:47,290 --> 00:01:51,670
+Hunter's, and Builder's, Coiner's, Thaumaturge's, Trackman's, Iceman's, Apothecary's Backpack
+
+37
+00:01:51,850 --> 00:01:52,730
+I'm not gonna make all of these
+
+38
+00:01:53,090 --> 00:01:55,563
+This specific one, I don't think I'm gonna make any of these
+
+39
+00:01:55,730 --> 00:01:58,870
+I do actually need to look into what each backpack can hold
+
+40
+00:01:58,870 --> 00:02:02,110
+but I do know for sure I want the Digger's and the Miner's
+
+41
+00:02:02,110 --> 00:02:07,050
+because that holds stone, dirt, gravel, ores, dusts
+
+42
+00:02:07,050 --> 00:02:08,150
+Very, very useful
+
+43
+00:02:08,150 --> 00:02:10,990
+I'm also starting to spread these Ground Gardens, by the way
+
+44
+00:02:10,990 --> 00:02:13,330
+I need 10 of them for the Healing Axe quest
+
+45
+00:02:13,330 --> 00:02:15,790
+I did kind of allude to this in the last episode
+
+46
+00:02:15,790 --> 00:02:18,190
+specifically, this quest, Hunger No More
+
+47
+00:02:18,190 --> 00:02:21,150
+This is one of two ways to get a Healing Axe
+
+48
+00:02:21,150 --> 00:02:23,730
+A Healing Axe restores your hunger as you hold it
+
+49
+00:02:23,730 --> 00:02:25,470
+so you basically don't need food anymore
+
+50
+00:02:25,800 --> 00:02:28,290
+This is, in some sense, the harder way to do it
+
+51
+00:02:28,310 --> 00:02:30,363
+where you supply 8 of each garden
+
+52
+00:02:30,530 --> 00:02:31,710
+Did I say 10? I meant 8
+
+53
+00:02:31,710 --> 00:02:34,090
+You supply 8 of each type of garden to the quest
+
+54
+00:02:34,290 --> 00:02:37,090
+also a bunch of tofu, and a couple of different meals
+
+55
+00:02:37,250 --> 00:02:39,010
+and you get a Healing Axe out of it
+
+56
+00:02:39,050 --> 00:02:41,810
+and you can also purchase more Healing Axes in a Vending Machine
+
+57
+00:02:42,150 --> 00:02:44,070
+That's the— that's the hard way to do it
+
+58
+00:02:44,090 --> 00:02:47,010
+and I'll be doing it because... I'm just built like that
+
+59
+00:02:47,470 --> 00:02:49,530
+But I will also show you the easier way to get it
+
+60
+00:02:49,570 --> 00:02:51,430
+but I'm getting a little too far ahead of myself
+
+61
+00:02:51,650 --> 00:02:54,350
+Let's start with moving the stuff over and making some tanned leather
+
+62
+00:02:54,350 --> 00:02:58,723
+This took me seven or eight trips back and forth to finally get everything over
+
+63
+00:02:58,890 --> 00:03:03,543
+and I slowly started to kind of get a natural path going, using my shovel
+
+64
+00:03:03,710 --> 00:03:08,590
+just because I figured straight lines in the village don't really look that realistic
+
+65
+00:03:08,850 --> 00:03:10,690
+These are supposed to be dirt paths, you know
+
+66
+00:03:10,730 --> 00:03:13,763
+just, the grass has been trampled from being walked on over and over
+
+67
+00:03:13,930 --> 00:03:18,450
+so I tried to simulate that by kind of randomly just making path blocks as I went back and forth
+
+68
+00:03:18,610 --> 00:03:20,170
+and I think it looks pretty good
+
+69
+00:03:20,630 --> 00:03:23,130
+Like, it is still kind of a straight line
+
+70
+00:03:23,130 --> 00:03:25,310
+but it's— it has a little bit of a curve to it
+
+71
+00:03:25,310 --> 00:03:26,870
+and that's perfectly natural, guys
+
+72
+00:03:26,870 --> 00:03:30,670
+I still need to move a couple more things, like the Coke Ovens and the Paperbark tree
+
+73
+00:03:30,670 --> 00:03:32,490
+but let's get going on the Drying Racks
+
+74
+00:03:32,490 --> 00:03:33,450
+I'm gonna start
+
+75
+00:03:33,450 --> 00:03:34,550
+with making 16 of them
+
+76
+00:03:34,550 --> 00:03:37,330
+And here's a quick way you can scroll up to 16 items
+
+77
+00:03:37,330 --> 00:03:39,130
+without having to go up one at a time
+
+78
+00:03:39,130 --> 00:03:42,490
+This black bar on the bottom right is the stack size multiplier
+
+79
+00:03:42,490 --> 00:03:44,050
+so you can set this to 16
+
+80
+00:03:44,050 --> 00:03:49,103
+and then when you Ctrl— Ctrl+Alt+Shift+scroll on this recipe
+
+81
+00:03:49,270 --> 00:03:50,350
+it goes up by 16
+
+82
+00:03:50,910 --> 00:03:52,210
+So, this is pretty useful
+
+83
+00:03:52,370 --> 00:03:56,730
+And I'm sorry if you're on mobile and it's a little hard to see these UI elements
+
+84
+00:03:57,150 --> 00:04:00,770
+The next UI scale up is a little bit too large for me to play comfortably
+
+85
+00:04:00,950 --> 00:04:04,030
+And I don't think there's really an easy way to get something in between
+
+86
+00:04:04,030 --> 00:04:05,410
+So, I don't know what to do
+
+87
+00:04:05,410 --> 00:04:06,770
+If you have any ideas, let me know
+
+88
+00:04:06,810 --> 00:04:07,650
+But for now, let's continue
+
+89
+00:04:07,810 --> 00:04:09,130
+Quick little Shift+C
+
+90
+00:04:11,290 --> 00:04:11,643
+Done
+
+91
+00:04:11,810 --> 00:04:15,330
+While we're here, actually, I'm going to convert this crafting table
+
+92
+00:04:16,220 --> 00:04:19,650
+into a crafting station by cutting it with a saw
+
+93
+00:04:19,650 --> 00:04:23,953
+and this can access inventories that it's connected to
+
+94
+00:04:24,120 --> 00:04:26,620
+So, I can just leave all my tools in here
+
+95
+00:04:26,620 --> 00:04:29,800
+and I'll be able to auto-craft with the tools from the crafting station
+
+96
+00:04:29,800 --> 00:04:30,900
+which is going to be awesome
+
+97
+00:04:31,220 --> 00:04:34,320
+I've still not decided where I want to put these Coke Ovens, by the way
+
+98
+00:04:34,320 --> 00:04:35,980
+but they need to go somewhere pretty soon
+
+99
+00:04:35,980 --> 00:04:37,560
+But first, let's get some bound leather going
+
+100
+00:04:37,800 --> 00:04:42,020
+Here's a trick with NEI auto crafting that I was taught in the last episode
+
+101
+00:04:42,020 --> 00:04:43,080
+I didn't know about this until now
+
+102
+00:04:43,080 --> 00:04:46,020
+but what you can do is, for example, the woven cotton
+
+103
+00:04:46,620 --> 00:04:48,320
+This is the only recipe I'm going to use
+
+104
+00:04:48,320 --> 00:04:50,040
+There's an assembler one, but that's for later
+
+105
+00:04:50,040 --> 00:04:53,480
+This is the only recipe I can use, so I can just favorite this
+
+106
+00:04:54,800 --> 00:04:57,060
+Similar thing with the string, I could probably just favorite this
+
+107
+00:04:57,060 --> 00:05:01,120
+And now what happens is, instead of pressing Ctrl+Shift+A on the output
+
+108
+00:05:01,120 --> 00:05:03,660
+if I press Ctrl+Shift+A on the favorite button
+
+109
+00:05:03,660 --> 00:05:08,370
+it also implements all of the favorited items automatically
+
+110
+00:05:08,370 --> 00:05:11,490
+I didn't have to bring in the string, I didn't have to bring in the cotton
+
+111
+00:05:11,490 --> 00:05:14,390
+Because there were favorited recipes, it knew what I wanted to use
+
+112
+00:05:14,390 --> 00:05:17,730
+so it was able to construct this for me, which is really, really nice
+
+113
+00:05:18,150 --> 00:05:20,670
+NEI auto crafting is, uh... it's a little broken
+
+114
+00:05:20,670 --> 00:05:21,950
+Now, I would like to make
+
+115
+00:05:21,950 --> 00:05:25,770
+a ton of bound leather, but it's four leather for one bound leather
+
+116
+00:05:26,380 --> 00:05:28,630
+which is a lot, and this needs a lot of cotton as well
+
+117
+00:05:29,350 --> 00:05:32,010
+So I guess I'm gonna go kill some cows, and I'm gonna go farm some cotton
+
+118
+00:05:33,120 --> 00:05:36,300
+There's also just a bunch of cotton just growing out in the wild that I could harvest
+
+119
+00:05:36,920 --> 00:05:39,140
+This, by the way, gets converted into the pink cotton seeds
+
+120
+00:05:39,140 --> 00:05:42,440
+which, if I remember correctly, is better than the other one for some reason
+
+121
+00:05:42,440 --> 00:05:43,260
+but I don't remember why
+
+122
+00:05:43,700 --> 00:05:45,740
+But I'm gonna trust my instinct, and I'm just going to plant these
+
+123
+00:05:45,740 --> 00:05:47,560
+So I'm gonna tear up some of these
+
+124
+00:05:47,600 --> 00:05:48,540
+I don't really need these here
+
+125
+00:05:53,190 --> 00:05:55,850
+And while this grows, I'm gonna go hunt down some cows
+
+126
+00:06:01,140 --> 00:06:02,080
+Are you good, bro?
+
+127
+00:06:03,920 --> 00:06:05,800
+Ooh, what is this cave entrance?
+
+128
+00:06:06,720 --> 00:06:09,220
+Caves are not really useful in GTNH, but...
+
+129
+00:06:10,650 --> 00:06:15,480
+Ooh, this could make like a kind of nice mine shaft entrance or something
+
+130
+00:06:15,660 --> 00:06:17,120
+Maybe I'll decorate this, I don't know
+
+131
+00:06:17,450 --> 00:06:19,740
+And then just, you know, play normally once I get at the bottom
+
+132
+00:06:20,020 --> 00:06:21,350
+but that could be cool
+
+133
+00:06:22,180 --> 00:06:24,630
+This is like kind of a sensible spot to have a mine entrance
+
+134
+00:06:24,630 --> 00:06:25,250
+What's up, bro?
+
+135
+00:06:31,560 --> 00:06:33,180
+All that for another four leather
+
+136
+00:06:33,920 --> 00:06:36,520
+Okay, well, I don't want to just walk around looking for cows anymore
+
+137
+00:06:36,520 --> 00:06:38,480
+so I'm just gonna convert the leather that I have
+
+138
+00:06:38,480 --> 00:06:41,280
+get some better quality of life stuff, get some better mobility
+
+139
+00:06:41,280 --> 00:06:42,640
+and then I'll look for more
+
+140
+00:06:43,170 --> 00:06:44,720
+God, Distant Horizons looks so good
+
+141
+00:06:48,820 --> 00:06:50,990
+Man, all that, and I could only make three bound leather
+
+142
+00:06:51,650 --> 00:06:52,150
+Yikes
+
+143
+00:06:53,150 --> 00:06:54,570
+Okay, 10 minutes to go
+
+144
+00:06:55,120 --> 00:06:57,390
+In the meantime, I am gonna set up my smeltery
+
+145
+00:06:58,320 --> 00:07:00,370
+What are you doing in here, bro? Get away from my bound leather
+
+146
+00:07:01,230 --> 00:07:01,650
+Oh
+
+147
+00:07:04,280 --> 00:07:05,910
+You do not have to be this strong, my guy
+
+148
+00:07:07,650 --> 00:07:08,350
+Jesus
+
+149
+00:07:08,830 --> 00:07:10,780
+I might die
+
+150
+00:07:10,780 --> 00:07:12,140
+Ooh, survived!
+
+151
+00:07:12,140 --> 00:07:14,950
+In fact, I haven't died yet
+
+152
+00:07:14,950 --> 00:07:17,790
+The smeltery from Tinkers' Construct is very useful
+
+153
+00:07:17,790 --> 00:07:19,730
+It will allow me to make better tools
+
+154
+00:07:19,730 --> 00:07:22,070
+And I think I'm gonna put it over here
+
+155
+00:07:22,070 --> 00:07:25,770
+I do have a lot of blocks, so I think I'm gonna make this pretty tall
+
+156
+00:07:25,770 --> 00:07:30,130
+I'm gonna leave two slots here for the controller and for the tank
+
+157
+00:07:30,130 --> 00:07:34,150
+And I'm also gonna dig a couple of these back up to become drains
+
+158
+00:07:34,150 --> 00:07:36,610
+and the rest of these blocks are getting put down
+
+159
+00:07:37,360 --> 00:07:39,080
+And to make the rest of the components
+
+160
+00:07:39,080 --> 00:07:42,100
+specifically five drains, a tank, and a controller
+
+161
+00:07:42,100 --> 00:07:45,360
+I need a bunch of clay, sand, gravel, some water
+
+162
+00:07:45,360 --> 00:07:47,720
+and I need to make grout out of this stuff
+
+163
+00:07:47,720 --> 00:07:49,860
+turn that into unfired seared bricks
+
+164
+00:07:49,860 --> 00:07:52,560
+which gets smelted, and then the bricks are used in the crafts
+
+165
+00:07:53,060 --> 00:07:54,580
+Now, I certainly have enough clay
+
+166
+00:07:54,580 --> 00:07:57,240
+but I do not have enough sand or gravel, so...
+
+167
+00:08:00,580 --> 00:08:04,650
+Hmm, here's some zinc gravel ore that I don't think I can mine yet
+
+168
+00:08:04,910 --> 00:08:06,210
+Maybe I can, I'm not sure
+
+169
+00:08:06,210 --> 00:08:08,270
+But regardless, I want to test this out
+
+170
+00:08:09,550 --> 00:08:10,590
+Ooh, it works
+
+171
+00:08:11,360 --> 00:08:12,540
+Might be useful to someone
+
+172
+00:08:14,210 --> 00:08:15,690
+I'm gonna show you a trick now
+
+173
+00:08:15,690 --> 00:08:18,610
+that I bet most people don't even know is a thing
+
+174
+00:08:18,890 --> 00:08:21,310
+So I made the Architect's Sawbench last time, right?
+
+175
+00:08:21,310 --> 00:08:25,250
+The quest rewards are an Architect's Hammer and an Architect's Chisel
+
+176
+00:08:25,690 --> 00:08:28,890
+I have a sudden demand for water in making grout
+
+177
+00:08:28,890 --> 00:08:32,950
+It would be nice if I could move water in a stackable form without buckets
+
+178
+00:08:33,390 --> 00:08:35,850
+And indeed, you can do exactly that
+
+179
+00:08:36,030 --> 00:08:37,250
+This is pretty awesome, huh?
+
+180
+00:08:38,140 --> 00:08:38,840
+Early ice
+
+181
+00:08:39,620 --> 00:08:41,120
+No Silk Touch, no nothing
+
+182
+00:08:41,300 --> 00:08:42,540
+Just a little quest reward
+
+183
+00:08:42,980 --> 00:08:45,200
+And there's no durability, I can just do this forever
+
+184
+00:08:55,530 --> 00:08:57,160
+Ooh, I forgot to make casting channels
+
+185
+00:08:57,600 --> 00:08:59,240
+I need them to finish the quest
+
+186
+00:08:59,240 --> 00:09:01,573
+and they're also used in making faucets, which I'm gonna need
+
+187
+00:09:01,740 --> 00:09:05,020
+I didn't bring enough sand, but I can make more with gravel
+
+188
+00:09:05,300 --> 00:09:08,480
+You may wonder from looking at NEI, how do I do that?
+
+189
+00:09:08,480 --> 00:09:10,100
+because there's no clear recipe
+
+190
+00:09:10,100 --> 00:09:13,180
+that doesn't use a machine that converts gravel into sand
+
+191
+00:09:13,180 --> 00:09:17,200
+but there is a forge hammer recipe that converts gravel into sand
+
+192
+00:09:17,200 --> 00:09:20,060
+Now I don't have a forge hammer, but I do have a hammer
+
+193
+00:09:20,560 --> 00:09:23,020
+And this is not really super obscure knowledge, but...
+
+194
+00:09:24,850 --> 00:09:28,660
+any item you break with a hammer acts as if it's been sent through a forge hammer
+
+195
+00:09:30,400 --> 00:09:31,240
+And done
+
+196
+00:09:38,080 --> 00:09:38,520
+Smeltery
+
+197
+00:09:38,740 --> 00:09:39,800
+Now I need some lava
+
+198
+00:09:39,800 --> 00:09:42,460
+and instead of going back and forth four times to fill this up
+
+199
+00:09:42,460 --> 00:09:45,970
+what I'm gonna do is actually take the tank with me
+
+200
+00:09:45,970 --> 00:09:48,430
+fill it up locally at a lava pool underground
+
+201
+00:09:48,430 --> 00:09:49,670
+and then I'm gonna bring it back
+
+202
+00:09:49,670 --> 00:09:52,970
+It holds fluids when harvested, so that's definitely the best way to do it
+
+203
+00:09:52,970 --> 00:09:55,340
+And... I see some lava right here
+
+204
+00:09:55,340 --> 00:09:56,920
+We'll do that in a minute
+
+205
+00:09:56,920 --> 00:10:00,120
+First, quick nap, and my leather is done
+
+206
+00:10:00,120 --> 00:10:01,800
+It's probably been done for a while now
+
+207
+00:10:03,080 --> 00:10:06,690
+God, this is... this is really not enough tanned leather to do, like, anything
+
+208
+00:10:06,690 --> 00:10:09,010
+I guess I can make the saddle and the two backpacks
+
+209
+00:10:09,010 --> 00:10:10,510
+and the sleeping bag is gonna have to wait
+
+210
+00:10:11,150 --> 00:10:11,670
+Saddle done
+
+211
+00:10:12,330 --> 00:10:13,330
+And the backpacks
+
+212
+00:10:16,140 --> 00:10:19,420
+The rest of the backpacks, eh, I'm kind of on the fence about
+
+213
+00:10:19,420 --> 00:10:20,460
+I don't think I'm gonna bother
+
+214
+00:10:20,460 --> 00:10:22,133
+Maybe I will in the future, but not for right now
+
+215
+00:10:22,300 --> 00:10:24,500
+For now, it's actually time to go mining
+
+216
+00:10:25,040 --> 00:10:29,040
+But that first means, of course, we are going to need a mine entrance
+
+217
+00:13:14,780 --> 00:13:16,800
+So here we are in the mines
+
+218
+00:13:17,740 --> 00:13:21,760
+Unfortunately, the uh... the lift, the elevator
+
+219
+00:13:21,920 --> 00:13:24,620
+is not really functional, it's just a decorational piece
+
+220
+00:13:24,620 --> 00:13:28,020
+And this is why we need to add Create to GTNH
+
+221
+00:13:28,020 --> 00:13:31,880
+Not as a progression mod, purely as a decoration mod
+
+222
+00:13:31,880 --> 00:13:33,320
+I'm gonna die on this hill
+
+223
+00:13:33,320 --> 00:13:35,420
+A couple of notes about this building
+
+224
+00:13:35,420 --> 00:13:38,220
+Um, first of all, I couldn't make barrels
+
+225
+00:13:38,220 --> 00:13:39,640
+these are supposed to be barrels
+
+226
+00:13:39,640 --> 00:13:42,740
+I don't know if I'm gonna use this build as the thumbnail
+
+227
+00:13:42,740 --> 00:13:43,780
+I might use something else
+
+228
+00:13:43,780 --> 00:13:47,640
+but uh, yeah, that— the creative test world has barrels here
+
+229
+00:13:47,640 --> 00:13:51,240
+The torches are of course lanterns, don't have lanterns
+
+230
+00:13:51,640 --> 00:13:54,520
+These logs here, I'm using spruce logs as placeholders
+
+231
+00:13:54,520 --> 00:13:56,340
+everywhere I couldn't get an item
+
+232
+00:13:56,620 --> 00:13:58,580
+But these ones here are supposed to be chains
+
+233
+00:13:58,940 --> 00:14:01,160
+And don't ask me how this wheel spins
+
+234
+00:14:01,400 --> 00:14:02,793
+I know it's not on an axle
+
+235
+00:14:02,960 --> 00:14:03,580
+Thank you
+
+236
+00:14:03,980 --> 00:14:05,280
+But I'm a physicist, not an engineer
+
+237
+00:14:05,500 --> 00:14:07,740
+Now I'm gonna spend some time down here in the mines
+
+238
+00:14:07,740 --> 00:14:10,440
+making a bit of a... an interconnected network
+
+239
+00:14:10,760 --> 00:14:15,000
+And I'm gonna try and get, at the very least, copper, tin, and redstone
+
+240
+00:14:15,200 --> 00:14:21,020
+And as stretch goals, I will also try to get some coal, lapis, and um...
+
+241
+00:14:21,020 --> 00:14:22,580
+I don't know, I can't think of anything else
+
+242
+00:14:22,580 --> 00:14:24,320
+I'm sure something will appear as I start digging
+
+243
+00:14:24,320 --> 00:14:25,980
+so I'm gonna start digging
+
+244
+00:14:25,980 --> 00:14:27,840
+I'll see you at the first ore vein
+
+245
+00:14:27,840 --> 00:14:30,740
+Good news, first vein is a copper one
+
+246
+00:14:30,740 --> 00:14:33,460
+Chalcopyrite, pyrite, iron, and copper
+
+247
+00:14:33,460 --> 00:14:35,630
+These are all just iron and copper
+
+248
+00:14:35,630 --> 00:14:38,950
+Next vein is a very nice one, redstone
+
+249
+00:14:38,950 --> 00:14:41,600
+Redstone is a really big deal
+
+250
+00:14:41,600 --> 00:14:44,620
+because it lets me put haste on my Tinkers' tools
+
+251
+00:14:44,620 --> 00:14:48,360
+Kind of expensive, needs quite a bit of redstone for each level of haste
+
+252
+00:14:48,360 --> 00:14:49,840
+but definitely worth it
+
+253
+00:14:49,840 --> 00:14:53,580
+There's also ruby here, which will be useful in the far future for stainless steel
+
+254
+00:14:53,580 --> 00:14:56,020
+but we'll come to that when we come to that
+
+255
+00:14:56,020 --> 00:14:59,280
+Next on the lottery is an iron vein
+
+256
+00:14:59,840 --> 00:15:03,120
+with limonite and banded iron, also some malachite, which is copper
+
+257
+00:15:03,950 --> 00:15:07,680
+Next new vein is an apatite vein, which is generally kind of useless
+
+258
+00:15:07,680 --> 00:15:11,100
+except for the pyrochlore, because it has niobium, which is pretty nice
+
+259
+00:15:11,600 --> 00:15:15,640
+I guess the phosphate is also nice, but, uh, yeah, it's not a big deal
+
+260
+00:15:16,450 --> 00:15:18,580
+Not gonna mine much more of this, cool that we have it though
+
+261
+00:15:19,850 --> 00:15:21,600
+Oh God, what is this?
+
+262
+00:15:24,700 --> 00:15:25,550
+Oh no...
+
+263
+00:15:26,700 --> 00:15:28,200
+Oh no, not a roguelike
+
+264
+00:15:29,350 --> 00:15:30,780
+I hate these, I really hate these
+
+265
+00:15:30,780 --> 00:15:33,200
+There's loot here, but actually this is a safe room
+
+266
+00:15:34,250 --> 00:15:35,260
+This might be useful for later
+
+267
+00:15:35,260 --> 00:15:38,260
+but I'm not really a big fan of doing these, so I might not ever do these
+
+268
+00:15:38,750 --> 00:15:40,440
+Hey, a bed to replace the bed I lost
+
+269
+00:15:40,850 --> 00:15:41,700
+And back to digging
+
+270
+00:15:42,450 --> 00:15:43,650
+Hey, here's some tin
+
+271
+00:15:45,050 --> 00:15:46,650
+It's not a very good tin source
+
+272
+00:15:47,300 --> 00:15:50,190
+because it's asbestos, cassiterite sand, garnet sand, and diatomite
+
+273
+00:15:50,900 --> 00:15:54,690
+Of these, only cassiterite sand is tin, so it's not very good
+
+274
+00:15:54,890 --> 00:15:56,990
+I might keep digging just a little bit more, too
+
+275
+00:15:57,300 --> 00:15:59,570
+just to see if we can find a better cassiterite vein
+
+276
+00:15:59,570 --> 00:16:01,610
+and also I'd like to find a diamond vein
+
+277
+00:16:01,900 --> 00:16:02,910
+That would be really nice
+
+278
+00:16:03,200 --> 00:16:04,110
+Diamonds would be very useful
+
+279
+00:16:04,850 --> 00:16:07,230
+but while I'm here, I'm gonna collect up a little bit of—
+
+280
+00:16:07,470 --> 00:16:08,450
+Oh, there's asbestos too
+
+281
+00:16:08,650 --> 00:16:09,730
+I remember needing that for something
+
+282
+00:16:10,300 --> 00:16:12,910
+but I'm gonna collect a little bit of the cassiterite sand while I'm here
+
+283
+00:16:13,750 --> 00:16:15,710
+Ooh, I've just broken into another room
+
+284
+00:16:16,950 --> 00:16:19,570
+And this one has an auto-smelter here
+
+285
+00:16:19,570 --> 00:16:22,170
+like a vanilla hopper and chest setup
+
+286
+00:16:22,700 --> 00:16:23,150
+That's crazy
+
+287
+00:16:25,250 --> 00:16:26,900
+Nope, nope, nope, nope, not happening
+
+288
+00:16:27,550 --> 00:16:29,680
+I see my frame rate dropping when I look that way
+
+289
+00:16:29,680 --> 00:16:30,600
+Yeah, I'm not going that way
+
+290
+00:16:30,600 --> 00:16:32,350
+Chests are empty, sadly
+
+291
+00:16:32,900 --> 00:16:34,650
+but I will take the hoppers
+
+292
+00:16:36,100 --> 00:16:37,520
+because hoppers are expensive
+
+293
+00:16:38,700 --> 00:16:40,040
+and I'll probably take this anvil too
+
+294
+00:16:41,200 --> 00:16:44,120
+Okay, looks like I'm gonna have to start digging in a different direction
+
+295
+00:16:44,120 --> 00:16:45,150
+So let me go back a little bit
+
+296
+00:16:45,370 --> 00:16:49,290
+Here is a coal vein, but unfortunately it's not a diamond vein
+
+297
+00:16:49,770 --> 00:16:51,630
+It's a lignite and coal
+
+298
+00:16:53,070 --> 00:16:53,810
+Lignite balls
+
+299
+00:16:54,490 --> 00:16:57,610
+Ooh, several duds later, a mica vein
+
+300
+00:16:57,970 --> 00:16:59,490
+This is very important
+
+301
+00:16:59,930 --> 00:17:03,870
+Not yet, but it is very important and I'm very glad I found one
+
+302
+00:17:03,870 --> 00:17:06,603
+There is cassiterite in here, so I can mine this if I want tin
+
+303
+00:17:06,770 --> 00:17:09,070
+I probably will mine this over the garnet sand
+
+304
+00:17:09,630 --> 00:17:12,030
+But I want to find lapis and I want to find diamond
+
+305
+00:17:13,000 --> 00:17:13,360
+Nice
+
+306
+00:17:14,080 --> 00:17:15,940
+Took a little bit, but diamond vein
+
+307
+00:17:16,440 --> 00:17:17,760
+Awesome, I'm gonna get some diamonds
+
+308
+00:17:19,160 --> 00:17:20,440
+Never mind, no, I'm not
+
+309
+00:17:20,440 --> 00:17:22,060
+I don't have the harvest level for this
+
+310
+00:17:22,520 --> 00:17:23,860
+I gotta upgrade my pickaxe
+
+311
+00:17:24,700 --> 00:17:26,040
+Still, happy to have found this
+
+312
+00:17:26,680 --> 00:17:27,820
+I guess I'll come back later
+
+313
+00:17:28,020 --> 00:17:29,720
+And I finally found a lapis vein
+
+314
+00:17:30,100 --> 00:17:30,460
+Nice
+
+315
+00:17:31,230 --> 00:17:33,070
+I'm gonna dig up a bunch of calcite
+
+316
+00:17:33,070 --> 00:17:34,390
+That's what I actually want here
+
+317
+00:17:34,650 --> 00:17:37,150
+Made my way back home and started smelting all of my metals
+
+318
+00:17:37,390 --> 00:17:39,650
+I got a bunch of iron, a bunch of copper
+
+319
+00:17:40,270 --> 00:17:40,850
+and a bunch of tin
+
+320
+00:17:41,670 --> 00:17:42,890
+A lot of tin, actually
+
+321
+00:17:43,150 --> 00:17:45,610
+With these two in hand, I can make bronze
+
+322
+00:17:45,970 --> 00:17:47,650
+Bronze can be made from bronze dust
+
+323
+00:17:47,890 --> 00:17:49,810
+so I need to grind up my ingots with a mortar
+
+324
+00:17:49,810 --> 00:17:52,030
+and then I just smelt dust to get bronze ingots
+
+325
+00:17:52,230 --> 00:17:53,810
+Or I can do it in a smeltery
+
+326
+00:17:53,970 --> 00:17:57,990
+I can make molten bronze by combining molten copper and molten tin
+
+327
+00:17:57,990 --> 00:17:59,070
+in the same ratio
+
+328
+00:17:59,270 --> 00:18:00,850
+I think I prefer the dust method
+
+329
+00:18:00,850 --> 00:18:03,063
+because bronze dust also has some uses
+
+330
+00:18:03,230 --> 00:18:05,810
+so I don't want to immediately turn everything into ingots
+
+331
+00:18:06,230 --> 00:18:06,630
+So...
+
+332
+00:18:08,510 --> 00:18:09,210
+bronze dust
+
+333
+00:18:12,740 --> 00:18:14,580
+Bronze unlocks quite a bit of stuff
+
+334
+00:18:15,140 --> 00:18:19,600
+Pipes, which allow me to make an automated Coke Oven by using Coke Oven hatches
+
+335
+00:18:19,600 --> 00:18:22,100
+Better tools in the form of bronze tool heads
+
+336
+00:18:22,300 --> 00:18:23,400
+which I will make right now
+
+337
+00:18:23,600 --> 00:18:25,720
+This does also mean I need to make these casts
+
+338
+00:18:25,940 --> 00:18:29,540
+These are made with like a stone or wooden version of the tool head
+
+339
+00:18:29,540 --> 00:18:30,920
+and then you pour brass on it
+
+340
+00:18:31,180 --> 00:18:32,960
+And brass is made with zinc and copper
+
+341
+00:18:33,120 --> 00:18:36,000
+We picked up some zinc earlier in this episode, so we're gonna use that
+
+342
+00:18:36,160 --> 00:18:39,680
+And finally, and most importantly, we unlocked a small coal boiler
+
+343
+00:18:39,860 --> 00:18:42,360
+The industrial revolution will soon be underway
+
+344
+00:18:43,080 --> 00:18:46,460
+Okay, let's go fill up this seared tank like I said I would, like 10 minutes ago
+
+345
+00:18:48,180 --> 00:18:51,200
+Now, this is gonna burn when I hold the lava bucket, like...
+
+346
+00:18:52,680 --> 00:18:55,513
+that, and it's also gonna burn when I pick up this seared tank
+
+347
+00:18:55,680 --> 00:18:58,600
+but there used to be a trick in 2.7
+
+348
+00:18:58,600 --> 00:19:00,720
+Let's see if it's still around in 2.9
+
+349
+00:19:05,850 --> 00:19:06,510
+Yes, indeed
+
+350
+00:19:07,090 --> 00:19:08,150
+I can still do it
+
+351
+00:19:08,660 --> 00:19:10,560
+I can put it on my head and it doesn't burn
+
+352
+00:19:10,900 --> 00:19:13,360
+Specifically, it has to go in the cosmetic armor slot
+
+353
+00:19:13,360 --> 00:19:15,160
+Fun little trick
+
+354
+00:19:15,160 --> 00:19:16,700
+Don't know if this is intended
+
+355
+00:19:16,700 --> 00:19:18,760
+You can put all kinds of weird things in this slot
+
+356
+00:19:18,760 --> 00:19:20,060
+like you can put a torch in there
+
+357
+00:19:20,060 --> 00:19:22,080
+I don't know, could you put a bucket in there?
+
+358
+00:19:22,080 --> 00:19:25,240
+No, I think it's only things that can be placed, but not a bed
+
+359
+00:19:25,240 --> 00:19:26,800
+I could put a stone
+
+360
+00:19:26,800 --> 00:19:28,380
+Yeah, I have a stone head now
+
+361
+00:19:28,380 --> 00:19:28,920
+That's funny
+
+362
+00:19:28,920 --> 00:19:31,550
+Anyway, this way it doesn't burn
+
+363
+00:19:31,550 --> 00:19:34,630
+If I'm being honest, it should... it should still burn
+
+364
+00:19:34,630 --> 00:19:37,490
+But don't tell the evil anti-fun devs that
+
+365
+00:19:37,490 --> 00:19:39,490
+I might PR it myself
+
+366
+00:19:39,490 --> 00:19:43,070
+And now with the seared tank, the smeltery is now on
+
+367
+00:19:43,070 --> 00:19:44,350
+These should start melting
+
+368
+00:19:44,350 --> 00:19:47,390
+I got a single zinc dust from one of the quests
+
+369
+00:19:47,390 --> 00:19:48,910
+so I decided to use that instead
+
+370
+00:19:48,910 --> 00:19:52,050
+along with three copper ingots to make three ingots of brass
+
+371
+00:19:52,050 --> 00:19:56,530
+which I will use to make pickaxe head, hatchet head, and shovel head molds
+
+372
+00:19:58,180 --> 00:20:00,100
+And now I'm gonna melt some bronze dust
+
+373
+00:20:00,100 --> 00:20:01,880
+and then I'm gonna get some bronze tool heads
+
+374
+00:20:01,880 --> 00:20:05,060
+I mentioned before that I can replace the parts on my existing tools
+
+375
+00:20:05,060 --> 00:20:06,820
+but I do need to repair them up to full
+
+376
+00:20:06,820 --> 00:20:07,760
+That's easy though
+
+377
+00:20:07,760 --> 00:20:09,520
+That's just iron and flint, no problem
+
+378
+00:20:13,070 --> 00:20:15,230
+Now, when you replace the head on your pickaxe specifically
+
+379
+00:20:15,230 --> 00:20:16,650
+and your hammers, I guess
+
+380
+00:20:16,650 --> 00:20:19,690
+if you hold Shift on the tooltip here, it says mining XP
+
+381
+00:20:19,690 --> 00:20:22,030
+But previously, this said boosted
+
+382
+00:20:22,030 --> 00:20:24,310
+Mining level is different than tool level
+
+383
+00:20:24,310 --> 00:20:27,930
+And basically, all this is is you just need to start mining a little bit
+
+384
+00:20:27,930 --> 00:20:29,650
+to get the mining level up
+
+385
+00:20:29,650 --> 00:20:33,510
+and only then will you actually be able to mine the full extent of things
+
+386
+00:20:33,510 --> 00:20:36,470
+that you could potentially mine with a bronze pickaxe
+
+387
+00:20:36,470 --> 00:20:37,870
+but you can skip this process
+
+388
+00:20:38,130 --> 00:20:42,290
+If you have a creeper head, you can apply it to your bronze pickaxe
+
+389
+00:20:42,290 --> 00:20:44,070
+and this doesn't cost a modifier slot
+
+390
+00:20:44,070 --> 00:20:46,350
+and it skips the initial mining level grind
+
+391
+00:20:46,570 --> 00:20:47,470
+Pretty nice to do
+
+392
+00:20:47,670 --> 00:20:50,010
+Now, I do have five modifier slots here
+
+393
+00:20:50,010 --> 00:20:52,450
+and the first thing I'm going to do is put some lapis on it
+
+394
+00:20:52,450 --> 00:20:55,290
+I don't think I really have enough lapis, though
+
+395
+00:20:55,450 --> 00:20:57,870
+Okay, I have a little bit of ore, and I can smelt it
+
+396
+00:20:57,870 --> 00:21:01,490
+Okay, now I need a grand total of 450 lapis
+
+397
+00:21:01,490 --> 00:21:04,290
+to fully max out the fortune bonus on this thing
+
+398
+00:21:04,290 --> 00:21:06,330
+which sounds like a lot, but it's really not
+
+399
+00:21:06,330 --> 00:21:09,470
+I don't have enough to get even a single level of fortune
+
+400
+00:21:09,470 --> 00:21:10,830
+but I will show you how to apply this
+
+401
+00:21:10,830 --> 00:21:14,210
+You basically fill up the crafting station with the lapis lazuli like this
+
+402
+00:21:14,210 --> 00:21:18,020
+and if you shift click it, it applies all of it at once
+
+403
+00:21:18,020 --> 00:21:20,720
+So now there's 56 out of 450 on this
+
+404
+00:21:20,720 --> 00:21:23,740
+You can also do this with lapis lazuli blocks, but I don't have any
+
+405
+00:21:23,740 --> 00:21:28,240
+Besides adding luck to your tools, you may also want to add haste
+
+406
+00:21:28,240 --> 00:21:29,520
+and you do that with redstone
+
+407
+00:21:29,520 --> 00:21:31,220
+To get redstone out of the ore
+
+408
+00:21:31,220 --> 00:21:35,020
+it's not a simple smelt-it situation, but it's still pretty simple
+
+409
+00:21:35,020 --> 00:21:37,020
+You crush it up with a hammer
+
+410
+00:21:37,020 --> 00:21:41,690
+You get your hands on a cauldron, fill it with water
+
+411
+00:21:41,690 --> 00:21:45,810
+Oh, wait! You crush the redstone again, I almost forgot that
+
+412
+00:21:48,250 --> 00:21:50,340
+And then you wash the redstone dust in the cauldron
+
+413
+00:21:52,290 --> 00:21:54,910
+You can right click it onto the cauldron, or you can just throw it in
+
+414
+00:21:56,410 --> 00:21:59,990
+Each operation, no matter the stack size, consumes one-third of the water
+
+415
+00:21:59,990 --> 00:22:03,030
+so don't throw it in one at a time, because that's really dumb
+
+416
+00:22:03,030 --> 00:22:04,940
+Throw the entire stack at once
+
+417
+00:22:05,340 --> 00:22:07,780
+Now, same thing with the redstone
+
+418
+00:22:08,420 --> 00:22:12,780
+You just apply it to the bronze pickaxe or whatever pickaxe, and boom
+
+419
+00:22:13,710 --> 00:22:16,330
+This now has haste, and you can apply this multiple times
+
+420
+00:22:16,530 --> 00:22:19,150
+There is a maximum number of times you can apply lapis
+
+421
+00:22:19,150 --> 00:22:20,583
+so I'm gonna prioritize that
+
+422
+00:22:20,750 --> 00:22:24,950
+And once that's maxed out, I will apply more and more redstone basically forever
+
+423
+00:22:25,250 --> 00:22:28,150
+In fact, I'm just gonna go do that right now
+
+424
+00:22:28,150 --> 00:22:29,370
+I'm gonna go mine some lapis
+
+425
+00:22:29,370 --> 00:22:31,230
+Look at how much faster this is
+
+426
+00:22:31,230 --> 00:22:32,760
+So nice
+
+427
+00:22:32,760 --> 00:22:34,360
+Maxed out luck
+
+428
+00:22:34,360 --> 00:22:38,120
+and I have two more modifier slots, so that's getting redstone
+
+429
+00:22:38,120 --> 00:22:40,530
+Oh yeah, that's pretty nice
+
+430
+00:22:40,530 --> 00:22:43,350
+Still room for it to be better
+
+431
+00:22:43,350 --> 00:22:46,750
+Insta-mining would be really nice, but that's quite a bit of redstone
+
+432
+00:22:48,140 --> 00:22:51,050
+I'm pretty happy with my tools for now, so let's continue with progression
+
+433
+00:22:51,050 --> 00:22:53,370
+Let's make a Small Coal Boiler
+
+434
+00:22:53,370 --> 00:22:55,530
+This needs bricks, which of course I could craft
+
+435
+00:22:55,530 --> 00:22:59,770
+but if you remember last time, we found a brick house right here
+
+436
+00:22:59,770 --> 00:23:01,663
+And I said this is gonna be useful in MV
+
+437
+00:23:01,830 --> 00:23:03,450
+but to be honest, it's useful right now
+
+438
+00:23:03,450 --> 00:23:04,630
+So I'm gonna go dig that up
+
+439
+00:23:04,630 --> 00:23:05,790
+That'll be my source of bricks
+
+440
+00:23:06,030 --> 00:23:08,870
+And I'm probably gonna use bricks as a building material pretty soon as well
+
+441
+00:23:28,240 --> 00:23:28,890
+Amazing
+
+442
+00:23:29,400 --> 00:23:31,500
+We are now officially in the Steam Age
+
+443
+00:23:31,680 --> 00:23:36,413
+I did get Holo Glasses as a quest reward, which I really, really like
+
+444
+00:23:36,580 --> 00:23:38,820
+These go in a bauble slot, the head slot
+
+445
+00:23:39,020 --> 00:23:42,560
+and it lets me look into chests without having to actually open them
+
+446
+00:23:42,560 --> 00:23:47,320
+If you use NEI to filter search, by double-clicking the bar on the bottom
+
+447
+00:23:47,520 --> 00:23:50,360
+it also filters out things from the Holo Glasses view
+
+448
+00:23:50,620 --> 00:23:52,113
+So, I have it filtered to iron
+
+449
+00:23:52,280 --> 00:23:54,840
+I can see any item that has iron in the name or tooltip
+
+450
+00:23:55,020 --> 00:23:59,073
+Okay, guys, I have an amazing build lined up for the rest of this episode
+
+451
+00:23:59,240 --> 00:24:03,060
+but the problem is I need an absolute monstrous amount of blocks
+
+452
+00:24:03,320 --> 00:24:07,040
+So, I think we're going to spend a little bit of time progressing even more
+
+453
+00:24:07,420 --> 00:24:09,673
+I really wanted to build the building now
+
+454
+00:24:09,840 --> 00:24:13,080
+but it's just not going to be possible with just this bronze pickaxe
+
+455
+00:24:13,080 --> 00:24:14,100
+It's unreasonable
+
+456
+00:24:14,100 --> 00:24:16,260
+If you watched the livestream I did recently
+
+457
+00:24:16,260 --> 00:24:18,200
+then you already know what this is going to look like
+
+458
+00:24:18,200 --> 00:24:22,780
+and I'm going to take this opportunity to tell you that I will never do progress on livestreams
+
+459
+00:24:22,780 --> 00:24:24,560
+I will only ever do build planning
+
+460
+00:24:24,560 --> 00:24:28,360
+or just like brainless work, like, uh, scaling up machines
+
+461
+00:24:28,360 --> 00:24:31,460
+or like just excavating a large area, that kind of thing
+
+462
+00:24:31,460 --> 00:24:33,320
+but I will never do progress on streams
+
+463
+00:24:33,320 --> 00:24:36,500
+Anyway, I need a lot of blocks, right?
+
+464
+00:24:36,500 --> 00:24:39,880
+And to get them, I need a better pickaxe and a better shovel
+
+465
+00:24:40,200 --> 00:24:42,960
+And so much better that they're no longer pickaxes and shovels
+
+466
+00:24:42,980 --> 00:24:48,680
+I need to make a Tool Forge so that I can make an excavator and mining hammer
+
+467
+00:24:49,180 --> 00:24:52,520
+This does mean I need to get steel first because I'm going to need obzinite
+
+468
+00:24:52,680 --> 00:24:57,060
+which means I'm going to have to kind of temporarily set up a couple of Brick Blast Furnaces
+
+469
+00:24:57,060 --> 00:24:59,440
+just, I don't know, in this basement or something
+
+470
+00:24:59,640 --> 00:25:01,260
+This is not where they're going to live
+
+471
+00:25:01,260 --> 00:25:03,880
+They are going to live in the big factory that I have planned
+
+472
+00:25:04,040 --> 00:25:06,540
+But to get going, let's get started on steel
+
+473
+00:25:06,780 --> 00:25:07,680
+Now, to make steel...
+
+474
+00:25:08,000 --> 00:25:10,780
+It's a little bit difficult to see what's going on here
+
+475
+00:25:10,780 --> 00:25:12,040
+Let me hide the implicit dependencies
+
+476
+00:25:12,260 --> 00:25:13,220
+Okay, this is a bit better
+
+477
+00:25:13,220 --> 00:25:15,640
+So, to make steel, I need a compressor
+
+478
+00:25:16,200 --> 00:25:20,320
+To make a compressor, I need a piston, for which I need wire cutters
+
+479
+00:25:20,320 --> 00:25:21,673
+for which I need red alloy
+
+480
+00:25:21,840 --> 00:25:23,253
+Wait, I don't actually need red alloy
+
+481
+00:25:23,420 --> 00:25:25,640
+but... yeah, I've made wire cutters before
+
+482
+00:25:25,940 --> 00:25:27,520
+But, uh, to get the quests done
+
+483
+00:25:27,680 --> 00:25:31,880
+I am just going to kind of go along and just get all of this stuff done along the way
+
+484
+00:25:31,880 --> 00:25:32,800
+Should be pretty quick
+
+485
+00:25:32,960 --> 00:25:35,520
+I need an alloy smelter so I can make the red alloy
+
+486
+00:25:35,520 --> 00:25:39,573
+Pistons I've found before, but I need to craft one for this quest, so I will do that
+
+487
+00:25:39,740 --> 00:25:40,880
+Steam Compressor as well
+
+488
+00:25:41,320 --> 00:25:44,080
+And as for powering all of this stuff, because they are machines
+
+489
+00:25:44,360 --> 00:25:46,493
+I will be using the Small Coal Boiler
+
+490
+00:25:46,660 --> 00:25:48,100
+This one, the one we just made
+
+491
+00:25:48,140 --> 00:25:51,100
+Hey, we have a... intruder on our property
+
+492
+00:25:53,920 --> 00:25:54,553
+Two of them
+
+493
+00:25:54,720 --> 00:25:55,120
+Cool
+
+494
+00:25:58,540 --> 00:26:00,020
+I will set this up underground
+
+495
+00:26:00,020 --> 00:26:04,600
+and the only thing you really need to know about the Small Coal Boiler is
+
+496
+00:26:05,080 --> 00:26:09,220
+that you do not want to put in fuel when this doesn't have water in it
+
+497
+00:26:09,220 --> 00:26:10,960
+You can, it will not explode
+
+498
+00:26:10,960 --> 00:26:15,200
+but as soon as you add water to an already hot boiler, then it will explode
+
+499
+00:26:15,200 --> 00:26:18,680
+So always make sure that this has water before putting fuel in it
+
+500
+00:26:18,720 --> 00:26:20,640
+I also made a bunch of extra bronze
+
+501
+00:26:20,640 --> 00:26:23,120
+I can make some pipes to transport the steam around
+
+502
+00:26:23,120 --> 00:26:25,540
+and I'm gonna make a couple more pipes made out of wood
+
+503
+00:26:25,540 --> 00:26:28,180
+so I can transport water from outside in here
+
+504
+00:26:28,180 --> 00:26:31,300
+and as for how to generate water, we can look at the Multiblock Goals tab
+
+505
+00:26:31,300 --> 00:26:33,540
+Specifically, Water Tank Sidings
+
+506
+00:26:33,560 --> 00:26:36,440
+You need a bit of sticky resin, so rubber trees, which I will set up
+
+507
+00:26:36,440 --> 00:26:37,720
+I've seen a few in the valley
+
+508
+00:26:37,720 --> 00:26:39,593
+And these just passively generate water
+
+509
+00:26:39,760 --> 00:26:43,840
+I did some really freaky tech with these in season one
+
+510
+00:26:43,840 --> 00:26:46,540
+and I will probably do it again
+
+511
+00:26:46,820 --> 00:26:47,793
+It's really freaky
+
+512
+00:26:47,960 --> 00:26:49,700
+All right, let's get to work
+
+513
+00:26:53,370 --> 00:26:55,710
+Now, rubber trees have a very distinctive shape
+
+514
+00:26:55,870 --> 00:26:57,190
+In fact, I see some right there
+
+515
+00:26:57,450 --> 00:27:00,423
+They have this little spike at the top, basically
+
+516
+00:27:00,590 --> 00:27:04,690
+And you can see on the sides that there are these sticky resin nodules
+
+517
+00:27:04,690 --> 00:27:06,950
+that you can tap, for which you need treetaps
+
+518
+00:27:06,950 --> 00:27:08,210
+I made four of them
+
+519
+00:27:08,210 --> 00:27:11,490
+This will probably be enough, but I'm gonna need a lot more
+
+520
+00:27:11,490 --> 00:27:14,610
+I'm also gonna get some saplings and set up a plantation closer to home
+
+521
+00:27:18,700 --> 00:27:22,160
+Now, the performance of the water tank depends on the humidity of the biome
+
+522
+00:27:22,160 --> 00:27:24,680
+which you can see in the little info panel on the top left
+
+523
+00:27:25,420 --> 00:27:28,680
+Really hard to see if you're on mobile, but honestly it's not very important
+
+524
+00:27:28,680 --> 00:27:32,560
+I'm in a 60% humidity biome, which is alright
+
+525
+00:27:32,560 --> 00:27:34,900
+Like, it could be better, but it also could be worse
+
+526
+00:27:34,900 --> 00:27:38,180
+And if it's too low, just make more water tanks
+
+527
+00:27:38,180 --> 00:27:39,480
+It's not a big deal
+
+528
+00:27:39,480 --> 00:27:42,900
+When formed, this will immediately start generating water
+
+529
+00:27:42,900 --> 00:27:45,660
+Now, this thing does need to have full sky access
+
+530
+00:27:45,660 --> 00:27:48,700
+so make sure to clear out anything that could be blocking the sky
+
+531
+00:27:48,700 --> 00:27:51,340
+Now I'm gonna connect my wooden fluid pipes to the rail tank
+
+532
+00:27:51,340 --> 00:27:53,160
+and send stuff into the base
+
+533
+00:27:53,160 --> 00:27:55,740
+You can connect pipes by using a wrench
+
+534
+00:27:56,500 --> 00:28:00,820
+You can also shutter pipes by shift-right-clicking on the side, like this
+
+535
+00:28:00,820 --> 00:28:03,100
+This way, water can't slosh back and forth
+
+536
+00:28:03,100 --> 00:28:05,680
+This is a good idea to do on all your fluid pipes
+
+537
+00:28:05,680 --> 00:28:08,940
+And you can also press period to change the mode
+
+538
+00:28:08,940 --> 00:28:12,160
+So now this is in line mode, and what this does is
+
+539
+00:28:12,610 --> 00:28:17,050
+it applies the shuttering to all pipes in the direction that the pipe is going
+
+540
+00:28:18,000 --> 00:28:18,620
+Like that
+
+541
+00:28:18,620 --> 00:28:21,240
+There's also precise mode, but I don't know what that does
+
+542
+00:28:21,240 --> 00:28:24,080
+Never used it, so... can't be that important, right?
+
+543
+00:28:24,080 --> 00:28:26,080
+I made a couple more coal boilers
+
+544
+00:28:26,080 --> 00:28:28,560
+That should be plenty of steam to start
+
+545
+00:28:29,040 --> 00:28:30,520
+And these will fill up with water
+
+546
+00:28:30,520 --> 00:28:32,780
+I can't use wooden fluid pipes for steam
+
+547
+00:28:32,780 --> 00:28:35,280
+because it has a heat resistance of 350 Kelvin
+
+548
+00:28:35,460 --> 00:28:38,480
+Steam is obviously 373 or higher
+
+549
+00:28:38,480 --> 00:28:41,580
+so I need better pipes, and bronze pipes will do the trick
+
+550
+00:28:47,370 --> 00:28:48,330
+Alloy smelter done
+
+551
+00:28:49,660 --> 00:28:51,700
+This just gets placed on our pipeline
+
+552
+00:28:53,730 --> 00:28:57,350
+Connect it up, and we do need to make sure that the back face, or the venting face
+
+553
+00:28:57,350 --> 00:29:00,523
+is facing air, so that it can actually vent the steam
+
+554
+00:29:00,690 --> 00:29:04,210
+If this was a solid block, you could of course rotate it
+
+555
+00:29:04,210 --> 00:29:07,130
+right-clicking to change which face is the venting face
+
+556
+00:29:07,610 --> 00:29:09,010
+I'm going to leave it at the back
+
+557
+00:29:09,310 --> 00:29:13,070
+You can also rotate the front face by shift-right-clicking
+
+558
+00:29:14,640 --> 00:29:17,280
+Automated input and output cannot happen through the front face
+
+559
+00:29:17,280 --> 00:29:18,680
+but we'll talk about that more later
+
+560
+00:29:18,960 --> 00:29:22,300
+For now, we need to fill this thing up with steam and make some red alloy
+
+561
+00:29:28,260 --> 00:29:30,140
+Now, funny enough, I can make glass
+
+562
+00:29:30,180 --> 00:29:31,900
+but I happened to find some in a dungeon
+
+563
+00:29:32,770 --> 00:29:34,290
+50 glass, that's a lot
+
+564
+00:29:37,100 --> 00:29:39,140
+Also set up my Coke Ovens again temporarily
+
+565
+00:29:39,520 --> 00:29:40,540
+These will also be moved
+
+566
+00:29:40,540 --> 00:29:44,400
+I need to make an anvil because I need to make a forge hammer and a macerator
+
+567
+00:29:45,300 --> 00:29:48,340
+Macerator needs some diamonds, which I can finally mine with the bronze pickaxe
+
+568
+00:29:48,340 --> 00:29:52,940
+and then, with the whole slew of machines, I need to craft Brick Blast Furnaces
+
+569
+00:29:53,180 --> 00:29:54,860
+and I'm gonna start with four
+
+570
+00:29:55,320 --> 00:29:57,220
+This is gonna need a lot of bricks
+
+571
+00:29:57,220 --> 00:30:00,360
+and a lot of gypsum from basaltic mineral sand veins
+
+572
+00:30:00,360 --> 00:30:02,800
+and a lot of clay, and a lot of iron
+
+573
+00:30:03,680 --> 00:30:04,720
+I got some work to do
+
+574
+00:30:08,140 --> 00:30:09,700
+Oh, I should mention, by the way
+
+575
+00:30:09,700 --> 00:30:12,940
+that there is a more efficient copper and tin to bronze recipe
+
+576
+00:30:13,960 --> 00:30:16,660
+in the alloy smelter, we get four instead of three
+
+577
+00:30:31,240 --> 00:30:33,480
+Terracotta is a lot better for getting clay dust, by the way
+
+578
+00:30:38,750 --> 00:30:40,870
+One more modifier, and now I have insta-mining
+
+579
+00:30:59,020 --> 00:31:02,570
+Something I want to say, by the way, is do not be afraid to make more than
+
+580
+00:31:02,570 --> 00:31:03,370
+one of the same machine
+
+581
+00:31:03,370 --> 00:31:06,370
+Things will be slow, especially in the Steam Age
+
+582
+00:31:06,370 --> 00:31:08,870
+I made two macerators, and I made two compressors
+
+583
+00:31:09,610 --> 00:31:11,240
+and I could have made more
+
+584
+00:31:11,240 --> 00:31:13,280
+To be honest, I probably should have
+
+585
+00:31:13,280 --> 00:31:14,920
+Same thing with the boilers
+
+586
+00:31:14,920 --> 00:31:18,340
+Don't try to just get by with one boiler, because these boilers suck
+
+587
+00:31:18,340 --> 00:31:20,220
+You are going to need multiple
+
+588
+00:31:20,220 --> 00:31:23,660
+Or you can play like I did in Season 1 and just wait for like six hours
+
+589
+00:31:23,660 --> 00:31:24,860
+Up to you
+
+590
+00:31:24,860 --> 00:31:27,360
+I have my Brick Blast Furnaces running
+
+591
+00:31:27,360 --> 00:31:30,400
+I didn't have enough charcoal to do all four right now
+
+592
+00:31:30,400 --> 00:31:32,240
+so only three of them are running
+
+593
+00:31:32,240 --> 00:31:34,160
+The recipe takes an hour
+
+594
+00:31:34,160 --> 00:31:37,120
+but each one is going to produce 10 steel
+
+595
+00:31:37,120 --> 00:31:40,720
+Yes, that sounds like a really long time, and it is
+
+596
+00:31:40,720 --> 00:31:42,420
+but that's the beauty of GTNH
+
+597
+00:31:42,880 --> 00:31:46,380
+It teaches you early that you shouldn't just sit around and watch your machines do things
+
+598
+00:31:46,540 --> 00:31:49,560
+you need to set them up, and then continue to do other stuff
+
+599
+00:31:50,020 --> 00:31:51,180
+There's so much more to do
+
+600
+00:31:51,460 --> 00:31:53,840
+Of course I— oh, there's a spider up there
+
+601
+00:31:54,020 --> 00:31:58,600
+Of course, I kind of can't do that because I'm structuring these episodes in a specific way
+
+602
+00:31:58,600 --> 00:32:03,553
+so I will just sit around and probably AFK, and use this time to edit the video
+
+603
+00:32:03,720 --> 00:32:07,640
+but you could work on getting a healing axe, for example, or something like that
+
+604
+00:32:07,640 --> 00:32:11,560
+And I will return with a bunch of steel, after which I will make obzinite
+
+605
+00:32:11,560 --> 00:32:15,680
+I can make this directly in the smeltery by alloying zinc, steel, and obsidian
+
+606
+00:32:15,680 --> 00:32:18,380
+I don't know if I can mine obsidian with a bronze pickaxe
+
+607
+00:32:18,380 --> 00:32:20,300
+but if I can't, I'm just going to upgrade it to steel
+
+608
+00:32:20,300 --> 00:32:21,660
+and that one definitely can
+
+609
+00:32:21,660 --> 00:32:24,600
+And with the obzinite, I will make obzinite large plates
+
+610
+00:32:24,600 --> 00:32:26,320
+and I will make a Tool Forge
+
+611
+00:32:26,320 --> 00:32:28,660
+This will unlock a couple of new tools
+
+612
+00:32:28,660 --> 00:32:33,640
+The three that I'm gonna make today are the hammer, which is a 3x3 pickaxe
+
+613
+00:32:33,640 --> 00:32:37,220
+an excavator, which is the same for a shovel, and a lumber axe
+
+614
+00:32:37,420 --> 00:32:40,400
+which is like an axe, but it has two kind of functions
+
+615
+00:32:40,820 --> 00:32:43,240
+If you're just chopping down wood, like planks
+
+616
+00:32:43,280 --> 00:32:46,820
+and logs that you've placed, or logs that are not part of a tree
+
+617
+00:32:46,980 --> 00:32:50,220
+then it acts like the other two tools, it just mines in a 3x3
+
+618
+00:32:50,220 --> 00:32:53,740
+but if you chop down trees, it chops down the entire tree at once
+
+619
+00:32:53,920 --> 00:32:55,300
+Once I have those tools in hand
+
+620
+00:32:55,300 --> 00:32:59,380
+I will go gather all the materials needed for this fancy new building I've planned
+
+621
+00:32:59,750 --> 00:33:00,860
+and I will get the time-lapse going
+
+622
+00:33:00,860 --> 00:33:03,240
+that you have all been waiting for, for so long, so patiently
+
+623
+00:33:03,240 --> 00:33:05,200
+Also, I've been edging you with this guy enough
+
+624
+00:33:07,350 --> 00:33:07,660
+There you go
+
+625
+00:33:08,460 --> 00:33:10,040
+There's a little goober in here
+
+626
+00:33:11,560 --> 00:33:12,010
+His mistake
+
+627
+00:33:12,720 --> 00:33:13,930
+Melted him down into blood
+
+628
+00:33:14,770 --> 00:33:15,550
+The blood is annoying
+
+629
+00:33:16,050 --> 00:33:17,630
+It's, uh, yeah, it's very annoying
+
+630
+00:33:17,630 --> 00:33:19,120
+I need to get rid of the blood somehow
+
+631
+00:33:19,600 --> 00:33:22,530
+I do have a bunch of steel in here that's just sitting melted
+
+632
+00:33:22,530 --> 00:33:25,890
+and I can't really get rid of the blood until that's all poured out
+
+633
+00:33:25,890 --> 00:33:29,010
+because the way you get rid of blood is just by breaking and replacing the controller
+
+634
+00:33:29,580 --> 00:33:31,430
+There's probably other ways, but that is definitely the simplest
+
+635
+00:33:34,190 --> 00:33:34,750
+Cool
+
+636
+00:33:35,010 --> 00:33:38,210
+These gross-ass Thaumcraft ruins are a pretty good source of obsidian, actually
+
+637
+00:33:38,840 --> 00:33:41,300
+Definitely faster than going underground and making some
+
+638
+00:33:41,650 --> 00:33:44,540
+A question you may have if you're new to GTNH is
+
+639
+00:33:44,720 --> 00:33:47,350
+when should I macerate stuff, and when should I not?
+
+640
+00:33:47,810 --> 00:33:50,290
+And the answer is not to just macerate everything
+
+641
+00:33:50,530 --> 00:33:54,500
+You only want to macerate stuff that is hard to get, at least in the beginning
+
+642
+00:33:54,680 --> 00:33:57,170
+For example, the zinc gravel ore I would macerate
+
+643
+00:33:57,490 --> 00:33:59,190
+Copper and iron I wouldn't macerate
+
+644
+00:33:59,190 --> 00:34:02,270
+because it's literally faster for me to just smelt it directly
+
+645
+00:34:02,270 --> 00:34:05,250
+in a furnace for the 1x output instead of the 2x output
+
+646
+00:34:05,250 --> 00:34:07,290
+and just go mine more and smelt that
+
+647
+00:34:07,770 --> 00:34:10,500
+That will literally be faster than processing it like this
+
+648
+00:34:10,760 --> 00:34:13,710
+This is a mindset change I had in the late game of GTNH
+
+649
+00:34:13,710 --> 00:34:16,330
+and it really applies to the entire game
+
+650
+00:34:16,750 --> 00:34:19,500
+Material efficiency is second to time efficiency
+
+651
+00:34:34,460 --> 00:34:36,680
+All right, that is a good amount of progression for today
+
+652
+00:34:37,720 --> 00:34:39,540
+I'm gonna go gather up all the materials
+
+653
+00:34:40,100 --> 00:34:41,160
+and let's get this building going
+
+654
+00:37:23,370 --> 00:37:25,270
+Here is the Steam Age factory
+
+655
+00:37:25,960 --> 00:37:28,600
+I like this little flower thing that just happened to appear
+
+656
+00:37:28,880 --> 00:37:29,480
+It's cool
+
+657
+00:37:29,760 --> 00:37:34,000
+I'm also using these Carpenter's garage doors, and check this out
+
+658
+00:37:34,260 --> 00:37:35,080
+They're functional
+
+659
+00:37:35,240 --> 00:37:37,840
+Now the inside is super dark, which is not good
+
+660
+00:37:38,020 --> 00:37:42,140
+It looks a little incomplete, and that's because I've planned for pretty far in the future
+
+661
+00:37:42,420 --> 00:37:44,033
+There's also a little balcony here
+
+662
+00:37:44,200 --> 00:37:46,480
+some smokestacks that are missing smokers
+
+663
+00:37:46,480 --> 00:37:47,640
+But for today, that's that
+
+664
+00:37:48,080 --> 00:37:50,340
+Thank you for watching, and I will see you next time
+
