@@ -258,6 +258,9 @@ python transcribe_semantic.py RDR_ep1.mp4 --out-prefix RDR_ep1 --device cuda
 
 # Re-split cues without re-running ASR (after tweaking splitter settings)
 python transcribe_semantic.py RDR_ep1.mp4 --reuse-words
+
+# Re-align an existing .srt against media using Silero VAD (from 13:56 onward)
+python transcribe_semantic.py RDR_ep1.mp4 --refine-srt RDR_ep1.srt --after 13:56
 ```
 
 Options:
@@ -277,11 +280,21 @@ optional arguments:
   --initial-prompt      Prompt to anchor punctuation, casing, and domain terms
                         (defaults to GTNH terms; pass '' to disable)
   --reuse-words         Skip ASR; rebuild cues from the existing .words.json
+  --no-vad-refine       Skip Silero VAD word-boundary refinement after ASR
+  --vad-refine          Run Silero VAD word-boundary refinement with --reuse-words
+  --refine-srt          Re-align an existing .srt against media using Silero VAD
+                        (skips ASR)
+  --after               With --refine-srt, only refine cues starting at or after
+                        this time (seconds or MM:SS / HH:MM:SS; default: 0)
+  --out                 Output path for --refine-srt (defaults to in-place)
 ```
 
 Decoding settings baked in: `temperature=0`, `condition_on_previous_text=False`
 (prevents loop propagation across chunks), `vad_filter=True`
-(`min_silence_duration_ms=500`).
+(`min_silence_duration_ms=500`), followed by a frame-level Silero VAD
+word-boundary refinement pass (`refine_words_with_vad`) that prevents
+unpunctuated Whisper runs from swallowing inter-sentence pauses into leading
+words.
 
 Outputs:
 - `<prefix>.raw.srt` — subtitle file with semantic cue splitting (policy below)
