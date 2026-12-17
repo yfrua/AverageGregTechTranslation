@@ -14,18 +14,31 @@ Cue-building policy (see whisper/README.md):
     "?"/"!"/"..."/"—" kept; casing comes from ASR plus the manual review pass
 """
 
+from __future__ import annotations
+
 import argparse
+import bisect
 import json
 import math
+import re
 from pathlib import Path
-
-from faster_whisper import WhisperModel
+from typing import Sequence
 
 TARGET_CHARS = 70
 HARD_CHARS = 105
 SILENCE_SPLIT_SECONDS = 0.8
 MAX_CUE_SECONDS = 8.0
 PAUSE_THRESHOLDS = (0.6, 0.4, 0.25)
+
+VAD_SAMPLE_RATE = 16000
+VAD_WINDOW_SAMPLES = 512
+VAD_FRAME_SECONDS = VAD_WINDOW_SAMPLES / VAD_SAMPLE_RATE
+VAD_SILENCE_THRESHOLD = 0.35
+VAD_MIN_SILENCE_SECONDS = 0.128
+VAD_ONSET_PAD = 0.05
+# Compensates for Silero VAD's ~1-2 frame (32-64 ms) offset hangover so
+# ds + VAD_OFFSET_PAD lands on the acoustic speech offset rather than late.
+VAD_OFFSET_PAD = -0.04
 
 SENTENCE_ENDINGS = (".", "?", "!", "。", "？", "！")
 CLAUSE_ENDINGS = (",", ";", ":", "—", "–")
@@ -293,15 +306,309 @@ def build_cues(words: list[dict]) -> list[dict]:
 
 
 def format_ts(seconds: float, comma: bool = True) -> str:
-    h = int(seconds // 3600)
-    m = int((seconds % 3600) // 60)
-    s = int(seconds % 60)
-    ms = int(round((seconds - int(seconds)) * 1000))
-    if ms == 1000:
-        s += 1
-        ms = 0
+    total_ms = max(0, int(round(seconds * 1000)))
+    h = total_ms // 3600000
+    total_ms %= 3600000
+    m = total_ms // 60000
+    total_ms %= 60000
+    s = total_ms // 1000
+    ms = total_ms % 1000
     sep = "," if comma else "."
     return f"{h:02d}:{m:02d}:{s:02d}{sep}{ms:03d}"
+
+
+def parse_ts(ts: str) -> float:
+    h, m, s_ms = ts.strip().split(":")
+    s, ms = s_ms.replace(".", ",").split(",")
+    return int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000.0
+
+
+def parse_srt(path: Path) -> list[dict]:
+    content = path.read_text(encoding="utf-8-sig").strip()
+    if not content:
+        return []
+    blocks = re.split(r"\r?\n\r?\n+", content)
+    cues = []
+    for block in blocks:
+        lines = [ln.rstrip("\r") for ln in block.splitlines() if ln.strip() != ""]
+        if len(lines) < 3:
+            continue
+        m = re.match(r"(.+?)\s*-->\s*(.+)", lines[1].strip())
+        if not m:
+            raise ValueError(f"Bad timecode line: {lines[1]!r}")
+        cues.append(
+            {
+                "start": round(parse_ts(m.group(1)), 3),
+                "end": round(parse_ts(m.group(2)), 3),
+                "text": "\n".join(lines[2:]),
+            }
+        )
+    return cues
+
+
+def compute_vad_probs(media: Path) -> tuple[list[float], float]:
+    import numpy as np
+    from faster_whisper.audio import decode_audio
+    from faster_whisper.vad import get_vad_model
+
+    audio = decode_audio(str(media), sampling_rate=VAD_SAMPLE_RATE)
+    rem = len(audio) % VAD_WINDOW_SAMPLES
+    if rem:
+        audio = np.pad(audio, (0, VAD_WINDOW_SAMPLES - rem))
+    probs = get_vad_model()(audio)
+    return probs.tolist(), VAD_FRAME_SECONDS
+
+
+def extract_vad_silences(
+    probs: Sequence[float],
+    frame_sec: float = VAD_FRAME_SECONDS,
+    offset: float = 0.0,
+    threshold: float = VAD_SILENCE_THRESHOLD,
+    min_silence_s: float = VAD_MIN_SILENCE_SECONDS,
+) -> list[tuple[float, float]]:
+    dips: list[tuple[float, float]] = []
+    in_dip = False
+    start_i = 0
+    for i, p in enumerate(probs):
+        if p < threshold:
+            if not in_dip:
+                in_dip = True
+                start_i = i
+        elif in_dip:
+            if (i - start_i) * frame_sec >= min_silence_s:
+                dips.append(
+                    (
+                        round(offset + start_i * frame_sec, 4),
+                        round(offset + i * frame_sec, 4),
+                    )
+                )
+            in_dip = False
+    if in_dip and (len(probs) - start_i) * frame_sec >= min_silence_s:
+        dips.append(
+            (
+                round(offset + start_i * frame_sec, 4),
+                round(offset + len(probs) * frame_sec, 4),
+            )
+        )
+    return dips
+
+
+def has_silence_between(
+    silences: list[tuple[float, float]],
+    sil_starts: list[float],
+    t0: float,
+    t1: float,
+    min_overlap: float = 0.06,
+) -> bool:
+    if t1 <= t0 or not silences:
+        return False
+    idx = bisect.bisect_left(sil_starts, t0)
+    for j in range(max(0, idx - 1), len(silences)):
+        ds, de = silences[j]
+        if ds >= t1:
+            break
+        if min(de, t1) - max(ds, t0) >= min_overlap:
+            return True
+    return False
+
+
+def _extend_trailing_ends(
+    items: list[dict],
+    silences: list[tuple[float, float]],
+    sil_starts: list[float],
+    *,
+    offset_pad: float = VAD_OFFSET_PAD,
+    min_gap: float = 0.0,
+    min_extend: float = 0.04,
+    max_extend: float = 0.75,
+) -> set[int]:
+    """Extend clipped word/cue ends that fall in active speech before a silence."""
+    extended: set[int] = set()
+    for k, item in enumerate(items):
+        e = item["end"]
+        next_start = items[k + 1]["start"] if k + 1 < len(items) else float("inf")
+        if next_start - e < min_gap:
+            continue
+        idx = bisect.bisect_right(sil_starts, e)
+        if idx > 0 and silences[idx - 1][0] <= e < silences[idx - 1][1]:
+            continue
+        if idx < len(silences):
+            ds = silences[idx][0]
+            if e < ds <= next_start and (ds - e) <= max_extend:
+                new_end = round(min(next_start, ds + offset_pad), 3)
+                if new_end > e + min_extend:
+                    item["end"] = new_end
+                    extended.add(k)
+    return extended
+
+
+def refine_words_with_vad(
+    words: list[dict],
+    silences: list[tuple[float, float]],
+    onset_pad: float = VAD_ONSET_PAD,
+    offset_pad: float = VAD_OFFSET_PAD,
+    glue_gap: float = 0.08,
+    max_lead_tail: float = 0.35,
+) -> tuple[list[dict], int]:
+    """Fix Whisper DTW word boundaries that swallow silence pauses."""
+    if not words or not silences:
+        return [dict(w) for w in words], 0
+
+    ws = [dict(w) for w in words]
+    sil_starts = [s[0] for s in silences]
+    adjusted_indices: set[int] = set()
+    w_ptr = 0
+
+    for ds, de in silences:
+        while w_ptr > 0 and ws[w_ptr - 1]["end"] > ds + 0.02:
+            w_ptr -= 1
+        while w_ptr < len(ws) and ws[w_ptr]["end"] <= ds + 0.02:
+            w_ptr += 1
+        if w_ptr >= len(ws) or ws[w_ptr]["start"] >= de - 0.02:
+            continue
+
+        i = w_ptr
+        w = ws[i]
+        prev = ws[i - 1] if i > 0 else None
+        lead = ds - w["start"]
+        sil_dur = de - ds
+        gap_prev = (w["start"] - prev["end"]) if prev is not None else float("inf")
+        glued = prev is not None and gap_prev <= glue_gap
+        near_prev = (
+            prev is not None
+            and gap_prev <= 0.30
+            and lead <= 0.15
+            and (ds - prev["end"]) <= 0.40
+            and not has_silence_between(silences, sil_starts, prev["end"], ds)
+        )
+
+        if (
+            lead <= 0.06
+            or (glued and lead <= max_lead_tail and sil_dur >= 0.16)
+            or (near_prev and sil_dur >= 0.16)
+        ):
+            new_start = round(max(w["start"], de - onset_pad), 3)
+            if new_start <= w["start"] + 0.02:
+                continue
+            if (
+                prev is not None
+                and (glued or near_prev)
+                and not has_silence_between(silences, sil_starts, prev["end"], ds)
+            ):
+                new_prev_end = round(min(new_start, ds + offset_pad), 3)
+                if prev["end"] < new_prev_end and (new_prev_end - prev["end"]) <= 0.45:
+                    prev["end"] = new_prev_end
+                    adjusted_indices.add(i - 1)
+            w["start"] = new_start
+            if w["end"] < w["start"] + 0.06:
+                target_end = round(w["start"] + 0.08, 3)
+                if i + 1 < len(ws):
+                    if ws[i + 1]["end"] >= w["start"] + 0.06:
+                        w["end"] = round(min(target_end, ws[i + 1]["end"] - 0.02), 3)
+                    else:
+                        w["end"] = round(w["start"] + 0.02, 3)
+                    k = i + 1
+                    while k < len(ws) and ws[k]["start"] < ws[k - 1]["end"]:
+                        ws[k]["start"] = ws[k - 1]["end"]
+                        if ws[k]["end"] < ws[k]["start"] + 0.02:
+                            ws[k]["end"] = round(ws[k]["start"] + 0.02, 3)
+                        k += 1
+                else:
+                    w["end"] = target_end
+            adjusted_indices.add(i)
+        elif lead > 0.06 and w["end"] <= de + 0.05 and sil_dur >= 0.16:
+            new_end = round(min(de, ds + offset_pad), 3)
+            if w["start"] + 0.04 < new_end < w["end"] - 0.02:
+                w["end"] = new_end
+                if i + 1 < len(ws) and ws[i + 1]["start"] < de - onset_pad:
+                    nxt = ws[i + 1]
+                    new_nxt_start = round(max(new_end, de - onset_pad), 3)
+                    if new_nxt_start < nxt["end"] - 0.04:
+                        nxt["start"] = new_nxt_start
+                adjusted_indices.add(i)
+
+    adjusted_indices |= _extend_trailing_ends(
+        ws,
+        silences,
+        sil_starts,
+        offset_pad=offset_pad,
+        min_gap=0.08,
+        min_extend=0.04,
+        max_extend=0.75,
+    )
+    return ws, len(adjusted_indices)
+
+
+def refine_cues_with_vad(
+    cues: list[dict],
+    silences: list[tuple[float, float]],
+    onset_pad: float = VAD_ONSET_PAD,
+    offset_pad: float = VAD_OFFSET_PAD,
+    glue_gap: float = 0.08,
+    max_lead_tail: float = 0.35,
+) -> tuple[list[dict], int]:
+    """Re-align existing SRT cues against Silero VAD silences."""
+    if not cues or not silences:
+        return [dict(c) for c in cues], 0
+
+    out = [dict(c) for c in cues]
+    sil_starts = [s[0] for s in silences]
+    changed_indices: set[int] = set()
+
+    for k, c in enumerate(out):
+        prev = out[k - 1] if k > 0 else None
+        s, e = c["start"], c["end"]
+        scan_end = min(e - 0.15, s + max_lead_tail + 0.05)
+        idx = bisect.bisect_left(sil_starts, s - 0.02)
+        for j in range(max(0, idx - 1), len(silences)):
+            ds, de = silences[j]
+            if ds >= scan_end:
+                break
+            if de <= s + 0.04:
+                continue
+            lead = ds - s
+            sil_dur = de - ds
+            gap_prev = (s - prev["end"]) if prev is not None else float("inf")
+            glued = prev is not None and gap_prev <= glue_gap
+            near_prev = (
+                prev is not None
+                and gap_prev <= 0.30
+                and lead <= 0.15
+                and (ds - prev["end"]) <= 0.40
+                and not has_silence_between(silences, sil_starts, prev["end"], ds)
+            )
+            if not (
+                lead <= 0.06
+                or (glued and lead <= max_lead_tail and sil_dur >= 0.16)
+                or (near_prev and sil_dur >= 0.16)
+            ):
+                continue
+            new_start = round(min(e - 0.25, max(s, de - onset_pad)), 3)
+            if new_start <= s + 0.03:
+                break
+            if (
+                prev is not None
+                and (glued or near_prev)
+                and not has_silence_between(silences, sil_starts, prev["end"], ds)
+            ):
+                new_prev_end = round(min(new_start, ds + offset_pad), 3)
+                if prev["end"] < new_prev_end and (new_prev_end - prev["end"]) <= 0.45:
+                    prev["end"] = new_prev_end
+                    changed_indices.add(k - 1)
+            c["start"] = new_start
+            changed_indices.add(k)
+            break
+
+    changed_indices |= _extend_trailing_ends(
+        out,
+        silences,
+        sil_starts,
+        offset_pad=offset_pad,
+        min_gap=0.0,
+        min_extend=0.04,
+        max_extend=0.75,
+    )
+    return out, len(changed_indices)
 
 
 def write_srt(cues: list[dict], path: Path) -> None:
@@ -335,9 +642,42 @@ def main():
         action="store_true",
         help="skip ASR; rebuild cues from the existing .words.json",
     )
+    ap.add_argument(
+        "--no-vad-refine",
+        action="store_true",
+        help="skip Silero VAD word-boundary refinement after ASR",
+    )
+    ap.add_argument(
+        "--vad-refine",
+        action="store_true",
+        help="run Silero VAD word-boundary refinement when using --reuse-words",
+    )
+    ap.add_argument(
+        "--refine-srt",
+        default=None,
+        help="re-align an existing .srt against media using Silero VAD (skips ASR)",
+    )
+    ap.add_argument(
+        "--out",
+        default=None,
+        help="output path for --refine-srt (defaults to overwriting --refine-srt in place)",
+    )
     args = ap.parse_args()
 
     media = Path(args.media).resolve()
+
+    if args.refine_srt:
+        srt_in = Path(args.refine_srt)
+        srt_out = Path(args.out) if args.out else srt_in
+        cues = parse_srt(srt_in)
+        print(f"Running Silero VAD on {media.name} ...")
+        probs, frame_sec = compute_vad_probs(media)
+        silences = extract_vad_silences(probs, frame_sec=frame_sec)
+        refined, n_changed = refine_cues_with_vad(cues, silences)
+        write_srt(refined, srt_out)
+        print(f"VAD refined {n_changed}/{len(cues)} cues -> {srt_out}")
+        return
+
     stem = Path(args.out_prefix) if args.out_prefix else media.with_suffix("")
 
     if args.reuse_words:
@@ -345,8 +685,18 @@ def main():
         print(f"Reusing words from {json_path} ...")
         with open(json_path, encoding="utf-8") as f:
             words = json.load(f)
+        if args.vad_refine:
+            print(f"Running Silero VAD on {media.name} ...")
+            probs, frame_sec = compute_vad_probs(media)
+            silences = extract_vad_silences(probs, frame_sec=frame_sec)
+            words, n_adj = refine_words_with_vad(words, silences)
+            print(f"VAD refined {n_adj} word boundaries")
+            with open(json_path, "w", encoding="utf-8") as f:
+                json.dump(words, f)
         info_duration = words[-1]["end"] if words else 0.0
     else:
+        from faster_whisper import WhisperModel
+
         print(f"Loading model from {args.model_dir} ...")
         model = WhisperModel(
             args.model_dir, device=args.device, compute_type=args.compute_type
@@ -380,6 +730,13 @@ def main():
             )
         print()
         info_duration = info.duration
+
+        if not args.no_vad_refine:
+            print("Refining word boundaries with Silero VAD ...")
+            probs, frame_sec = compute_vad_probs(media)
+            silences = extract_vad_silences(probs, frame_sec=frame_sec)
+            words, n_adj = refine_words_with_vad(words, silences)
+            print(f"VAD refined {n_adj} word boundaries")
 
     json_path = stem.with_suffix(".words.json")
     if not args.reuse_words:
