@@ -36,7 +36,9 @@ VAD_FRAME_SECONDS = VAD_WINDOW_SAMPLES / VAD_SAMPLE_RATE
 VAD_SILENCE_THRESHOLD = 0.35
 VAD_MIN_SILENCE_SECONDS = 0.128
 VAD_ONSET_PAD = 0.05
-VAD_OFFSET_PAD = 0.02
+# Compensates for Silero VAD's ~1-2 frame (32-64 ms) offset hangover so
+# ds + VAD_OFFSET_PAD lands on the acoustic speech offset rather than late.
+VAD_OFFSET_PAD = -0.04
 
 SENTENCE_ENDINGS = (".", "?", "!", "。", "？", "！")
 CLAUSE_ENDINGS = (",", ";", ":", "—", "–")
@@ -422,6 +424,39 @@ def has_silence_between(
     return False
 
 
+def _extend_trailing_ends(
+    items: list[dict],
+    silences: list[tuple[float, float]],
+    sil_starts: list[float],
+    *,
+    after_seconds: float = 0.0,
+    offset_pad: float = VAD_OFFSET_PAD,
+    min_gap: float = 0.0,
+    min_extend: float = 0.04,
+    max_extend: float = 0.75,
+) -> set[int]:
+    """Extend clipped word/cue ends that fall in active speech before a silence."""
+    extended: set[int] = set()
+    for k, item in enumerate(items):
+        if item["start"] < after_seconds:
+            continue
+        e = item["end"]
+        next_start = items[k + 1]["start"] if k + 1 < len(items) else float("inf")
+        if next_start - e < min_gap:
+            continue
+        idx = bisect.bisect_right(sil_starts, e)
+        if idx > 0 and silences[idx - 1][0] <= e < silences[idx - 1][1]:
+            continue
+        if idx < len(silences):
+            ds = silences[idx][0]
+            if e < ds <= next_start and (ds - e) <= max_extend:
+                new_end = round(min(next_start, ds + offset_pad), 3)
+                if new_end > e + min_extend:
+                    item["end"] = new_end
+                    extended.add(k)
+    return extended
+
+
 def refine_words_with_vad(
     words: list[dict],
     silences: list[tuple[float, float]],
@@ -436,7 +471,7 @@ def refine_words_with_vad(
 
     ws = [dict(w) for w in words]
     sil_starts = [s[0] for s in silences]
-    adjusted = 0
+    adjusted_indices: set[int] = set()
     w_ptr = 0
 
     for ds, de in silences:
@@ -478,6 +513,7 @@ def refine_words_with_vad(
                 new_prev_end = round(min(new_start, ds + offset_pad), 3)
                 if prev["end"] < new_prev_end and (new_prev_end - prev["end"]) <= 0.45:
                     prev["end"] = new_prev_end
+                    adjusted_indices.add(i - 1)
             w["start"] = new_start
             if w["end"] < w["start"] + 0.06:
                 target_end = round(w["start"] + 0.08, 3)
@@ -494,7 +530,7 @@ def refine_words_with_vad(
                         k += 1
                 else:
                     w["end"] = target_end
-            adjusted += 1
+            adjusted_indices.add(i)
         elif lead > 0.06 and w["end"] <= de + 0.05 and sil_dur >= 0.16:
             new_end = round(min(de, ds + offset_pad), 3)
             if w["start"] + 0.04 < new_end < w["end"] - 0.02:
@@ -504,9 +540,19 @@ def refine_words_with_vad(
                     new_nxt_start = round(max(new_end, de - onset_pad), 3)
                     if new_nxt_start < nxt["end"] - 0.04:
                         nxt["start"] = new_nxt_start
-                adjusted += 1
+                adjusted_indices.add(i)
 
-    return ws, adjusted
+    adjusted_indices |= _extend_trailing_ends(
+        ws,
+        silences,
+        sil_starts,
+        after_seconds=0.0,
+        offset_pad=offset_pad,
+        min_gap=0.08,
+        min_extend=0.04,
+        max_extend=0.75,
+    )
+    return ws, len(adjusted_indices)
 
 
 def refine_cues_with_vad(
@@ -524,7 +570,7 @@ def refine_cues_with_vad(
 
     out = [dict(c) for c in cues]
     sil_starts = [s[0] for s in silences]
-    changed = 0
+    changed_indices: set[int] = set()
 
     for k, c in enumerate(out):
         if c["start"] < after_seconds:
@@ -568,11 +614,22 @@ def refine_cues_with_vad(
                 new_prev_end = round(min(new_start, ds + offset_pad), 3)
                 if prev["end"] < new_prev_end and (new_prev_end - prev["end"]) <= 0.45:
                     prev["end"] = new_prev_end
+                    changed_indices.add(k - 1)
             c["start"] = new_start
-            changed += 1
+            changed_indices.add(k)
             break
 
-    return out, changed
+    changed_indices |= _extend_trailing_ends(
+        out,
+        silences,
+        sil_starts,
+        after_seconds=after_seconds,
+        offset_pad=offset_pad,
+        min_gap=0.0,
+        min_extend=0.04,
+        max_extend=0.75,
+    )
+    return out, len(changed_indices)
 
 
 def write_srt(cues: list[dict], path: Path) -> None:
