@@ -112,7 +112,7 @@ def test_refine_words_monotonicity_multiple_words_in_silence():
             assert w["start"] >= refined[k - 1]["end"]
 
 
-def test_refine_cues_glued_chain_and_after_cutoff():
+def test_refine_cues_glued_chain():
     cues = [
         {"start": 797.74, "end": 801.76, "text": "Unfortunately, the uh... the lift, the elevator"},
         {"start": 801.92, "end": 804.62, "text": "is not really functional, it's just a decorational piece"},
@@ -126,29 +126,18 @@ def test_refine_cues_glued_chain_and_after_cutoff():
         (812.10, 812.48),
     ]
 
-    # Full refinement fixes the glued chain
-    full_refined, full_changed = ts.refine_cues_with_vad(cues, silences, after_seconds=0.0)
-    assert full_changed == 4
-    assert abs(full_refined[1]["end"] - 804.89) < 0.002
-    assert abs(full_refined[2]["start"] - 805.59) < 0.002
-    assert abs(full_refined[2]["end"] - 808.32) < 0.002
-    assert abs(full_refined[3]["start"] - 808.88) < 0.002
-    assert abs(full_refined[3]["end"] - 812.06) < 0.002
-    assert abs(full_refined[4]["start"] - 812.43) < 0.002
-    for k, c in enumerate(full_refined):
+    refined, changed = ts.refine_cues_with_vad(cues, silences)
+    assert changed == 4
+    assert abs(refined[1]["end"] - 804.89) < 0.002
+    assert abs(refined[2]["start"] - 805.59) < 0.002
+    assert abs(refined[2]["end"] - 808.32) < 0.002
+    assert abs(refined[3]["start"] - 808.88) < 0.002
+    assert abs(refined[3]["end"] - 812.06) < 0.002
+    assert abs(refined[4]["start"] - 812.43) < 0.002
+    for k, c in enumerate(refined):
         assert c["end"] - c["start"] >= 0.25
         if k > 0:
-            assert c["start"] >= full_refined[k - 1]["end"]
-
-    # With after_seconds=808.02, cues before 808.02 (including cue[2].end!) are untouched
-    cut_refined, cut_changed = ts.refine_cues_with_vad(cues, silences, after_seconds=808.02)
-    assert cut_changed == 2
-    assert cut_refined[0] == cues[0]
-    assert cut_refined[1] == cues[1]
-    assert cut_refined[2] == cues[2]
-    assert abs(cut_refined[3]["start"] - 808.88) < 0.002
-    assert abs(cut_refined[3]["end"] - 812.06) < 0.002
-    assert abs(cut_refined[4]["start"] - 812.43) < 0.002
+            assert c["start"] >= refined[k - 1]["end"]
 
 
 def test_refine_cues_extends_clipped_end_before_gap():
@@ -164,24 +153,9 @@ def test_refine_cues_extends_clipped_end_before_gap():
         (1020.80, 1021.50),
         (1025.20, 1025.60),
     ]
-    refined, changed = ts.refine_cues_with_vad(cues, silences, after_seconds=0.0)
+    refined, changed = ts.refine_cues_with_vad(cues, silences)
     assert changed == 2
     assert abs(refined[0]["end"] - 1014.36) < 0.002
     assert refined[2]["end"] == 1021.00
     assert refined[3]["end"] == 1023.00
     assert abs(refined[4]["end"] - 1025.16) < 0.002
-
-    # With after_seconds=1015.0, cue 0 before cutoff is untouched (cue 4 after cutoff extends)
-    cut_refined, cut_changed = ts.refine_cues_with_vad(
-        cues, silences, after_seconds=1015.0
-    )
-    assert cut_changed == 1
-    assert cut_refined[0]["end"] == 1013.80
-    assert abs(cut_refined[4]["end"] - 1025.16) < 0.002
-
-
-def test_parse_time_arg():
-    assert ts.parse_time_arg("836") == 836.0
-    assert ts.parse_time_arg("13:56") == 836.0
-    assert ts.parse_time_arg("00:13:56.5") == 836.5
-    assert ts.parse_time_arg("00:13:56,250") == 836.25

@@ -16,7 +16,7 @@ python3 whisper/transcribe_semantic.py <media> --model-dir whisper/models/faster
 - Pass `--out-prefix <path-prefix>` to write outputs elsewhere (defaults to the input stem).
 - Pass `--initial-prompt` to override the default GTNH prompt when transcribing non-GTNH series (such as RDR or TFG), or `--initial-prompt ''` to disable it.
 - Pass `--reuse-words` if `<prefix>.words.json` already exists and you only want to rebuild cues (add `--vad-refine` to also re-align word boundaries).
-- By default, `transcribe_semantic.py` runs a Silero VAD pass to fix Whisper's silence-swallowing word boundaries (pass `--no-vad-refine` to skip, or `--refine-srt <en.srt> --after <MM:SS>` to re-align an existing `.srt` against media without re-running Whisper).
+- By default, `transcribe_semantic.py` runs a Silero VAD pass to fix Whisper's silence-swallowing word boundaries (pass `--no-vad-refine` to skip, or `--refine-srt <en.srt>` to re-align an existing `.srt` against media without re-running Whisper).
 - Keep `<prefix>.words.json` on disk through Step 2 for exact word-level timestamps. If a raw `.srt` is already provided, skip to Step 2.
 
 ## Step 2: Listen in 1–2 minute windows and review every cue

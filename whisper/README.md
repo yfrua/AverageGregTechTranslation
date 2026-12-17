@@ -259,8 +259,8 @@ python transcribe_semantic.py RDR_ep1.mp4 --out-prefix RDR_ep1 --device cuda
 # Re-split cues without re-running ASR (after tweaking splitter settings)
 python transcribe_semantic.py RDR_ep1.mp4 --reuse-words
 
-# Re-align an existing .srt against media using Silero VAD (from 13:56 onward)
-python transcribe_semantic.py RDR_ep1.mp4 --refine-srt RDR_ep1.srt --after 13:56
+# Re-align an existing .srt against media using Silero VAD
+python transcribe_semantic.py RDR_ep1.mp4 --refine-srt RDR_ep1.srt
 ```
 
 Options:
@@ -284,8 +284,6 @@ optional arguments:
   --vad-refine          Run Silero VAD word-boundary refinement with --reuse-words
   --refine-srt          Re-align an existing .srt against media using Silero VAD
                         (skips ASR)
-  --after               With --refine-srt, only refine cues starting at or after
-                        this time (seconds or MM:SS / HH:MM:SS; default: 0)
   --out                 Output path for --refine-srt (defaults to in-place)
 ```
 

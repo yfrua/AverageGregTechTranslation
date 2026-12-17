@@ -323,18 +323,6 @@ def parse_ts(ts: str) -> float:
     return int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000.0
 
 
-def parse_time_arg(value: str) -> float:
-    raw = value.strip()
-    if ":" not in raw:
-        return float(raw)
-    parts = raw.replace(",", ".").split(":")
-    if len(parts) == 2:
-        return int(parts[0]) * 60 + float(parts[1])
-    if len(parts) == 3:
-        return int(parts[0]) * 3600 + int(parts[1]) * 60 + float(parts[2])
-    raise ValueError(f"Unsupported time format: {value!r}")
-
-
 def parse_srt(path: Path) -> list[dict]:
     content = path.read_text(encoding="utf-8-sig").strip()
     if not content:
@@ -429,7 +417,6 @@ def _extend_trailing_ends(
     silences: list[tuple[float, float]],
     sil_starts: list[float],
     *,
-    after_seconds: float = 0.0,
     offset_pad: float = VAD_OFFSET_PAD,
     min_gap: float = 0.0,
     min_extend: float = 0.04,
@@ -438,8 +425,6 @@ def _extend_trailing_ends(
     """Extend clipped word/cue ends that fall in active speech before a silence."""
     extended: set[int] = set()
     for k, item in enumerate(items):
-        if item["start"] < after_seconds:
-            continue
         e = item["end"]
         next_start = items[k + 1]["start"] if k + 1 < len(items) else float("inf")
         if next_start - e < min_gap:
@@ -546,7 +531,6 @@ def refine_words_with_vad(
         ws,
         silences,
         sil_starts,
-        after_seconds=0.0,
         offset_pad=offset_pad,
         min_gap=0.08,
         min_extend=0.04,
@@ -558,7 +542,6 @@ def refine_words_with_vad(
 def refine_cues_with_vad(
     cues: list[dict],
     silences: list[tuple[float, float]],
-    after_seconds: float = 0.0,
     onset_pad: float = VAD_ONSET_PAD,
     offset_pad: float = VAD_OFFSET_PAD,
     glue_gap: float = 0.08,
@@ -573,10 +556,7 @@ def refine_cues_with_vad(
     changed_indices: set[int] = set()
 
     for k, c in enumerate(out):
-        if c["start"] < after_seconds:
-            continue
         prev = out[k - 1] if k > 0 else None
-        prev_editable = prev is not None and prev["start"] >= after_seconds
         s, e = c["start"], c["end"]
         scan_end = min(e - 0.15, s + max_lead_tail + 0.05)
         idx = bisect.bisect_left(sil_starts, s - 0.02)
@@ -607,7 +587,7 @@ def refine_cues_with_vad(
             if new_start <= s + 0.03:
                 break
             if (
-                prev_editable
+                prev is not None
                 and (glued or near_prev)
                 and not has_silence_between(silences, sil_starts, prev["end"], ds)
             ):
@@ -623,7 +603,6 @@ def refine_cues_with_vad(
         out,
         silences,
         sil_starts,
-        after_seconds=after_seconds,
         offset_pad=offset_pad,
         min_gap=0.0,
         min_extend=0.04,
@@ -679,11 +658,6 @@ def main():
         help="re-align an existing .srt against media using Silero VAD (skips ASR)",
     )
     ap.add_argument(
-        "--after",
-        default="0",
-        help="with --refine-srt, only refine cues starting at or after this time (seconds or MM:SS)",
-    )
-    ap.add_argument(
         "--out",
         default=None,
         help="output path for --refine-srt (defaults to overwriting --refine-srt in place)",
@@ -695,19 +669,13 @@ def main():
     if args.refine_srt:
         srt_in = Path(args.refine_srt)
         srt_out = Path(args.out) if args.out else srt_in
-        after_s = parse_time_arg(args.after)
         cues = parse_srt(srt_in)
         print(f"Running Silero VAD on {media.name} ...")
         probs, frame_sec = compute_vad_probs(media)
         silences = extract_vad_silences(probs, frame_sec=frame_sec)
-        refined, n_changed = refine_cues_with_vad(
-            cues, silences, after_seconds=after_s
-        )
+        refined, n_changed = refine_cues_with_vad(cues, silences)
         write_srt(refined, srt_out)
-        print(
-            f"VAD refined {n_changed}/{len(cues)} cues "
-            f"(after {after_s:.2f}s) -> {srt_out}"
-        )
+        print(f"VAD refined {n_changed}/{len(cues)} cues -> {srt_out}")
         return
 
     stem = Path(args.out_prefix) if args.out_prefix else media.with_suffix("")
