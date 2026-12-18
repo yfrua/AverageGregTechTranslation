@@ -1519,7 +1519,7 @@ but you can skip this process
 If you have a creeper head, you can apply it to your bronze pickaxe
 
 381
-00:20:42,666 --> 00:20:44,400
+00:20:42,666 --> 00:20:44,366
 and this doesn't cost a modifier slot
 
 382
@@ -1827,7 +1827,7 @@ Anyway, I need a lot of blocks, right?
 And to get them, I need a better pickaxe and a better shovel
 
 458
-00:24:40,566 --> 00:24:43,133
+00:24:40,566 --> 00:24:43,233
 And so much better that they're no longer pickaxes and shovels
 
 459
@@ -1887,7 +1887,7 @@ To make a compressor, I need a piston, for which I need wire cutters
 for which I need red alloy
 
 473
-00:25:21,900 --> 00:25:23,500
+00:25:21,900 --> 00:25:23,600
 Wait, I don't actually need red alloy
 
 474
@@ -1939,7 +1939,7 @@ Hey, we have a... intruder on our property
 Two of them
 
 486
-00:25:58,433 --> 00:25:58,666
+00:25:58,433 --> 00:25:58,766
 Cool
 
 487
@@ -2435,7 +2435,7 @@ or logs that are not part of a tree
 then it acts like the other two tools, it just mines in a 3x3
 
 610
-00:32:50,733 --> 00:32:54,000
+00:32:50,733 --> 00:32:53,966
 but if you chop down trees, it chops down the entire tree at once
 
 611
