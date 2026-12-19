@@ -3,7 +3,7 @@ name: "TODO"
 about: Track a task or improvement
 title: "[TODO] "
 labels: ["todo"]
-assignees: [yfrua, Eniei]
+assignees: [yfrua]
 ---
 
 ## Description
@@ -13,7 +13,7 @@ Subtitle file located in ``.
 ## Workflow
 - [ ] Transcribe
 - [ ] AI translate
-- [ ] Manual translate
+- [ ] Manually translate
 - [ ] Review/Polish
 - [ ] Final edit
 
