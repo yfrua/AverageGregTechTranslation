@@ -7,10 +7,10 @@ Produce an accurate, lint-clean English `.srt` from an audio or video file in th
 
 ## Step 1: Generate raw `.srt` and `.words.json`
 
-Run [whisper/transcribe_semantic.py](../../../whisper/transcribe_semantic.py) on the media file (use the `whisper` conda environment Python if system `python3` lacks `faster_whisper`):
+Check `nvidia-smi` first and prioritize an idle GPU (no active compute processes, lowest used VRAM/utilization). Run [whisper/transcribe_semantic.py](../../../whisper/transcribe_semantic.py) on the media file pinned to that GPU via `CUDA_VISIBLE_DEVICES=<id>` (use the `whisper` conda environment Python if system `python3` lacks `faster_whisper`):
 
 ```bash
-python3 whisper/transcribe_semantic.py <media> --model-dir whisper/models/faster-whisper-large-v3
+CUDA_VISIBLE_DEVICES=<id> python3 whisper/transcribe_semantic.py <media> --model-dir whisper/models/faster-whisper-large-v3
 ```
 
 - Pass `--out-prefix <path-prefix>` to write outputs elsewhere (defaults to the input stem).
