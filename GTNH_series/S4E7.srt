@@ -1,6 +1,6 @@
 1
 00:00:00,333 --> 00:00:01,466
-Welcome back!
+Welcome back
 
 2
 00:00:01,700 --> 00:00:06,000
@@ -52,7 +52,7 @@ more specifically, I'm going to do a vacuum nuke running on thorium
 
 14
 00:00:49,566 --> 00:00:54,900
-and once again, read the quest book because this stuff is really well explained inside the quest book
+and once again, read the quest book because this stuff is really well-explained inside the quest book
 
 15
 00:00:54,900 --> 00:00:58,800
@@ -124,7 +124,7 @@ the first thing which probably is not too good is that I'm going to need some sa
 
 32
 00:02:21,866 --> 00:02:30,400
-basically I want those cells to reach the level damage which I will use in the filters to filter when to extract those
+basically I want those cells to reach the level damaged which I will use in the filters to filter when to extract those
 
 33
 00:02:31,566 --> 00:02:35,700
@@ -248,7 +248,7 @@ with the conduit I can add more vacuum freezer later
 
 63
 00:04:44,066 --> 00:04:48,200
-but this is just the most setup one in this dimension
+but this is just the most setup like in this dimension
 
 64
 00:04:50,566 --> 00:04:56,500
@@ -328,7 +328,7 @@ once again try to figure out how you think you...
 
 83
 00:06:03,500 --> 00:06:07,600
-like I don't like copy pasting the setups that someone else does
+like I don't like copy-pasting the setups that someone else does
 
 84
 00:06:07,600 --> 00:06:12,700
@@ -336,7 +336,7 @@ I enjoy thinking myself how to make a setup that I think will work and debug it
 
 85
 00:06:12,900 --> 00:06:20,233
-so I will keep encouraging you into trying to design your own setup instead of copy pasting the one of someone else
+so I will keep encouraging you into trying to design your own setup instead of copy-pasting the one of someone else
 
 86
 00:06:21,166 --> 00:06:24,866
@@ -400,11 +400,11 @@ then I'm going to get it to 2%
 
 101
 00:07:34,866 --> 00:07:38,000
-okay no wait it's still three come on
+okay, no wait, it's still three, come on
 
 102
 00:07:38,833 --> 00:07:43,566
-okay and then again I'm going to filter it again for 1%
+okay, and then again I'm going to filter it again for 1%
 
 103
 00:07:44,300 --> 00:07:46,900
@@ -412,7 +412,7 @@ okay, that way it should be pretty safe
 
 104
 00:07:46,900 --> 00:07:50,433
-if it does not get it out at three, it should let you if you want
+if it does not get it out at three, it should at one
 
 105
 00:07:51,400 --> 00:07:55,266
@@ -548,7 +548,7 @@ okay it's getting refreshed and I should go back there
 
 138
 00:10:18,300 --> 00:10:22,633
-and i don't remember how many rods I had before
+and I don't remember how many rods I had before
 
 139
 00:10:22,633 --> 00:10:25,633
@@ -580,7 +580,7 @@ and once it trigger those fans will slowly cool it down and it just keeps toggli
 
 146
 00:11:01,533 --> 00:11:05,033
-if it was the uranium all filled up without size(?), it would be more dangerous
+if it was the uranium all filled up without cells, it would be more dangerous
 
 147
 00:11:05,033 --> 00:11:10,266
@@ -692,7 +692,7 @@ step up, pushing power
 
 174
 00:13:21,933 --> 00:13:28,166
-i think you need the cable to first connect to the GregTech block and then to the IC2 block
+I think you need the cable to first connect to the GregTech block and then to the IC2 block
 
 175
 00:13:30,033 --> 00:13:31,633
@@ -868,7 +868,7 @@ where is it, power cable
 
 218
 00:17:09,533 --> 00:17:10,833
-Now the yellow one
+Not the yellow one
 
 219
 00:17:12,166 --> 00:17:13,200
@@ -940,11 +940,11 @@ this one is sub-network for P2Ps
 
 236
 00:18:09,433 --> 00:18:16,266
-This one will need power too, and we can get it by linking it with Quartz Fiber
+This one will need power too, and we can get it by linking it with quartz fiber
 
 237
 00:18:17,433 --> 00:18:24,500
-Okay, Quartz Fiber splits the networks, so this way, network 1, which is going to be main and sub-network for P2Ps
+Okay, quartz fiber splits the networks, so this way, network 1, which is going to be main and sub-network for P2Ps
 
 238
 00:18:26,800 --> 00:18:34,700
@@ -976,7 +976,7 @@ Probably going to put something else in there, but I'm not worrying too much
 
 245
 00:19:03,433 --> 00:19:06,633
-like this is a temporary controller, I'm gonna rebuild it in feature
+like this is a temporary controller, I'm gonna rebuild it in future
 
 246
 00:19:06,633 --> 00:19:08,433
@@ -1136,7 +1136,7 @@ so there are two p2ps here and here
 
 285
 00:21:24,233 --> 00:21:28,433
-they go to the controller and then they go back from the controller to this one (and ?)
+they go to the controller and then they go back from the controller to this one at the end
 
 286
 00:21:30,366 --> 00:21:36,100
@@ -1152,7 +1152,7 @@ it doesn't go from one to the other, like...
 
 289
 00:21:44,033 --> 00:21:48,333
-things that goes inside it goes from from one P2P tunnel to the other
+The things that goes inside it goes from one P2P tunnel to the other
 
 290
 00:21:48,733 --> 00:21:54,033
@@ -1220,15 +1220,15 @@ at the very beginning and I'm not putting everything in there anyway so it shoul
 
 306
 00:22:56,366 --> 00:23:01,233
-while at it I'm also going to set up auto crafting which I will show later
+while at it I'm also going to set up auto-crafting which I will show later
 
 307
 00:23:01,866 --> 00:23:06,966
-we're going to need cpus, I think it's good to have different sizes of cpus
+we're going to need CPUs, I think it's good to have different sizes of CPUs
 
 308
 00:23:06,966 --> 00:23:13,766
-but ideally you should probably want to get enough of big cpus, but you can chip out
+but ideally you should probably want to get enough of big CPUs, but you can cheap out
 
 309
 00:23:13,766 --> 00:23:18,200
@@ -1284,7 +1284,7 @@ think it can work there
 
 322
 00:24:03,533 --> 00:24:06,166
-so here I'm going to have (the terminal)
+so here I'm going to have it
 
 323
 00:24:06,566 --> 00:24:09,866
@@ -1416,7 +1416,7 @@ and now we just do those from NEI
 
 355
 00:26:06,533 --> 00:26:15,800
-now my suggestion here is to start by getting the starter setting up the auto crafting for the thing you need to do auto crafting
+now my suggestion here is to start by getting the starter setting up the auto-crafting for the thing you need to do auto-crafting
 
 356
 00:26:16,333 --> 00:26:20,866
@@ -1672,11 +1672,11 @@ which there it goes
 
 419
 00:30:13,633 --> 00:30:16,066
-and this one is the network that holds p2p
+and this one is the network that holds P2P
 
 420
 00:30:16,633 --> 00:30:21,700
-and to link the p2p on the main controller to the actual output, we can use a memory card
+and to link the P2P on the main controller to the actual output, we can use a memory card
 
 421
 00:30:22,366 --> 00:30:24,866
@@ -1764,7 +1764,7 @@ Now, there are many, many, many, many, many ways of dealing with AE2 and multibl
 
 442
 00:31:59,133 --> 00:32:02,300
-I'm going to show you my solution at this point of the game and (win here, we're here, we will hear?)
+I'm going to show you my solution at this point of the game and here
 
 443
 00:32:02,600 --> 00:32:05,333
@@ -1804,7 +1804,7 @@ and I forgot the cables
 
 452
 00:32:46,333 --> 00:32:49,033
-all right so you have to do this
+alright so you have to do this
 
 453
 00:32:49,533 --> 00:32:54,833
@@ -2164,7 +2164,7 @@ okay, I think that should stop it once it's charged up to 90%
 
 542
 00:39:13,266 --> 00:39:18,266
-all right now maybe instead of universal, it's including batteries
+alright now maybe instead of universal, it's including batteries
 
 543
 00:39:19,133 --> 00:39:22,500
@@ -2208,7 +2208,7 @@ okay, it's off
 
 553
 00:39:52,000 --> 00:39:53,000
-with seventy...
+with 70...
 
 554
 00:39:53,000 --> 00:39:58,266
@@ -2260,7 +2260,7 @@ probably not much to show or tell right now
 
 566
 00:40:36,233 --> 00:40:41,766
-anyways I did remember I wanted to finish this part for this video
+Anyways, I did remember I wanted to finish this part for this video
 
 567
 00:40:42,300 --> 00:40:45,333
