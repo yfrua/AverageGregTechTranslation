@@ -192,6 +192,36 @@ def test_group_sentences_leaves_single_cue_alone():
     groups = td.group_sentences(cues)
     assert len(groups) == 1
     assert groups[0] is not cues[0]
+    assert groups[0].parts is None
+
+
+def test_group_sentences_tracks_parts_and_pause_durations():
+    cues = [
+        td.Cue(0.0, 2.0, "I don't like void dimensions"),
+        td.Cue(2.0, 4.0, "because things fall"),
+        td.Cue(4.35, 6.0, "so put rock at the bottom"),
+        td.Cue(6.0, 8.0, "Oh, that's cool"),
+    ]
+    groups = td.group_sentences(cues)
+    assert len(groups) == 1
+    assert groups[0].parts == [
+        (0, "I don't like void dimensions"),
+        (120, "because things fall"),
+        (350, "so put rock at the bottom"),
+        (250, "Oh, that's cool"),
+    ]
+
+
+def test_group_sentences_uses_sentence_pause_after_em_dash():
+    cues = [
+        td.Cue(0.0, 2.0, "while this crafts—"),
+        td.Cue(2.05, 4.0, "I should turn on the EBF"),
+    ]
+    groups = td.group_sentences(cues)
+    assert groups[0].parts == [
+        (0, "while this crafts—"),
+        (250, "I should turn on the EBF"),
+    ]
 
 
 # ---------------------------------------------------------------------------
@@ -210,6 +240,70 @@ def test_polly_ssml_adds_prosody_rate():
 
 def test_polly_ssml_without_rate_has_no_prosody():
     assert td.polly_ssml("Hello") == "<speak>Hello</speak>"
+
+
+def test_polly_ssml_joins_english_parts_with_punct_and_breaks():
+    parts = [
+        (0, "I don't like void dimensions"),
+        (120, "because things fall"),
+        (250, "Oh, that's cool"),
+        (120, "I'm happy with AE2"),
+        (120, "AE2 is fast"),
+    ]
+    assert td.polly_ssml("", parts=parts) == (
+        "<speak>"
+        'I don\'t like void dimensions, <break time="120ms"/>'
+        'because things fall. <break time="250ms"/>'
+        'Oh, that\'s cool, <break time="120ms"/>'
+        'I\'m happy with AE2, <break time="120ms"/>'
+        "AE2 is fast"
+        "</speak>"
+    )
+
+
+def test_polly_ssml_avoids_double_punct_after_dash_or_comma():
+    parts = [
+        (0, "while this crafts—"),
+        (250, "Okay, wait"),
+        (120, "a < b & c"),
+    ]
+    assert td.polly_ssml("", rate=10, parts=parts) == (
+        '<speak><prosody rate="110%">'
+        'while this crafts— <break time="250ms"/>'
+        'Okay, wait, <break time="120ms"/>'
+        "a &lt; b &amp; c"
+        "</prosody></speak>"
+    )
+
+
+def test_polly_ssml_omits_ascii_punct_for_cjk_parts():
+    parts = [(0, "第一句"), (200, "第二句")]
+    assert td.polly_ssml("", parts=parts) == (
+        '<speak>第一句<break time="200ms"/>第二句</speak>'
+    )
+
+
+def test_synth_polly_uses_ssml_when_parts_given(tmp_path, monkeypatch):
+    calls = []
+
+    class FakeStream:
+        def read(self):
+            return b"mp3"
+
+    class FakePolly:
+        def synthesize_speech(self, **kwargs):
+            calls.append(kwargs)
+            return {"AudioStream": FakeStream()}
+
+    monkeypatch.setattr(td, "_polly", lambda region: FakePolly())
+    out = tmp_path / "a.mp3"
+    td.synth_polly("a b", "Brian", out, 0, "ap-southeast-2", parts=[(0, "a"), (120, "b")])
+    assert calls[-1]["TextType"] == "ssml"
+    assert '<break time="120ms"/>' in calls[-1]["Text"]
+
+    td.synth_polly("a", "Brian", out, 0, "ap-southeast-2")
+    assert "TextType" not in calls[-1]
+    assert calls[-1]["Text"] == "a"
 
 
 # ---------------------------------------------------------------------------
