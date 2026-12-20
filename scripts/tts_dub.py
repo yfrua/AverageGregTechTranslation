@@ -41,6 +41,8 @@ TIMECODE_RE = re.compile(
 CJK_RE = re.compile(r"[\u3400-\u9fff]")
 LATIN_RE = re.compile(r"[A-Za-z\u00c0-\u024f]")
 SENTENCE_END_RE = re.compile(r"[.?!…。？！][\"'”’)]*\s*$")
+SENTENCE_START_RE = re.compile(r"^[A-Z][a-z]")
+TRAILING_PUNCT_RE = re.compile(r"[.,!?;:—–\-。，！？；：…]\s*$")
 
 VOICE_EN = "Brian"
 VOICE_ZH = "Zhiyu"
@@ -49,15 +51,18 @@ MIN_CUE_SECONDS = 0.2
 SAMPLE_RATE = 48000
 MERGE_GAP = 0.6
 MERGE_MAX_SECONDS = 12.0
+MERGE_MIN_BREAK_MS = 120
+MERGE_SENTENCE_BREAK_MS = 250
 
 
 class Cue:
-    __slots__ = ("start", "end", "text")
+    __slots__ = ("start", "end", "text", "parts")
 
-    def __init__(self, start, end, text):
+    def __init__(self, start, end, text, parts=None):
         self.start = start
         self.end = end
         self.text = text
+        self.parts = parts
 
     def __repr__(self):
         return "Cue(%.3f, %.3f, %r)" % (self.start, self.end, self.text)
@@ -158,6 +163,16 @@ def group_sentences(cues, max_gap=MERGE_GAP, max_duration=MERGE_MAX_SECONDS):
             and cue.end - current.start <= max_duration
         )
         if mergeable:
+            if current.parts is None:
+                current.parts = [(0, current.text)]
+            gap_ms = max(0, int(round((cue.start - current.end) * 1000)))
+            if SENTENCE_START_RE.match(cue.text) or current.text.rstrip().endswith(("—", "–")):
+                pause_ms = max(gap_ms, MERGE_SENTENCE_BREAK_MS)
+            elif gap_ms >= 80:
+                pause_ms = gap_ms
+            else:
+                pause_ms = MERGE_MIN_BREAK_MS
+            current.parts.append((pause_ms, cue.text))
             current.end = max(current.end, cue.end)
             current.text += " " + cue.text
         else:
@@ -277,33 +292,58 @@ def _polly(region):
     return client
 
 
-def polly_ssml(text, rate=0):
-    body = html.escape(text, quote=False)
+def polly_ssml(text, rate=0, parts=None):
+    if parts and len(parts) > 1:
+        chunks = []
+        for idx, (pause_ms, part_text) in enumerate(parts):
+            escaped = html.escape(part_text, quote=False)
+            if idx > 0:
+                prev_raw = parts[idx - 1][1].rstrip()
+                last_char = prev_raw[-1:] if prev_raw else ""
+                is_latin_end = bool(
+                    LATIN_RE.search(last_char)
+                    or last_char.isdigit()
+                    or last_char in ")'\"”’"
+                )
+                if TRAILING_PUNCT_RE.search(prev_raw):
+                    if is_latin_end or (prev_raw and not CJK_RE.search(last_char)):
+                        chunks.append(" ")
+                elif is_latin_end:
+                    if SENTENCE_START_RE.match(part_text):
+                        chunks.append(". ")
+                    else:
+                        chunks.append(", ")
+                if pause_ms > 0:
+                    chunks.append('<break time="%dms"/>' % pause_ms)
+            chunks.append(escaped)
+        body = "".join(chunks)
+    else:
+        body = html.escape(text, quote=False)
     if rate:
         body = '<prosody rate="%d%%">%s</prosody>' % (100 + rate, body)
     return "<speak>%s</speak>" % body
 
 
-def synth_polly(text, voice, path, rate, region):
+def synth_polly(text, voice, path, rate, region, parts=None):
     args = {"VoiceId": voice, "Engine": "standard", "OutputFormat": "mp3"}
-    if rate:
-        args.update(Text=polly_ssml(text, rate), TextType="ssml")
+    if rate or parts:
+        args.update(Text=polly_ssml(text, rate, parts=parts), TextType="ssml")
     else:
         args.update(Text=text)
     audio = _polly(region).synthesize_speech(**args)["AudioStream"].read()
     Path(path).write_bytes(audio)
 
 
-async def synthesize(text, voice, path, semaphore, rate=0, region=POLLY_REGION):
+async def synthesize(text, voice, path, semaphore, rate=0, region=POLLY_REGION, parts=None):
     async with semaphore:
-        await asyncio.to_thread(synth_polly, text, voice, path, rate, region)
+        await asyncio.to_thread(synth_polly, text, voice, path, rate, region, parts)
 
 
 async def synthesize_all(cues, voice, out_dir, concurrency, region=POLLY_REGION):
     semaphore = asyncio.Semaphore(max(1, concurrency))
     await asyncio.gather(*[
         synthesize(cue.text, voice, out_dir / ("%05d.mp3" % i), semaphore,
-                   region=region)
+                   region=region, parts=cue.parts)
         for i, cue in enumerate(cues)
     ])
 
@@ -327,7 +367,7 @@ async def adjust_rates(cues, segments, voice, out_dir, concurrency, max_rate,
         percent = rate_needed(probe_duration(path), segment.duration, max_rate)
         if percent:
             jobs.append(synthesize(cue.text, voice, path, semaphore, rate=percent,
-                                   region=region))
+                                   region=region, parts=cue.parts))
     if jobs:
         await asyncio.gather(*jobs)
     return len(jobs)
