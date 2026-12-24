@@ -1,0 +1,2368 @@
+1
+00:00:00,566 --> 00:00:01,433
+Welcome back
+
+2
+00:00:02,066 --> 00:00:05,400
+And today we are going to finally get into the IV age
+
+3
+00:00:06,233 --> 00:00:08,933
+and all my interesting things that hopefully we'll do in this tier
+
+4
+00:00:09,833 --> 00:00:12,200
+Now, before we get started, one quick question
+
+5
+00:00:12,700 --> 00:00:16,366
+Am I IV only because I can make IV machine hulls?
+
+6
+00:00:17,500 --> 00:00:21,533
+Oftentimes I get into discussions on when you can call yourself
+
+7
+00:00:22,133 --> 00:00:23,566
+being in a specific tier
+
+8
+00:00:24,600 --> 00:00:26,866
+Well, I'll leave this one for the comments
+
+9
+00:00:27,566 --> 00:00:30,900
+Anyways, now first thing as usual, we're going to need assemblers
+
+10
+00:00:31,900 --> 00:00:32,500
+Uh...
+
+11
+00:00:34,000 --> 00:00:37,033
+Now, the thing is that I'm going to need an assembler for circuit one
+
+12
+00:00:37,233 --> 00:00:40,433
+to do a bunch of things like...
+
+13
+00:00:42,600 --> 00:00:45,800
+hatches, and this thing require an assembler with circuit one
+
+14
+00:00:46,266 --> 00:00:50,700
+Superconductor require the circuit nine, I think
+
+15
+00:00:51,133 --> 00:00:51,800
+Okay
+
+16
+00:00:52,966 --> 00:00:54,266
+Superconductor should be nine
+
+17
+00:00:54,800 --> 00:00:57,200
+then four for the quadruple hatches
+
+18
+00:00:57,466 --> 00:01:00,900
+I think I need four assemblers if I want one assembler for each circuit
+
+19
+00:01:01,766 --> 00:01:05,100
+Now, at this tier, there is also another solution, I think
+
+20
+00:01:05,400 --> 00:01:10,833
+because the multiple— if you can get the multiblock, you can have multiple circuits
+
+21
+00:01:11,233 --> 00:01:15,133
+With this multiblock, you can have basically every circuit inside a single multiblock
+
+22
+00:01:15,166 --> 00:01:19,033
+but it's a little bit far
+
+23
+00:01:19,900 --> 00:01:23,033
+Oh wait, maybe... maybe I can make it soon, maybe
+
+24
+00:01:23,533 --> 00:01:26,966
+Yeah, because they added the unprecise casings
+
+25
+00:01:29,666 --> 00:01:31,166
+This is called Precise Assembler
+
+26
+00:01:31,166 --> 00:01:36,000
+but you can make it with non-precise... imprecise casings
+
+27
+00:01:36,566 --> 00:01:39,000
+And basically this one has two working modes
+
+28
+00:01:39,233 --> 00:01:40,166
+If you use the imprecise one
+
+29
+00:01:40,200 --> 00:01:43,100
+you can't use the special working mode
+
+30
+00:01:43,133 --> 00:01:45,600
+but if you want to use it as a normal assembler
+
+31
+00:01:46,133 --> 00:01:49,366
+you can make this one with the basic casings
+
+32
+00:01:49,833 --> 00:01:51,600
+It's a little bit expensive, but...
+
+33
+00:01:52,800 --> 00:01:54,400
+okay, we will see this one later
+
+34
+00:01:55,033 --> 00:01:57,233
+Anyways, for the moment I'm going to get four assemblers
+
+35
+00:01:57,666 --> 00:02:00,733
+so I can on-demand craft everything
+
+36
+00:02:01,100 --> 00:02:05,333
+I mean, I could use one manually and change circuits, but let's automate it
+
+37
+00:02:06,233 --> 00:02:09,600
+And I made only one because, as I was saying
+
+38
+00:02:09,633 --> 00:02:14,266
+I really needed that one to make the new EBFs for this dimension
+
+39
+00:02:15,300 --> 00:02:18,766
+And I didn't make more because otherwise I would have had to wait
+
+40
+00:02:18,766 --> 00:02:22,033
+like one day for the old EBFs to get all of the tungsten
+
+41
+00:02:23,333 --> 00:02:25,600
+And this is the new EBF of this dimension
+
+42
+00:02:26,100 --> 00:02:31,600
+Now, this looks like it's built to ragebait people, but it is functional
+
+43
+00:02:32,400 --> 00:02:34,233
+First of all, I built it upside down
+
+44
+00:02:34,233 --> 00:02:37,866
+because on the usually upper side
+
+45
+00:02:37,900 --> 00:02:40,600
+there is basically nothing you have to connect
+
+46
+00:02:41,233 --> 00:02:42,666
+so this one can just stay underground
+
+47
+00:02:43,066 --> 00:02:47,766
+that way I can easily access all of the cables that are now exposed
+
+48
+00:02:49,533 --> 00:02:51,800
+Then, I'm powering it batteries
+
+49
+00:02:51,800 --> 00:02:55,133
+because I'm paranoic about the EU P2P
+
+50
+00:02:55,900 --> 00:03:00,566
+If it helps ragebaiting people, I guess it causes more audience or something
+
+51
+00:03:00,566 --> 00:03:04,366
+Yeah, okay, anyway, I'm paranoic about the P2P energy
+
+52
+00:03:04,900 --> 00:03:07,366
+I'm having batteries on every multiblock
+
+53
+00:03:08,400 --> 00:03:11,666
+Uh, batteries are super cheap anyways at this tier
+
+54
+00:03:13,000 --> 00:03:16,533
+Okay, the way I'm managing the interfaces
+
+55
+00:03:18,666 --> 00:03:22,266
+Here I have the main interfaces, I still have to make the pattern
+
+56
+00:03:23,366 --> 00:03:25,700
+Basically, I'm making different circuits
+
+57
+00:03:26,266 --> 00:03:27,666
+each circuit will have its column
+
+58
+00:03:27,866 --> 00:03:29,966
+here I have 2 and 3 which are not much
+
+59
+00:03:30,566 --> 00:03:33,766
+like I will probably have 4 interfaces with circuit 11
+
+60
+00:03:34,166 --> 00:03:38,400
+2 or 3 with circuit 1, and probably (?) 1 with circuit 2 and 1 with circuit 3
+
+61
+00:03:38,900 --> 00:03:42,000
+Uh, those are P2P tunnel dual interfaces
+
+62
+00:03:42,566 --> 00:03:45,466
+Those then get linked to those interfaces here
+
+63
+00:03:46,600 --> 00:03:48,600
+That way, I only have a pattern there
+
+64
+00:03:49,266 --> 00:03:51,300
+then I copy it there and it goes into the EBF
+
+65
+00:03:51,333 --> 00:03:55,200
+and I can have another set of EBFs linked to the same pattern
+
+66
+00:03:55,400 --> 00:03:58,300
+That way, a single pattern can control as many EBFs as I want
+
+67
+00:04:00,333 --> 00:04:03,933
+Um, using the quick, uh, subnetwork thing there
+
+68
+00:04:04,833 --> 00:04:07,133
+Now, I forgot a blocking card
+
+69
+00:04:09,400 --> 00:04:13,133
+I will put one of those in there and then use blocking mode
+
+70
+00:04:13,800 --> 00:04:16,900
+Uh, it's not really required, most likely
+
+71
+00:04:17,400 --> 00:04:18,833
+I do want the blocking mode there
+
+72
+00:04:18,833 --> 00:04:23,633
+First of all, if I pat— I'm going to pattern gases with the hot ingots
+
+73
+00:04:25,000 --> 00:04:25,733
+because, like...
+
+74
+00:04:27,266 --> 00:04:31,500
+for some stuff, I will probably want to use more expensive gas
+
+75
+00:04:31,833 --> 00:04:34,066
+while for other stuff, I don't care
+
+76
+00:04:34,466 --> 00:04:36,333
+and I'm going to use a lower-tier gas
+
+77
+00:04:36,600 --> 00:04:38,466
+For example, I can do aluminum with the nitrogen
+
+78
+00:04:38,500 --> 00:04:44,066
+I may do... not this recipe of tungsten with, uh, argon
+
+79
+00:04:44,066 --> 00:04:45,800
+or maybe even something better
+
+80
+00:04:47,166 --> 00:04:51,133
+So if I use different gases, I don't want those to
+
+81
+00:04:52,066 --> 00:04:54,566
+uh, potentially mix the wrong way
+
+82
+00:04:54,966 --> 00:04:58,600
+But the real reason why I'm using blocking mode here is that
+
+83
+00:04:59,033 --> 00:05:01,966
+with blocking mode, a single ingot at a time will go inside EBF
+
+84
+00:05:02,233 --> 00:05:06,333
+That way, I won't have an EBF with one day worth of tungsten to melt
+
+85
+00:05:06,833 --> 00:05:09,800
+Every EBF gets one thing to melt at a time with blocking mode
+
+86
+00:05:10,700 --> 00:05:13,400
+Once again— oh, also forgot to paint it
+
+87
+00:05:14,533 --> 00:05:16,833
+Those could have mixed the circuits
+
+88
+00:05:17,900 --> 00:05:19,900
+Orange, orange, orange, orange... yeah
+
+89
+00:05:21,566 --> 00:05:23,000
+For now, I'm using those manually
+
+90
+00:05:23,033 --> 00:05:25,566
+but could have made a mess by not painting buses
+
+91
+00:05:27,100 --> 00:05:31,033
+Okay, then I'm going to have a Vacuum Freezer with the patterns
+
+92
+00:05:31,066 --> 00:05:33,800
+I made a video about why I pattern hot ingots
+
+93
+00:05:35,000 --> 00:05:39,366
+But for the moment, we're going to have the most basic Vacuum Freezer system possible
+
+94
+00:05:40,100 --> 00:05:42,200
+And after managing to get our assemblers
+
+95
+00:05:42,233 --> 00:05:44,866
+we can finally start working on the powerful multiblocks
+
+96
+00:05:46,366 --> 00:05:49,233
+And the first machine we shall get is the Alloy Blast Smelter
+
+97
+00:05:50,066 --> 00:05:55,233
+Now, this multiblock has a lot of different circuits it can work with, but uh...
+
+98
+00:05:56,066 --> 00:06:01,300
+You can find on Discord a handy guide that will explain to you how to share the circuits
+
+99
+00:06:02,433 --> 00:06:04,633
+And this can be super handy because, as you can see
+
+100
+00:06:04,633 --> 00:06:07,700
+you can put all of those circuits together without having any issue
+
+101
+00:06:08,300 --> 00:06:11,766
+and that really saves a lot of headaches
+
+102
+00:06:12,233 --> 00:06:16,033
+on how to split all of those circuits across the few blocks you can
+
+103
+00:06:16,900 --> 00:06:21,600
+Basically, you only need three different inputs for this multiblock
+
+104
+00:06:22,533 --> 00:06:25,533
+which is really, really, really nice to do
+
+105
+00:06:26,766 --> 00:06:31,400
+Okay, and now with this one, I can start making all of the other multiblocks
+
+106
+00:06:32,133 --> 00:06:35,166
+And the first multiblock we're going to have is an electrolyzer
+
+107
+00:06:35,933 --> 00:06:39,266
+which changed its shape since the last time I used it
+
+108
+00:06:39,866 --> 00:06:42,600
+This version is the new multiblock structured version
+
+109
+00:06:43,133 --> 00:06:46,366
+so maybe I should showcase every single multiblock, but it's not my style
+
+110
+00:06:46,966 --> 00:06:50,000
+Uh, anyways, this is the on-demand electrolyzer
+
+111
+00:06:50,600 --> 00:06:56,600
+which we're going to use right away to start making hydrogen on demand with phosphoric acid
+
+112
+00:06:57,133 --> 00:06:59,633
+Now, let me explain how this actually works
+
+113
+00:07:00,700 --> 00:07:03,633
+So the easiest way is probably to just electrolyze water
+
+114
+00:07:04,100 --> 00:07:09,400
+but that takes 30,000 EU per each hydrogen bucket you produce
+
+115
+00:07:10,833 --> 00:07:15,466
+The slightly better way I prepared is with the phosphoric acid loop
+
+116
+00:07:16,200 --> 00:07:20,000
+Basically, you keep electrolyzing phosphoric acid and then you re-craft it
+
+117
+00:07:20,866 --> 00:07:25,666
+Every time it loops, it should be like 50% more efficient, I think
+
+118
+00:07:26,100 --> 00:07:29,666
+Yeah, it costs 20k EU per bucket of hydrogen compared to 30
+
+119
+00:07:30,400 --> 00:07:31,933
+and I think this is negligible
+
+120
+00:07:33,066 --> 00:07:35,033
+So this is not as good as I thought
+
+121
+00:07:35,466 --> 00:07:40,400
+Also, if for other reasons you ran out of phosphor or oxygen
+
+122
+00:07:40,433 --> 00:07:43,433
+these loops break, so you're going to have issues
+
+123
+00:07:44,966 --> 00:07:48,466
+The even better way would be to use the methane loop
+
+124
+00:07:49,766 --> 00:07:53,366
+This one is the best, probably because it uses a Large Chemical Reactor
+
+125
+00:07:53,366 --> 00:07:54,766
+which has perfect overclock
+
+126
+00:07:55,266 --> 00:07:58,166
+so this is the one that really scales well into late game
+
+127
+00:07:59,333 --> 00:08:01,600
+The issue is that it requires distilled water
+
+128
+00:08:01,633 --> 00:08:05,166
+which I don't want to do right now
+
+129
+00:08:06,900 --> 00:08:09,100
+You can also recycle the carbon dioxide, by the way
+
+130
+00:08:09,133 --> 00:08:11,333
+not by— like, you can electrolyze it
+
+131
+00:08:11,366 --> 00:08:15,233
+but I remember finding a way better way of dealing with this one
+
+132
+00:08:16,000 --> 00:08:17,366
+You react it with something
+
+133
+00:08:17,400 --> 00:08:20,700
+then react— react that something with something else
+
+134
+00:08:20,700 --> 00:08:22,500
+and should work better, but...
+
+135
+00:08:23,366 --> 00:08:24,700
+that's not the point
+
+136
+00:08:25,233 --> 00:08:26,800
+What I wanted to show is that—
+
+137
+00:08:27,333 --> 00:08:29,266
+wanted to show how I do a specific thing
+
+138
+00:08:29,900 --> 00:08:31,433
+using this loop as example
+
+139
+00:08:32,100 --> 00:08:34,166
+because this is the normal recipe
+
+140
+00:08:34,866 --> 00:08:39,500
+so you will expect— you will expect those ratios
+
+141
+00:08:41,233 --> 00:08:44,833
+And actually, this is not a good example to show what I wanted to show
+
+142
+00:08:45,600 --> 00:08:50,133
+Ah, wanted to say that this oxygen here is going to be used by this one
+
+143
+00:08:51,066 --> 00:08:54,633
+So, if you use this one to produce oxygen
+
+144
+00:08:55,366 --> 00:08:58,333
+instead of making a pattern that produces four buckets
+
+145
+00:08:59,033 --> 00:09:03,433
+I heavily suggest editing this one to be something like one of five
+
+146
+00:09:04,100 --> 00:09:06,133
+That way, it produces four
+
+147
+00:09:06,633 --> 00:09:08,466
+Two of five goes back to the loop
+
+148
+00:09:08,700 --> 00:09:11,333
+and one of five is what you actually crafted
+
+149
+00:09:11,700 --> 00:09:14,666
+Uh, but that's something I'm going to explain better
+
+150
+00:09:15,033 --> 00:09:18,033
+once I have a better situation to explain it
+
+151
+00:09:18,766 --> 00:09:21,233
+Anyways, next we can have a centrifuge
+
+152
+00:09:22,200 --> 00:09:24,633
+Next, we have the compressor and the lathe
+
+153
+00:09:24,633 --> 00:09:26,800
+which didn't change at all in this version
+
+154
+00:09:28,100 --> 00:09:31,000
+And then we have a series of reworked multiblocks
+
+155
+00:09:31,400 --> 00:09:34,766
+Those work basically the same of what they did, but they changed texture
+
+156
+00:09:35,133 --> 00:09:36,233
+This one is an extruder
+
+157
+00:09:36,966 --> 00:09:40,300
+This one is a bending machine, the press
+
+158
+00:09:41,200 --> 00:09:44,366
+This one is the mixer, which looks almost like a laser
+
+159
+00:09:44,866 --> 00:09:47,000
+and this one is the cutting machine
+
+160
+00:09:48,200 --> 00:09:52,800
+Uh, they look way better than what the old boxes looked like
+
+161
+00:09:53,100 --> 00:09:57,833
+but I'm wondering what the wall share of those multiblocks will look like
+
+162
+00:09:58,766 --> 00:10:00,433
+Well, eventually we will find out
+
+163
+00:10:01,500 --> 00:10:04,033
+Also, when you lay out your machines
+
+164
+00:10:04,666 --> 00:10:09,066
+uh, if you don't pay too much attention at how your base look like
+
+165
+00:10:09,533 --> 00:10:11,733
+if you make a long base like me
+
+166
+00:10:12,733 --> 00:10:15,900
+Uh, it takes experience, but there are some machines
+
+167
+00:10:16,166 --> 00:10:18,433
+like the mixer, the cutting machine, and the LCR
+
+168
+00:10:18,800 --> 00:10:21,566
+which you're going to need to upgrade every single tier
+
+169
+00:10:22,033 --> 00:10:25,866
+while other machines, like the bending machine and the extruder, not
+
+170
+00:10:26,200 --> 00:10:30,666
+Uh, what I mean is that this one right now has an EV energy hatch
+
+171
+00:10:30,866 --> 00:10:33,066
+I'm going to need a double EV energy hatch
+
+172
+00:10:33,300 --> 00:10:37,033
+Next tier, I'm going to need a double IV, then a double LuV
+
+173
+00:10:37,333 --> 00:10:41,533
+and every tier, I will have to upgrade the energy hatches of those three machines
+
+174
+00:10:42,100 --> 00:10:47,733
+While those, most likely the extruder will jump from EV to like ZPM or something like that
+
+175
+00:10:47,733 --> 00:10:51,833
+Same the bending machine, I don't have to upgrade those every tier, but those I do
+
+176
+00:10:52,033 --> 00:10:55,966
+So one trick is to put machines in a way that make that easier
+
+177
+00:10:56,200 --> 00:11:00,300
+I mean, if I have all of the machines that need an upgrade in this area
+
+178
+00:11:00,600 --> 00:11:02,233
+I can simply upgrade this cable
+
+179
+00:11:02,933 --> 00:11:04,833
+If I have those mixed up
+
+180
+00:11:05,133 --> 00:11:07,733
+I'm going to want to upgrade only some machines
+
+181
+00:11:07,733 --> 00:11:09,766
+and cabling will become a mess
+
+182
+00:11:10,133 --> 00:11:14,066
+If I have all of the machines that need an upgrade are clustered together
+
+183
+00:11:14,100 --> 00:11:16,333
+then it's easier to upgrade only those
+
+184
+00:11:17,400 --> 00:11:19,833
+And talking of connecting cables to the machines
+
+185
+00:11:20,633 --> 00:11:24,166
+Some people paint cables, I should probably paint cables
+
+186
+00:11:24,400 --> 00:11:28,600
+but my point here was that to make cabling easier
+
+187
+00:11:29,533 --> 00:11:32,266
+what I do is keep a layer for each tier
+
+188
+00:11:33,366 --> 00:11:37,600
+I should have had a layer for AE2, but ignore AE2
+
+189
+00:11:38,866 --> 00:11:41,500
+Ignore AE2 for the moment, I'm doing it like that
+
+190
+00:11:42,166 --> 00:11:45,766
+But the idea is that on this layer I will have EV cables
+
+191
+00:11:45,800 --> 00:11:50,066
+on this layer I will have all IV cables
+
+192
+00:11:50,433 --> 00:11:52,500
+on this layer I will have all LuV cables
+
+193
+00:11:52,900 --> 00:11:56,866
+on this layer, all of the ZPM, here all of the UV
+
+194
+00:11:57,366 --> 00:12:00,000
+That way I should be able to remember and know
+
+195
+00:12:00,000 --> 00:12:04,033
+that if I find a cable on this layer, it's going to be an LuV cable
+
+196
+00:12:04,400 --> 00:12:07,166
+and all of the cables that are going to cross the layers
+
+197
+00:12:07,166 --> 00:12:09,866
+are going to be only vertical, so I don't get confused
+
+198
+00:12:10,600 --> 00:12:12,833
+Okay, right now I can't really show it nicely
+
+199
+00:12:13,633 --> 00:12:16,066
+Later on, hopefully we'll remember to show
+
+200
+00:12:16,566 --> 00:12:20,200
+what it looks like a few tiers higher up
+
+201
+00:12:21,000 --> 00:12:24,333
+But let's see how I did the automation for some of the old multiblocks
+
+202
+00:12:24,600 --> 00:12:28,566
+For LCRs, for the moment I'm doing just interface on interface
+
+203
+00:12:29,400 --> 00:12:31,733
+Don't forget blocking card and blocking mode
+
+204
+00:12:32,366 --> 00:12:35,866
+and then a small subnetwork to split solids from fluids
+
+205
+00:12:36,533 --> 00:12:39,900
+And of course I painted each bus differently as I showed
+
+206
+00:12:40,833 --> 00:12:44,400
+I'm probably going to do two upgrades to this setup in the future
+
+207
+00:12:44,800 --> 00:12:48,133
+don't know if I will, if I do I will hopefully remember to show it
+
+208
+00:12:48,166 --> 00:12:49,900
+but that's nothing special
+
+209
+00:12:50,266 --> 00:12:53,700
+The thing which may be cool is here
+
+210
+00:12:53,866 --> 00:12:58,200
+This is a new machine, all it does is put rubber on cables
+
+211
+00:12:59,433 --> 00:13:01,000
+It's the latex, this one
+
+212
+00:13:01,733 --> 00:13:04,400
+and, uh, if you read the description
+
+213
+00:13:04,800 --> 00:13:07,000
+Okay, all it does is cabling
+
+214
+00:13:08,266 --> 00:13:11,866
+This one says that by upgrading it, it gets a rubber discount
+
+215
+00:13:12,533 --> 00:13:15,500
+Now, when I make the patterns for cables
+
+216
+00:13:16,133 --> 00:13:20,333
+accounting for the— you could account for the discount in the pattern
+
+217
+00:13:20,866 --> 00:13:22,866
+but that would be annoying
+
+218
+00:13:23,566 --> 00:13:25,700
+Uh, you could also told— another, okay
+
+219
+00:13:25,733 --> 00:13:28,566
+one idea is to remove the rubber from the pattern
+
+220
+00:13:28,833 --> 00:13:32,533
+simply do wire to cable and have rubber restocked inside the machine
+
+221
+00:13:32,766 --> 00:13:37,166
+but I don't like doing that because you have to restock the rubber
+
+222
+00:13:37,566 --> 00:13:41,866
+things could get stuck and you would have to come here to the machine
+
+223
+00:13:41,900 --> 00:13:47,333
+see that it's actually rubber and not this thing it ran out of
+
+224
+00:13:48,633 --> 00:13:51,700
+Also, I like just clicking the button from NEI
+
+225
+00:13:51,733 --> 00:13:53,900
+to make the pattern as NEI shows
+
+226
+00:13:54,300 --> 00:13:57,900
+and the way I manage the rubber that will be left over from the discount
+
+227
+00:13:58,633 --> 00:14:01,833
+is simply with a lower priority storage bus
+
+228
+00:14:02,700 --> 00:14:06,333
+So the idea is that I'm making the patterns with the rubber
+
+229
+00:14:06,333 --> 00:14:09,600
+oh, the reason why I also want to have rubber inside the pattern
+
+230
+00:14:10,133 --> 00:14:14,166
+is that this way I can move those from the assembler to this machine
+
+231
+00:14:14,800 --> 00:14:17,133
+and in the future, maybe inside a CRIB
+
+232
+00:14:17,133 --> 00:14:21,033
+I— I don't know how the CRIB would work with this one
+
+233
+00:14:21,066 --> 00:14:24,466
+due to having the fluid external to the pattern
+
+234
+00:14:25,000 --> 00:14:28,300
+so just— just I'm just keeping the patterns like NEI
+
+235
+00:14:28,333 --> 00:14:30,700
+and to manage the leftover rubber
+
+236
+00:14:30,700 --> 00:14:32,400
+leftover due to discount
+
+237
+00:14:33,300 --> 00:14:36,700
+Once this one will be filled up — this one can keep four different fluids
+
+238
+00:14:37,100 --> 00:14:38,133
+Once it's filled up
+
+239
+00:14:38,766 --> 00:14:43,400
+with lower priority, it will drop the leftover rubber back to the main network
+
+240
+00:14:43,966 --> 00:14:46,233
+So worst case, it will push extra rubber
+
+241
+00:14:46,566 --> 00:14:48,866
+it's already filled up, it will go back to main network
+
+242
+00:14:50,000 --> 00:14:50,566
+Uh, okay
+
+243
+00:14:50,600 --> 00:14:56,133
+And at this point, the other clusters of machine that we want to have separated
+
+244
+00:14:56,166 --> 00:15:00,200
+and with special input output is going to be the ore processing
+
+245
+00:15:01,233 --> 00:15:05,666
+I'm too poor for a macerator, so this is my multiblock macerator for the moment
+
+246
+00:15:07,400 --> 00:15:11,000
+Anyways, this has multiple input outputs
+
+247
+00:15:12,300 --> 00:15:14,400
+I mean, this has slightly different layout
+
+248
+00:15:14,400 --> 00:15:17,366
+Now, this covered cable is the main network
+
+249
+00:15:17,400 --> 00:15:21,133
+while this subnetwork manages the input and output to the machines
+
+250
+00:15:22,733 --> 00:15:25,033
+There's going to be a main row of storage buses
+
+251
+00:15:25,533 --> 00:15:29,466
+where I will individually select which ore I want to be processed by this machine
+
+252
+00:15:29,500 --> 00:15:32,666
+Basically, I'm selecting how to process every ore
+
+253
+00:15:33,366 --> 00:15:36,500
+I will probably need — I remember I need like three storages
+
+254
+00:15:36,533 --> 00:15:39,533
+for the macerator to filter everything I want to filter
+
+255
+00:15:39,766 --> 00:15:41,700
+And of course, a random item here
+
+256
+00:15:42,333 --> 00:15:47,166
+so you don't get this storage bus to allow everything to be macerated
+
+257
+00:15:47,566 --> 00:15:49,166
+So this is the main filter
+
+258
+00:15:49,633 --> 00:15:54,300
+But then I also have a filter with ore dictionary
+
+259
+00:15:56,633 --> 00:15:59,466
+For the macerator, for example, you want every...
+
+260
+00:16:00,066 --> 00:16:01,733
+every raw ore to be macerated
+
+261
+00:16:01,733 --> 00:16:04,933
+and everything that has gone through a thermal centrifuge
+
+262
+00:16:04,966 --> 00:16:07,033
+because if you get...
+
+263
+00:16:07,966 --> 00:16:09,300
+After you thermal centrifuge
+
+264
+00:16:09,633 --> 00:16:12,300
+the only thing you can do with this one is basically macerate it
+
+265
+00:16:12,333 --> 00:16:15,133
+I mean, you could melt it, but probably want to macerate it
+
+266
+00:16:15,133 --> 00:16:19,100
+So if I can ore dictionary something so I don't have to manually filter it
+
+267
+00:16:19,400 --> 00:16:21,100
+it's always a good thing
+
+268
+00:16:21,500 --> 00:16:25,033
+Uh, then there is this one, which is an insert-only bus
+
+269
+00:16:25,700 --> 00:16:29,000
+Basically, I'm having both the input and output
+
+270
+00:16:29,000 --> 00:16:32,133
+of the multiblocks going through this subnetwork
+
+271
+00:16:32,533 --> 00:16:33,633
+It's a single subnetwork...
+
+272
+00:16:34,800 --> 00:16:37,400
+Those extract only from main net, they don't extract—
+
+273
+00:16:37,733 --> 00:16:41,833
+Those basically filter what this multiblock can view from the main net
+
+274
+00:16:42,466 --> 00:16:45,800
+And then the output can only go back in the main net through this one
+
+275
+00:16:45,800 --> 00:16:49,933
+It doesn't have any other storage, so the output goes back to the main net
+
+276
+00:16:49,966 --> 00:16:52,666
+And this way I don't need one input and one output subnetwork
+
+277
+00:16:52,700 --> 00:16:53,966
+but I can do everything with one
+
+278
+00:16:55,366 --> 00:16:57,733
+Uh, later on I will get the Stocking Bus
+
+279
+00:17:00,100 --> 00:17:03,266
+Uh, I can't afford this one yet. Soon I will, though
+
+280
+00:17:03,466 --> 00:17:07,466
+but for the moment I'm in a situation where I don't have this one
+
+281
+00:17:07,800 --> 00:17:11,600
+and the, let's say, lower-tier solution
+
+282
+00:17:11,900 --> 00:17:15,100
+what I can do right now is simply have an export bus
+
+283
+00:17:15,433 --> 00:17:18,800
+with an ore dictionary card, and simply everything
+
+284
+00:17:19,833 --> 00:17:23,133
+I'm already filtering here, I'm already filtering here
+
+285
+00:17:23,533 --> 00:17:27,733
+what I want this subnetwork to be able to see
+
+286
+00:17:28,266 --> 00:17:30,066
+so this subnetwork is already filtered
+
+287
+00:17:30,766 --> 00:17:35,666
+Simply export everything it can view in this subnetwork
+
+288
+00:17:36,433 --> 00:17:39,933
+And they basically are all done like this
+
+289
+00:17:40,966 --> 00:17:42,766
+I still haven't finished this
+
+290
+00:17:42,766 --> 00:17:45,366
+I still have to filter things, I'm still working on this
+
+291
+00:17:45,633 --> 00:17:48,566
+I think there was another thing I wanted to showcase here
+
+292
+00:17:48,766 --> 00:17:52,366
+but whatever. I'm leaving room for a little bit of wall sharing
+
+293
+00:17:53,000 --> 00:17:54,433
+And all right
+
+294
+00:17:55,066 --> 00:17:56,833
+I think I'm going to finish here this episode
+
+295
+00:17:56,866 --> 00:18:00,700
+because what I'm going to do in the next one deserves an episode on its own
+
+296
+00:18:01,166 --> 00:18:04,866
+So see you next time, bye bye
+
+297
+00:00:00,566 --> 00:00:01,433
+欢迎回来
+
+298
+00:00:02,066 --> 00:00:05,400
+今天我们终于要正式进入 IV 时代了
+
+299
+00:00:06,233 --> 00:00:08,933
+还有希望能在这个等级做的各种有趣东西
+
+300
+00:00:09,833 --> 00:00:12,200
+不过开始之前 先问个小问题
+
+301
+00:00:12,700 --> 00:00:16,366
+我能做 IV 机器外壳 就算进入 IV 了吗？
+
+302
+00:00:17,500 --> 00:00:21,533
+我经常会和人争论 到底什么时候才能算
+
+303
+00:00:22,133 --> 00:00:23,566
+进入了某个特定等级
+
+304
+00:00:24,600 --> 00:00:26,866
+行吧 这个问题就留给评论区了
+
+305
+00:00:27,566 --> 00:00:30,900
+总之 老样子 第一件事我们得先做组装机
+
+306
+00:00:31,900 --> 00:00:32,500
+呃……
+
+307
+00:00:34,000 --> 00:00:37,033
+现在的问题是 我需要一台装电路 1 的组装机
+
+308
+00:00:37,233 --> 00:00:40,433
+用来做一大堆东西 比如……
+
+309
+00:00:42,600 --> 00:00:45,800
+仓室 这玩意儿需要带电路 1 的组装机
+
+310
+00:00:46,266 --> 00:00:50,700
+超导体应该是需要电路 9 我觉得
+
+311
+00:00:51,133 --> 00:00:51,800
+好
+
+312
+00:00:52,966 --> 00:00:54,266
+超导体应该是 9
+
+313
+00:00:54,800 --> 00:00:57,200
+然后 4 号用来做四重仓室
+
+314
+00:00:57,466 --> 00:01:00,900
+想每张电路配一台的话 我大概得要四台组装机
+
+315
+00:01:01,766 --> 00:01:05,100
+不过到这个等级 好像还有另一个办法 我觉得
+
+316
+00:01:05,400 --> 00:01:10,833
+因为那个多——只要能造出多方块结构 就能同时用多张电路
+
+317
+00:01:11,233 --> 00:01:15,133
+有了这个多方块结构 基本上所有电路都能塞进同一台里
+
+318
+00:01:15,166 --> 00:01:19,033
+不过它还有点远
+
+319
+00:01:19,900 --> 00:01:23,033
+哦等等 也许……也许很快就能做了 说不定
+
+320
+00:01:23,533 --> 00:01:26,966
+对 因为他们加了不精密机械方块
+
+321
+00:01:29,666 --> 00:01:31,166
+这玩意儿叫精密组装机
+
+322
+00:01:31,166 --> 00:01:36,000
+不过你可以用不精密的……不精密机械方块来做
+
+323
+00:01:36,566 --> 00:01:39,000
+基本上这机器有两种工作模式
+
+324
+00:01:39,233 --> 00:01:40,166
+要是你用不精密的方块
+
+325
+00:01:40,200 --> 00:01:43,100
+就没法用那种特殊的工作模式
+
+326
+00:01:43,133 --> 00:01:45,600
+但如果只是想当普通组装机来用
+
+327
+00:01:46,133 --> 00:01:49,366
+那就能用基础机械方块来搭它
+
+328
+00:01:49,833 --> 00:01:51,600
+就是稍微有点贵 不过……
+
+329
+00:01:52,800 --> 00:01:54,400
+行吧 这个咱们回头再看
+
+330
+00:01:55,033 --> 00:01:57,233
+总之 目前我先搞四台组装机
+
+331
+00:01:57,666 --> 00:02:00,733
+这样就能按需合成所有东西了
+
+332
+00:02:01,100 --> 00:02:05,333
+我是说 我也能手动换电路用 但还是自动化吧
+
+333
+00:02:06,233 --> 00:02:09,600
+我之前只做了一台 是因为正如我所说
+
+334
+00:02:09,633 --> 00:02:14,266
+我确实急着用它给这个维度做新的工业高炉
+
+335
+00:02:15,300 --> 00:02:18,766
+没多做几台是因为 不然我就得等
+
+336
+00:02:18,766 --> 00:02:22,033
+老的工业高炉烧一天 才能凑齐所有的钨
+
+337
+00:02:23,333 --> 00:02:25,600
+这就是这个维度的新工业高炉
+
+338
+00:02:26,100 --> 00:02:31,600
+看着像是故意建来引战的 但它确实能用
+
+339
+00:02:32,400 --> 00:02:34,233
+首先 我把它倒着建了
+
+340
+00:02:34,233 --> 00:02:37,866
+因为通常朝上的那一面
+
+341
+00:02:37,900 --> 00:02:40,600
+基本没什么需要接线的东西
+
+342
+00:02:41,233 --> 00:02:42,666
+所以那一面直接埋地下就行
+
+343
+00:02:43,066 --> 00:02:47,766
+这样所有露出来的线缆就都很好操作
+
+344
+00:02:49,533 --> 00:02:51,800
+然后 我给它配了电池来供电
+
+345
+00:02:51,800 --> 00:02:55,133
+因为我对 EU P2P 有点犯怵
+
+346
+00:02:55,900 --> 00:03:00,566
+要是这有助于引战的话 我猜还能拉点播放量啥的
+
+347
+00:03:00,566 --> 00:03:04,366
+对 行吧 总之 我对 P2P 能源有点不放心
+
+348
+00:03:04,900 --> 00:03:07,366
+我在每个多方块结构上都放了电池
+
+349
+00:03:08,400 --> 00:03:11,666
+呃 反正到这个等级 电池已经超级便宜了
+
+350
+00:03:13,000 --> 00:03:16,533
+好 再说说我是怎么管理接口的
+
+351
+00:03:18,666 --> 00:03:22,266
+这边是主接口 我还得去把样板做出来
+
+352
+00:03:23,366 --> 00:03:25,700
+基本上 我做了不同的电路分组
+
+353
+00:03:26,266 --> 00:03:27,666
+每张电路各占一列
+
+354
+00:03:27,866 --> 00:03:29,966
+这边是 2 和 3 用得不多
+
+355
+00:03:30,566 --> 00:03:33,766
+比如电路 11 我大概会放 4 个接口
+
+356
+00:03:34,166 --> 00:03:38,400
+电路 1 放 2 或 3 个 电路 2 和电路 3 大概各放（？）1 个
+
+357
+00:03:38,900 --> 00:03:42,000
+呃 这些是 P2P 通道二合一接口
+
+358
+00:03:42,566 --> 00:03:45,466
+它们会连到这边的这些接口上
+
+359
+00:03:46,600 --> 00:03:48,600
+这样我只需要在那边放一张样板
+
+360
+00:03:49,266 --> 00:03:51,300
+然后复制到这边 就能送进工业高炉
+
+361
+00:03:51,333 --> 00:03:55,200
+而且我还能把另一组工业高炉也连到同一张样板上
+
+362
+00:03:55,400 --> 00:03:58,300
+这样一张样板就能同时控制任意多台工业高炉
+
+363
+00:04:00,333 --> 00:04:03,933
+嗯 用的是那边的那个简易子网结构
+
+364
+00:04:04,833 --> 00:04:07,133
+对了 我忘放阻挡卡了
+
+365
+00:04:09,400 --> 00:04:13,133
+我回头往里面塞一张 然后开阻挡模式
+
+366
+00:04:13,800 --> 00:04:16,900
+呃 大概也不是非开不可
+
+367
+00:04:17,400 --> 00:04:18,833
+但我这里确实想开阻挡模式
+
+368
+00:04:18,833 --> 00:04:23,633
+首先 如果我给——我会把气体和热锭一起写进样板
+
+369
+00:04:25,000 --> 00:04:25,733
+因为比如……
+
+370
+00:04:27,266 --> 00:04:31,500
+有些东西 我可能会想用更贵的气体
+
+371
+00:04:31,833 --> 00:04:34,066
+而另一些东西 我无所谓
+
+372
+00:04:34,466 --> 00:04:36,333
+就会用低一级的气体
+
+373
+00:04:36,600 --> 00:04:38,466
+比如做铝我可以用氮气
+
+374
+00:04:38,500 --> 00:04:44,066
+做钨 我可能会——不是这个配方——用呃 氩气
+
+375
+00:04:44,066 --> 00:04:45,800
+或者甚至用更好的气体
+
+376
+00:04:47,166 --> 00:04:51,133
+所以要是用不同气体的话 我可不想让它们
+
+377
+00:04:52,066 --> 00:04:54,566
+呃 万一混错就麻烦了
+
+378
+00:04:54,966 --> 00:04:58,600
+不过我在这里用阻挡模式真正的原因是
+
+379
+00:04:59,033 --> 00:05:01,966
+开了阻挡模式 工业高炉一次只会进一个锭
+
+380
+00:05:02,233 --> 00:05:06,333
+这样就不会出现一台高炉塞满烧一天的钨
+
+381
+00:05:06,833 --> 00:05:09,800
+开了阻挡模式 每台工业高炉一次只烧一个东西
+
+382
+00:05:10,700 --> 00:05:13,400
+又来了——哦 我还忘了染色了
+
+383
+00:05:14,533 --> 00:05:16,833
+这样可能会把不同电路混在一起
+
+384
+00:05:17,900 --> 00:05:19,900
+橙 橙 橙 橙……对
+
+385
+00:05:21,566 --> 00:05:23,000
+目前我还在手动用它们
+
+386
+00:05:23,033 --> 00:05:25,566
+但不给总线染色真的很容易搞成一团糟
+
+387
+00:05:27,100 --> 00:05:31,033
+好 然后这边会有一台带样板的真空冷冻机
+
+388
+00:05:31,066 --> 00:05:33,800
+我之前专门出过视频讲我为啥给热锭写样板
+
+389
+00:05:35,000 --> 00:05:39,366
+不过目前 先搭个最基础的真空冷冻机系统就行
+
+390
+00:05:40,100 --> 00:05:42,200
+搞定组装机之后
+
+391
+00:05:42,233 --> 00:05:44,866
+我们终于能开始弄那些强力的多方块结构了
+
+392
+00:05:46,366 --> 00:05:49,233
+我们要做的第一台机器 是合金冶炼炉
+
+393
+00:05:50,066 --> 00:05:55,233
+这台多方块结构能用的电路特别多 不过呃……
+
+394
+00:05:56,066 --> 00:06:01,300
+你在 Discord 上能找到一份很方便的指南 教你咋共享电路
+
+395
+00:06:02,433 --> 00:06:04,633
+这特别省事 因为你看
+
+396
+00:06:04,633 --> 00:06:07,700
+你可以把所有电路都放在一起 一点问题都没有
+
+397
+00:06:08,300 --> 00:06:11,766
+这真的能省掉好多头疼的事
+
+398
+00:06:12,233 --> 00:06:16,033
+不用纠结咋把这些电路拆到仅有的几个方块里
+
+399
+00:06:16,900 --> 00:06:21,600
+基本上 这个多方块结构只需要三种输入
+
+400
+00:06:22,533 --> 00:06:25,533
+真的非常非常非常好搞
+
+401
+00:06:26,766 --> 00:06:31,400
+好 有了它 我就能开始造其他所有多方块结构了
+
+402
+00:06:32,133 --> 00:06:35,166
+我们要造的第一个多方块结构是电解机
+
+403
+00:06:35,933 --> 00:06:39,266
+跟我上次用它相比 它连外观结构都变了
+
+404
+00:06:39,866 --> 00:06:42,600
+现在这个是新的多方块结构版本
+
+405
+00:06:43,133 --> 00:06:46,366
+也许我该每台都展示一下 不过那不是我的风格
+
+406
+00:06:46,966 --> 00:06:50,000
+呃 总之 这就是按需电解机
+
+407
+00:06:50,600 --> 00:06:56,600
+我们马上就要用它配合磷酸来按需产氢了
+
+408
+00:06:57,133 --> 00:06:59,633
+好 我来解释一下它到底是怎么工作的
+
+409
+00:07:00,700 --> 00:07:03,633
+最简单的办法大概就是直接电解水
+
+410
+00:07:04,100 --> 00:07:09,400
+但那样每生产一桶氢要耗 30,000 EU
+
+411
+00:07:10,833 --> 00:07:15,466
+我准备的稍微好一点的方案是磷酸循环
+
+412
+00:07:16,200 --> 00:07:20,000
+基本上就是不断电解磷酸 然后再重新合成它
+
+413
+00:07:20,866 --> 00:07:25,666
+每次循环 效率好像能高 50% 左右 我觉得
+
+414
+00:07:26,100 --> 00:07:29,666
+对 对比 30k 每桶氢只要 20k EU
+
+415
+00:07:30,400 --> 00:07:31,933
+我觉得这点差距可以忽略不计
+
+416
+00:07:33,066 --> 00:07:35,033
+所以这其实没我原本想的那么划算
+
+417
+00:07:35,466 --> 00:07:40,400
+而且要是出于别的原因 磷或者氧用光了
+
+418
+00:07:40,433 --> 00:07:43,433
+这个循环就断了 就会出问题
+
+419
+00:07:44,966 --> 00:07:48,466
+更好的方案应该是用甲烷循环
+
+420
+00:07:49,766 --> 00:07:53,366
+那个大概是最好的 因为它用大型化学反应釜
+
+421
+00:07:53,366 --> 00:07:54,766
+能做到无损超频
+
+422
+00:07:55,266 --> 00:07:58,166
+所以那个方案在后期扩展性非常好
+
+423
+00:07:59,333 --> 00:08:01,600
+问题在于它需要蒸馏水
+
+424
+00:08:01,633 --> 00:08:05,166
+我现在不想搞蒸馏水
+
+425
+00:08:06,900 --> 00:08:09,100
+顺便说一下 二氧化碳其实也能回收
+
+426
+00:08:09,133 --> 00:08:11,333
+不是靠——就是也能拿去电解
+
+427
+00:08:11,366 --> 00:08:15,233
+但我记得我以前找过一个好得多的处理办法
+
+428
+00:08:16,000 --> 00:08:17,366
+先拿它跟某样东西反应
+
+429
+00:08:17,400 --> 00:08:20,700
+然后再拿那个产物——再跟另一样东西反应
+
+430
+00:08:20,700 --> 00:08:22,500
+效果应该会更好 不过……
+
+431
+00:08:23,366 --> 00:08:24,700
+那不是重点
+
+432
+00:08:25,233 --> 00:08:26,800
+我想展示的是——
+
+433
+00:08:27,333 --> 00:08:29,266
+我想展示我是怎么处理一件具体的事的
+
+434
+00:08:29,900 --> 00:08:31,433
+拿这个循环举个例子
+
+435
+00:08:32,100 --> 00:08:34,166
+因为这是正常配方
+
+436
+00:08:34,866 --> 00:08:39,500
+所以你会——你会按这些比例来
+
+437
+00:08:41,233 --> 00:08:44,833
+其实 这不算是个好例子 来展示我想讲的东西
+
+438
+00:08:45,600 --> 00:08:50,133
+啊 我想说这里的氧气会被这个用掉
+
+439
+00:08:51,066 --> 00:08:54,633
+所以如果你用这个来产氧气
+
+440
+00:08:55,366 --> 00:08:58,333
+与其做一张产四桶的样板
+
+441
+00:08:59,033 --> 00:09:03,433
+我强烈建议把这张样板改成类似五分之一的比例
+
+442
+00:09:04,100 --> 00:09:06,133
+那样的话 它产出四桶
+
+443
+00:09:06,633 --> 00:09:08,466
+五分之二回到循环里
+
+444
+00:09:08,700 --> 00:09:11,333
+五分之一才是你实际合成出来的
+
+445
+00:09:11,700 --> 00:09:14,666
+呃 不过这个我打算等以后
+
+446
+00:09:15,033 --> 00:09:18,033
+找到更合适的场景再好好解释
+
+447
+00:09:18,766 --> 00:09:21,233
+总之 接下来我们可以做台离心机
+
+448
+00:09:22,200 --> 00:09:24,633
+然后是压缩机和车床
+
+449
+00:09:24,633 --> 00:09:26,800
+它们在这个版本里一点都没变
+
+450
+00:09:28,100 --> 00:09:31,000
+再往后是一系列重做过的多方块结构
+
+451
+00:09:31,400 --> 00:09:34,766
+功能基本跟以前一样 就是换了贴图
+
+452
+00:09:35,133 --> 00:09:36,233
+这台是压模机
+
+453
+00:09:36,966 --> 00:09:40,300
+这台是卷板机 也就是冲压机
+
+454
+00:09:41,200 --> 00:09:44,366
+这台是搅拌机 长得差点像激光器一样
+
+455
+00:09:44,866 --> 00:09:47,000
+然后这台是切割机
+
+456
+00:09:48,200 --> 00:09:52,800
+呃 它们比以前那些方盒子好看多了
+
+457
+00:09:53,100 --> 00:09:57,833
+但我挺好奇这些多方块结构怎么共享结构方块
+
+458
+00:09:58,766 --> 00:10:00,433
+算了 以后自然会知道的
+
+459
+00:10:01,500 --> 00:10:04,033
+另外 你在摆放机器的时候
+
+460
+00:10:04,666 --> 00:10:09,066
+呃 如果你不太在意基地长什么样的话
+
+461
+00:10:09,533 --> 00:10:11,733
+你要是像我一样建个长条形基地
+
+462
+00:10:12,733 --> 00:10:15,900
+呃 这需要点经验 有些机器是这样的
+
+463
+00:10:16,166 --> 00:10:18,433
+比如搅拌机 切割机 还有大型化学反应釜
+
+464
+00:10:18,800 --> 00:10:21,566
+这些机器你每个等级都得升级
+
+465
+00:10:22,033 --> 00:10:25,866
+而其他机器 比如卷板机和压模机 就不用
+
+466
+00:10:26,200 --> 00:10:30,666
+呃 我的意思是 这台现在装的是 EV 能源仓
+
+467
+00:10:30,866 --> 00:10:33,066
+接下来我得给它换双 EV 能源仓
+
+468
+00:10:33,300 --> 00:10:37,033
+下个等级就得换双 IV 然后双 LuV
+
+469
+00:10:37,333 --> 00:10:41,533
+每个等级我都得升级这三台机器的能源仓
+
+470
+00:10:42,100 --> 00:10:47,733
+而那边那几台 比如压模机 很可能直接从 EV 跳到 ZPM 啥的
+
+471
+00:10:47,733 --> 00:10:51,833
+卷板机也一样 那些不用每级都升 但这些得升
+
+472
+00:10:52,033 --> 00:10:55,966
+所以有个小技巧 就是把机器摆得方便升级
+
+473
+00:10:56,200 --> 00:11:00,300
+我是说 如果我把所有需要升级的机器都放在这片区域
+
+474
+00:11:00,600 --> 00:11:02,233
+那我就只需要升级这根线缆就行了
+
+475
+00:11:02,933 --> 00:11:04,833
+要是把它们混在一起放
+
+476
+00:11:05,133 --> 00:11:07,733
+到时候我只想升级其中几台
+
+477
+00:11:07,733 --> 00:11:09,766
+走线就会变成一团乱麻
+
+478
+00:11:10,133 --> 00:11:14,066
+如果我把所有要升级的机器都集中放一块儿
+
+479
+00:11:14,100 --> 00:11:16,333
+那就方便只升级它们了
+
+480
+00:11:17,400 --> 00:11:19,833
+既然说到给机器接线缆
+
+481
+00:11:20,633 --> 00:11:24,166
+有些人会给线缆染色 我大概也应该染一下
+
+482
+00:11:24,400 --> 00:11:28,600
+不过我这里的意思是 为了让走线更轻松
+
+483
+00:11:29,533 --> 00:11:32,266
+我的做法是每个等级单独占一层
+
+484
+00:11:33,366 --> 00:11:37,600
+本来也该给 AE2 单独留一层的 不过先别管 AE2
+
+485
+00:11:38,866 --> 00:11:41,500
+先忽略 AE2 我就是这么搭的
+
+486
+00:11:42,166 --> 00:11:45,766
+思路就是 这一层全放 EV 线缆
+
+487
+00:11:45,800 --> 00:11:50,066
+这一层全放 IV 线缆
+
+488
+00:11:50,433 --> 00:11:52,500
+这一层全放 LuV 线缆
+
+489
+00:11:52,900 --> 00:11:56,866
+这一层全放 ZPM 这边全放 UV
+
+490
+00:11:57,366 --> 00:12:00,000
+这样我就应该能记住并且清楚
+
+491
+00:12:00,000 --> 00:12:04,033
+只要我在这一层看到线缆 那它肯定是 LuV 线缆
+
+492
+00:12:04,400 --> 00:12:07,166
+而且所有跨层的线缆
+
+493
+00:12:07,166 --> 00:12:09,866
+全都是垂直走的 这样就不会看晕
+
+494
+00:12:10,600 --> 00:12:12,833
+行 现在还不太方便展示出效果
+
+495
+00:12:13,633 --> 00:12:16,066
+以后希望我记得再给你们看看
+
+496
+00:12:16,566 --> 00:12:20,200
+再往高几个等级它长什么样
+
+497
+00:12:21,000 --> 00:12:24,333
+不过先来看看我是怎么自动化那些老多方块结构的
+
+498
+00:12:24,600 --> 00:12:28,566
+大型化学反应釜的话 目前我就是接口贴接口
+
+499
+00:12:29,400 --> 00:12:31,733
+别忘了阻挡卡和阻挡模式
+
+500
+00:12:32,366 --> 00:12:35,866
+然后接一个小型的子网 把固体和流体分开
+
+501
+00:12:36,533 --> 00:12:39,900
+当然 每个总线我都按之前演示的那样染了不同颜色
+
+502
+00:12:40,833 --> 00:12:44,400
+以后我大概还会给这套配置做两次升级
+
+503
+00:12:44,800 --> 00:12:48,133
+不知道会不会做 要是做了希望我记得展示
+
+504
+00:12:48,166 --> 00:12:49,900
+不过那也没什么特别的
+
+505
+00:12:50,266 --> 00:12:53,700
+真正有点酷的东西在这儿
+
+506
+00:12:53,866 --> 00:12:58,200
+这是台新机器 唯一的作用就是给线缆包橡胶
+
+507
+00:12:59,433 --> 00:13:01,000
+就是这台 LATEX
+
+508
+00:13:01,733 --> 00:13:04,400
+而且 呃 你看它的说明
+
+509
+00:13:04,800 --> 00:13:07,000
+好 它就只是用来包线缆的
+
+510
+00:13:08,266 --> 00:13:11,866
+这里写着 升级它就能获得橡胶消耗折扣
+
+511
+00:13:12,533 --> 00:13:15,500
+现在 我给线缆做样板的时候
+
+512
+00:13:16,133 --> 00:13:20,333
+如果要把——你可以在样板里就把折扣算进去
+
+513
+00:13:20,866 --> 00:13:22,866
+但那样太烦人了
+
+514
+00:13:23,566 --> 00:13:25,700
+呃 你还可以——另一个 好吧
+
+515
+00:13:25,733 --> 00:13:28,566
+另一个想法是把橡胶从样板里去掉
+
+516
+00:13:28,833 --> 00:13:32,533
+只写导线转线缆 然后让机器里常备橡胶
+
+517
+00:13:32,766 --> 00:13:37,166
+但我不喜欢那样 因为你得一直补充橡胶
+
+518
+00:13:37,566 --> 00:13:41,866
+东西可能会卡住 你还得专门跑来这台机器前
+
+519
+00:13:41,900 --> 00:13:47,333
+才能发现原来是缺橡胶了 而不是缺这玩意儿
+
+520
+00:13:48,633 --> 00:13:51,700
+而且我喜欢直接从 NEI 点一下按钮
+
+521
+00:13:51,733 --> 00:13:53,900
+直接照着 NEI 的配方做样板
+
+522
+00:13:54,300 --> 00:13:57,900
+至于因为折扣多出来的那部分橡胶
+
+523
+00:13:58,633 --> 00:14:01,833
+我就简单用一个低优先级的存储总线来处理
+
+524
+00:14:02,700 --> 00:14:06,333
+思路就是 样板里还是照常带上橡胶
+
+525
+00:14:06,333 --> 00:14:09,600
+哦 我想把橡胶留在样板里的另一个原因是
+
+526
+00:14:10,133 --> 00:14:14,166
+这样我就能直接把样板从组装机搬到这台机器里
+
+527
+00:14:14,800 --> 00:14:17,133
+以后说不定还能塞进样板输入总成里
+
+528
+00:14:17,133 --> 00:14:21,033
+我——我不太清楚样板输入总成怎么处理这种情况
+
+529
+00:14:21,066 --> 00:14:24,466
+如果流体放在样板外面的话
+
+530
+00:14:25,000 --> 00:14:28,300
+所以就——我就还是照着 NEI 留样板了
+
+531
+00:14:28,333 --> 00:14:30,700
+然后为了处理剩下的橡胶
+
+532
+00:14:30,700 --> 00:14:32,400
+因为折扣多出来的橡胶
+
+533
+00:14:33,300 --> 00:14:36,700
+一旦这里存满了——这玩意儿能存四种不同流体
+
+534
+00:14:37,100 --> 00:14:38,133
+一旦它存满了
+
+535
+00:14:38,766 --> 00:14:43,400
+靠着更低的优先级 多余的橡胶就会掉回主网
+
+536
+00:14:43,966 --> 00:14:46,233
+所以最坏情况下 它会推过去多余的橡胶
+
+537
+00:14:46,566 --> 00:14:48,866
+这边已经存满了 它就会自己回到主网里
+
+538
+00:14:50,000 --> 00:14:50,566
+呃 好
+
+539
+00:14:50,600 --> 00:14:56,133
+到这一步 另一组需要单独隔开的机器群
+
+540
+00:14:56,166 --> 00:15:00,200
+而且需要特殊输入输出的 就是矿处了
+
+541
+00:15:01,233 --> 00:15:05,666
+我穷得造不起研磨机 所以这就是我目前的临时多方块研磨机
+
+542
+00:15:07,400 --> 00:15:11,000
+总之 这套有多个输入输出
+
+543
+00:15:12,300 --> 00:15:14,400
+我是说 这套布局稍微有点不一样
+
+544
+00:15:14,400 --> 00:15:17,366
+这根包层线缆是主网
+
+545
+00:15:17,400 --> 00:15:21,133
+而这个子网负责管理机器的输入和输出
+
+546
+00:15:22,733 --> 00:15:25,033
+这里会有一整排主存储总线
+
+547
+00:15:25,533 --> 00:15:29,466
+我在里面逐个选出哪些矿要送进这台机器处理
+
+548
+00:15:29,500 --> 00:15:32,666
+基本上就是指定每种矿的处理方式
+
+549
+00:15:33,366 --> 00:15:36,500
+我大概需要——我记得需要差不多三个存储总线
+
+550
+00:15:36,533 --> 00:15:39,533
+来给研磨机过滤所有我想过滤的东西
+
+551
+00:15:39,766 --> 00:15:41,700
+当然 这儿还得放个随便什么物品
+
+552
+00:15:42,333 --> 00:15:47,166
+免得这个存储总线把所有东西都放进去研磨
+
+553
+00:15:47,566 --> 00:15:49,166
+所以这就是主过滤器
+
+554
+00:15:49,633 --> 00:15:54,300
+不过我还有个用矿物辞典的过滤器
+
+555
+00:15:56,633 --> 00:15:59,466
+拿研磨机举例子 你肯定想让所有……
+
+556
+00:16:00,066 --> 00:16:01,733
+所有粗矿都被研磨
+
+557
+00:16:01,733 --> 00:16:04,933
+还有所有过完热力离心机的东西
+
+558
+00:16:04,966 --> 00:16:07,033
+因为你拿到……
+
+559
+00:16:07,966 --> 00:16:09,300
+热力离心完之后
+
+560
+00:16:09,633 --> 00:16:12,300
+这东西基本上就只能拿去研磨了
+
+561
+00:16:12,333 --> 00:16:15,133
+我是说 你也能熔了它 但大概率还是想研磨
+
+562
+00:16:15,133 --> 00:16:19,100
+所以要是有东西能用矿物辞典 不用我手动过滤
+
+563
+00:16:19,400 --> 00:16:21,100
+那总是件好事
+
+564
+00:16:21,500 --> 00:16:25,033
+呃 然后是这个 这是一个仅输入总线
+
+565
+00:16:25,700 --> 00:16:29,000
+基本上 我让这几台多方块结构的输入和输出
+
+566
+00:16:29,000 --> 00:16:32,133
+全都走这个子网
+
+567
+00:16:32,533 --> 00:16:33,633
+只用这一个子网……
+
+568
+00:16:34,800 --> 00:16:37,400
+那些只从主网提取 它们不提取——
+
+569
+00:16:37,733 --> 00:16:41,833
+那些基本上是用来过滤这台多方块能看到主网里的什么东西
+
+570
+00:16:42,466 --> 00:16:45,800
+然后产物只能通过这一个总线送回主网
+
+571
+00:16:45,800 --> 00:16:49,933
+它没有别的存储 所以产物都会回到主网里
+
+572
+00:16:49,966 --> 00:16:52,666
+这样我就不需要单独一个输入子网和一个输出子网
+
+573
+00:16:52,700 --> 00:16:53,966
+用一个子网就能全搞定
+
+574
+00:16:55,366 --> 00:16:57,733
+呃 晚些时候我会换上存储输入总线
+
+575
+00:17:00,100 --> 00:17:03,266
+呃 我现在还造不起 不过快了
+
+576
+00:17:03,466 --> 00:17:07,466
+但目前我处于还没有它的阶段
+
+577
+00:17:07,800 --> 00:17:11,600
+所以 怎么说呢 退而求其次的低配方案
+
+578
+00:17:11,900 --> 00:17:15,100
+我现在能做的就是简单放一个输出总线
+
+579
+00:17:15,433 --> 00:17:18,800
+配上一张矿物辞典卡 然后把所有……
+
+580
+00:17:19,833 --> 00:17:23,133
+我这边已经在过滤了 这边也在过滤
+
+581
+00:17:23,533 --> 00:17:27,733
+过滤这个子网能看到的东西
+
+582
+00:17:28,266 --> 00:17:30,066
+所以这个子网本身就已经过滤好了
+
+583
+00:17:30,766 --> 00:17:35,666
+直接把它在这个子网里能看到的东西全输出出去就行
+
+584
+00:17:36,433 --> 00:17:39,933
+基本上全都是这么搞的
+
+585
+00:17:40,966 --> 00:17:42,766
+我这边还没弄完呢
+
+586
+00:17:42,766 --> 00:17:45,366
+还得继续设过滤 我还在弄这个
+
+587
+00:17:45,633 --> 00:17:48,566
+我觉得这儿好像还有个什么东西想展示来着
+
+588
+00:17:48,766 --> 00:17:52,366
+算了不管了 我留了点空间准备共享结构方块
+
+589
+00:17:53,000 --> 00:17:54,433
+好了
+
+590
+00:17:55,066 --> 00:17:56,833
+这一集我觉得就先到这里吧
+
+591
+00:17:56,866 --> 00:18:00,700
+因为下一集要干的事 值得单独拿出一集来讲
+
+592
+00:18:01,166 --> 00:18:04,866
+那就下次见 拜拜
+
