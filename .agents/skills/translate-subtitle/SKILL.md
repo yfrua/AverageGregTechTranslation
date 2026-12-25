@@ -13,6 +13,12 @@ Translate a pinned English `.srt` file into a Chinese-only `_ZH.srt` sibling whi
    ```
    Pass `--offline` if there is no network. Use the returned EN→ZH pairs consistently; `terms.json` takes priority over `terms.paratranz.json`.
 
+   For any game/mod term missing from `terms_lookup.py`, grep prior translated `.srt` files before translating it from scratch:
+   ```bash
+   git grep -i "<term>" -- '*.srt'
+   ```
+   Reuse the established Chinese translation when found (inspect the matching ZH lines in the same file).
+
 2. **Copy `<name>.srt` to `<name>_ZH.srt`.** Keep all cue numbers and timecodes identical.
 
 3. **Polish the English `.srt` minimally (only if needed).** Fix only obvious transcription errors; leave the speaker's phrasing intact and keep words in `()` (uncertain transcription markers).
@@ -28,5 +34,5 @@ Translate a pinned English `.srt` file into a Chinese-only `_ZH.srt` sibling whi
 ## Done when
 
 - `<name>_ZH.srt` contains Chinese only, with cue count and timecodes matching `<name>.srt`.
-- Every term from `terms_lookup.py` is translated consistently.
+- Every term from `terms_lookup.py`—and every missing game/mod term found in prior `.srt` files—is translated consistently.
 - `python3 scripts/subtitle_lint.py <name_ZH.srt>` exits 0.
