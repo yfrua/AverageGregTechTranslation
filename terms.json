@@ -315,7 +315,13 @@
     "silicon boule": "单晶硅",
     "liquid ender": "熔融末影",
     "ender pearl": "末影珍珠",
-    "cable coating": "包裹线缆"
+    "cable coating": "包裹线缆",
+    "healing axe": "治愈之斧",
+    "division sigil": "分割徽章",
+    "staff of traveling": "旅行权杖",
+    "molybdenum": "钼",
+    "vanadium": "钒",
+    "glowstone rod": "荧石燃料棒"
   },
   "machines": {
     "_ref": "See known_conventions for common machines. This section covers additional ones.",
@@ -365,7 +371,8 @@
     "soft mallet": "软锤",
     "NBT": "NBT",
     "metadata": "元数据",
-    "conduit": "导管"
+    "conduit": "导管",
+    "heat capacity plating": "高热容反应堆隔板"
   },
   "ae2": {
     "controller": "控制器",
@@ -393,13 +400,15 @@
     "quadruple hatch": "四重仓",
     "p2p": "P2P",
     "p2p tunnel": "P2P 隧道",
-    "subnetwork": "子网络",
+    "subnetwork": "子网",
     "channel": "频道",
     "amp": "安",
     "certus quartz": "赛特斯石英",
     "blocking mode": "阻挡模式",
     "inverted": "反相",
-    "wallshare": "共享结构方块"
+    "wallshare": "共享结构方块",
+    "tiny tnt": "迷你 TNT",
+    "quantum bridge": "量子桥"
   },
   "mod_names": {
     "GregTech": "格雷科技",
