@@ -315,7 +315,11 @@
     "silicon boule": "单晶硅",
     "liquid ender": "熔融末影",
     "ender pearl": "末影珍珠",
-    "cable coating": "包裹线缆"
+    "cable coating": "包裹线缆",
+    "phosphoric acid": "磷酸",
+    "methane": "甲烷",
+    "distilled water": "蒸馏水",
+    "carbon dioxide": "二氧化碳"
   },
   "machines": {
     "_ref": "See known_conventions for common machines. This section covers additional ones.",
@@ -339,7 +343,9 @@
     "trash can": "垃圾桶",
     "power spawner": "电动刷怪笼",
     "wall share": "共享结构方块",
-    "wall sharing": "共享结构方块"
+    "wall sharing": "共享结构方块",
+    "cutting machine": "切割机",
+    "forming press": "冲压机床"
   },
   "nuclear": {
     "nuclear reactor": "核反应堆",
@@ -393,13 +399,16 @@
     "quadruple hatch": "四重仓",
     "p2p": "P2P",
     "p2p tunnel": "P2P 隧道",
-    "subnetwork": "子网络",
+    "subnetwork": "子网",
     "channel": "频道",
     "amp": "安",
     "certus quartz": "赛特斯石英",
     "blocking mode": "阻挡模式",
     "inverted": "反相",
-    "wallshare": "共享结构方块"
+    "wallshare": "共享结构方块",
+    "export bus": "输出总线",
+    "covered cable": "包层线缆",
+    "ore dictionary card": "矿物辞典卡"
   },
   "mod_names": {
     "GregTech": "格雷科技",
