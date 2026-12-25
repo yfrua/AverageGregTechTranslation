@@ -3,8 +3,9 @@
 
 Each subtitle cue is synthesized separately with Polly's classic British
 "Brian" voice, time-fitted into its slot, and laid on a silent timeline.
-Input and output are audio: only the input's duration is used, so a video
-file works as a timing reference too, while the result is a standalone
+Input media is optional: when given, only its duration is used (so a video
+file works as a timing reference too); when omitted, the timeline duration
+defaults to the end of the last subtitle cue. The result is a standalone
 audio file (AAC in .m4a by default).
 
 Project subtitle files hold an EN run followed by a ZH run that restarts
@@ -21,6 +22,7 @@ allowed to call ``polly:SynthesizeSpeech``::
 
     pip install boto3
     python3 scripts/tts_dub.py input.m4a GTNH_series/S4E6.srt -o dubbed.m4a
+    python3 scripts/tts_dub.py GTNH_series/S4E6.srt -o dubbed.m4a
 """
 
 import argparse
@@ -398,11 +400,19 @@ def write_output(audio, out, duration):
 def run_dub(input_path, srt, out, voice=None, source="auto", merge=False, max_tempo=1.5,
             max_rate=40, region=POLLY_REGION,
             concurrency=4, limit=None, workdir=None):
-    total = probe_duration(input_path)
+    all_cues = parse_srt(srt)
+    if not all_cues:
+        raise SystemExit("no cues found in subtitle")
+    selected = select_source(all_cues, source)
+    if input_path is not None:
+        total = probe_duration(input_path)
+    else:
+        if not selected:
+            raise SystemExit("no cues found in subtitle")
+        total = max(c.end for c in selected)
     if limit:
         total = min(total, limit)
-    all_cues = parse_srt(srt)
-    cues = [c for c in select_source(all_cues, source) if c.start < total]
+    cues = [c for c in selected if c.start < total]
     cue_count = len(cues)
     if merge:
         cues = group_sentences(cues)
@@ -481,10 +491,13 @@ def main(argv=None):
     parser = argparse.ArgumentParser(
         description="Read a subtitle aloud with Polly and write an audio track."
     )
-    parser.add_argument("input", help="input audio or video (only its duration is used)")
+    parser.add_argument(
+        "input", nargs="?",
+        help="optional input audio or video (only its duration is used; defaults to last subtitle cue end)",
+    )
     parser.add_argument("srt")
     parser.add_argument("-o", "--out", default=None,
-                        help="output audio (default: <input>_dubbed.m4a)")
+                        help="output audio (default: <input|srt>_dubbed.m4a)")
     parser.add_argument("--voice", default=None,
                         help="Polly voice id (default: Brian for English, Zhiyu for Chinese)")
     parser.add_argument("--region", default=POLLY_REGION,
@@ -507,8 +520,8 @@ def main(argv=None):
 
     out = args.out
     if out is None:
-        media = Path(args.input)
-        out = str(media.with_name(media.stem + "_dubbed.m4a"))
+        ref = Path(args.input or args.srt)
+        out = str(ref.with_name(ref.stem + "_dubbed.m4a"))
 
     if shutil.which("ffmpeg") is None or shutil.which("ffprobe") is None:
         raise SystemExit("ffmpeg and ffprobe must be on PATH")
