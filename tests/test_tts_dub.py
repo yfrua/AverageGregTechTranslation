@@ -359,3 +359,89 @@ def test_concat_file_quotes_and_escapes_paths(tmp_path):
         "file '%s'\n" % (tmp_path / "a.wav")
         + "file '%s'\n" % str(tmp_path / "it's.wav").replace("'", "'\\''")
     )
+
+
+# ---------------------------------------------------------------------------
+# optional input (CLI and run_dub)
+# ---------------------------------------------------------------------------
+
+def test_main_allows_omitting_input_and_defaults_out_to_srt(monkeypatch):
+    calls = []
+    monkeypatch.setattr(td.shutil, "which", lambda name: "/usr/bin/" + name)
+    monkeypatch.setattr(
+        td, "run_dub", lambda *args, **kwargs: calls.append((args, kwargs))
+    )
+
+    rc = td.main(["sub.srt"])
+    assert rc == 0
+    assert calls[-1][0] == (None, "sub.srt", "sub_dubbed.m4a")
+
+
+def test_main_with_input_defaults_out_to_input(monkeypatch):
+    calls = []
+    monkeypatch.setattr(td.shutil, "which", lambda name: "/usr/bin/" + name)
+    monkeypatch.setattr(
+        td, "run_dub", lambda *args, **kwargs: calls.append((args, kwargs))
+    )
+
+    rc = td.main(["in.m4a", "sub.srt"])
+    assert rc == 0
+    assert calls[-1][0] == ("in.m4a", "sub.srt", "in_dubbed.m4a")
+
+
+def test_run_dub_without_input_uses_last_cue_end(tmp_path, monkeypatch):
+    srt = write_srt(tmp_path, (
+        "1\n"
+        "00:00:01,000 --> 00:00:02,500\n"
+        "Hello\n"
+        "\n"
+        "2\n"
+        "00:00:03,000 --> 00:00:07,250\n"
+        "World\n"
+    ))
+    recorded = {}
+
+    async def fake_synth_all(cues, voice, out_dir, concurrency, region=td.POLLY_REGION):
+        recorded["cue_count"] = len(cues)
+
+    async def fake_adjust_rates(cues, segments, voice, out_dir, concurrency, max_rate, region=td.POLLY_REGION):
+        return 0
+
+    def fake_make_silence(path, seconds):
+        recorded["silence_seconds"] = seconds
+
+    def fake_cut_silence(src, path, seconds):
+        pass
+
+    def fake_fit_clip(src, path, slot, max_tempo):
+        return 1.0
+
+    def fake_run(cmd):
+        return None
+
+    def fake_write_output(audio, out, duration):
+        recorded["out"] = out
+        recorded["duration"] = duration
+
+    monkeypatch.setattr(td, "synthesize_all", fake_synth_all)
+    monkeypatch.setattr(td, "adjust_rates", fake_adjust_rates)
+    monkeypatch.setattr(td, "make_silence", fake_make_silence)
+    monkeypatch.setattr(td, "cut_silence", fake_cut_silence)
+    monkeypatch.setattr(td, "fit_clip", fake_fit_clip)
+    monkeypatch.setattr(td, "_run", fake_run)
+    monkeypatch.setattr(td, "write_output", fake_write_output)
+    monkeypatch.setattr(td, "probe_duration", lambda path: 7.25)
+
+    out = tmp_path / "dub.m4a"
+    td.run_dub(None, srt, out, workdir=tmp_path / "work")
+
+    assert recorded["cue_count"] == 2
+    assert recorded["silence_seconds"] == pytest.approx(7.25)
+    assert recorded["duration"] == pytest.approx(7.25)
+    assert recorded["out"] == out
+
+
+def test_run_dub_without_input_raises_on_empty_srt(tmp_path):
+    srt = write_srt(tmp_path, "")
+    with pytest.raises(SystemExit, match="no cues found in subtitle"):
+        td.run_dub(None, srt, tmp_path / "dub.m4a")
