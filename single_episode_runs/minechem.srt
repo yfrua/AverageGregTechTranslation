@@ -1,0 +1,339 @@
+1
+00:00:00,430 --> 00:00:01,336
+Welcome back
+
+2
+00:00:01,806 --> 00:00:05,304
+and today we are going to play an old pack I remember liking a lot
+
+3
+00:00:05,710 --> 00:00:06,776
+Space Astronomy
+
+4
+00:00:07,406 --> 00:00:11,073
+This one has a quest book, which is the old version of this mod
+
+5
+00:00:11,240 --> 00:00:13,816
+This pack is on the same version of GTNH
+
+6
+00:00:14,414 --> 00:00:19,768
+which means that we can install GTNH NEI to make things way easier for us
+
+7
+00:00:20,398 --> 00:00:23,033
+And yes, I know we have to deal with Tinkers' Construct once again
+
+8
+00:00:23,200 --> 00:00:26,420
+but back in the day it was a cool mod, not overspammed
+
+9
+00:00:26,420 --> 00:00:30,328
+and there are going to be a couple really interesting mods we are going to see soon
+
+10
+00:00:30,766 --> 00:00:32,024
+Or rather, later
+
+11
+00:00:32,910 --> 00:00:37,272
+On the bright side, quests here pay quite a decent amount of stuff
+
+12
+00:00:37,774 --> 00:00:40,088
+and let's see what we get from a loot bag
+
+13
+00:00:41,966 --> 00:00:43,736
+Alright, that's even worse than GTNH
+
+14
+00:00:44,398 --> 00:00:45,640
+Anyways, following the quest book
+
+15
+00:00:45,640 --> 00:00:49,208
+I quickly spotted one of my old favorite armors, the power armor
+
+16
+00:00:49,934 --> 00:00:54,240
+It's not much used outside of 1.4 and 1.6 and 1.7 versions
+
+17
+00:00:54,240 --> 00:00:55,928
+but that was a really cool armor
+
+18
+00:00:56,398 --> 00:00:59,280
+I really like how you can customize it with many, many options
+
+19
+00:00:59,280 --> 00:01:02,720
+and even those options have inner options
+
+20
+00:01:03,080 --> 00:01:06,380
+for example, you can decide how big you want your battery
+
+21
+00:01:06,540 --> 00:01:09,880
+the bigger the battery, the heavier it is, the slower you walk
+
+22
+00:01:10,200 --> 00:01:13,960
+But the issue I have with this one is that I can't even equip
+
+23
+00:01:13,960 --> 00:01:17,673
+the cool stuff because it's expensive
+
+24
+00:01:17,673 --> 00:01:21,176
+and even the less cool stuff
+
+25
+00:01:21,774 --> 00:01:24,840
+I can't equip it because I can't craft enough servo motors
+
+26
+00:01:24,840 --> 00:01:27,544
+because those cost quite a bunch of invar
+
+27
+00:01:28,078 --> 00:01:31,820
+I mean, I could do IC2 or Mekanism or Immersive Engineering
+
+28
+00:01:31,820 --> 00:01:34,456
+but I'm not going to do those mods
+
+29
+00:01:35,022 --> 00:01:39,259
+and the issue I have with invar is that I don't have enough nickel
+
+30
+00:01:39,259 --> 00:01:45,100
+and yeah, I'm never going to call this ferrous metal, it's nickel
+
+31
+00:01:46,950 --> 00:01:48,440
+but fear not, I have a plan
+
+32
+00:01:49,198 --> 00:01:53,720
+First step is going to be one of the big reactors from Big Reactors, the original mod
+
+33
+00:01:54,926 --> 00:01:57,567
+With that we can power a chemical decomposer
+
+34
+00:01:58,091 --> 00:02:01,380
+which we can use to decompose water into hydrogen and oxygen
+
+35
+00:02:02,900 --> 00:02:06,424
+We take the hydrogen and we bring it to our new fusion reactor
+
+36
+00:02:06,702 --> 00:02:08,152
+which, by the way, was pretty cheap
+
+37
+00:02:08,462 --> 00:02:10,520
+Then we fuse it into helium
+
+38
+00:02:11,342 --> 00:02:15,384
+and then we take the helium and we fuse it with some iron
+
+39
+00:02:16,046 --> 00:02:17,528
+and that's how we got nickel
+
+40
+00:02:18,286 --> 00:02:23,608
+Finally, we take the nickel and move it to our 3D atomic printer
+
+41
+00:02:23,950 --> 00:02:25,386
+well, it's called chemical synthesis
+
+42
+00:02:26,104 --> 00:02:28,952
+and we turn it back into dust
+
+43
+00:02:29,550 --> 00:02:31,256
+and that's how we got nickel
+
+44
+00:02:32,462 --> 00:02:35,704
+By the way, in this way we can produce pretty much anything we want
+
+45
+00:02:36,622 --> 00:02:40,184
+And with that we can get all of the cool empowerments for our armor
+
+46
+00:02:41,135 --> 00:02:47,448
+but even the best empowerment still require me to keep some food inside it
+
+47
+00:02:47,854 --> 00:02:51,399
+like even this one, I still need to source the food
+
+48
+00:02:51,888 --> 00:02:53,624
+which is really annoying, because you see
+
+49
+00:02:53,998 --> 00:02:56,632
+when I go outside and watch my animals
+
+50
+00:02:56,878 --> 00:03:00,248
+they don't have to do any chore, grow their food, or whatever
+
+51
+00:03:00,430 --> 00:03:02,648
+they just touch grass and live with it
+
+52
+00:03:03,758 --> 00:03:05,944
+However, when I was grooming my sheep
+
+53
+00:03:06,222 --> 00:03:08,856
+some weird stuff keep coming out of them
+
+54
+00:03:09,454 --> 00:03:13,336
+so I decided it was better to do some analysis on it
+
+55
+00:03:13,934 --> 00:03:15,550
+And after some analysis
+
+56
+00:03:15,870 --> 00:03:20,280
+it turns out our sheep are affected by a weird genetic condition called Eat Grass
+
+57
+00:03:21,560 --> 00:03:23,992
+and after properly isolating and breeding the gene
+
+58
+00:03:24,238 --> 00:03:27,096
+it's time to do some mad scientist science
+
+59
+00:03:27,662 --> 00:03:29,976
+We start by taking a sample of our own blood
+
+60
+00:03:30,830 --> 00:03:32,408
+then we centrifuge it
+
+61
+00:03:34,062 --> 00:03:38,201
+and we add inside it that gene we isolated from the sheep
+
+62
+00:03:39,502 --> 00:03:42,040
+Finally, after another centrifuge
+
+63
+00:03:43,342 --> 00:03:45,848
+round, we can inject it into ourself
+
+64
+00:03:47,150 --> 00:03:51,672
+And now, theoretically, we should be able to finally eat grass, yes
+
+65
+00:03:52,610 --> 00:03:55,576
+We no longer need food, we can simply eat grass
+
+66
+00:03:56,526 --> 00:04:01,464
+And that made me wonder, what other cool genes could weird mobs have inside them?
+
+67
+00:04:02,766 --> 00:04:06,240
+Turns out we can also fly like a bat, have the night vision
+
+68
+00:04:06,850 --> 00:04:08,530
+have the no fall damage of a chicken
+
+69
+00:04:08,530 --> 00:04:11,073
+have the water breathing of a squid
+
+70
+00:04:11,470 --> 00:04:13,048
+and infinite milk like a cow
+
+71
+00:04:13,838 --> 00:04:16,728
+And I think we should be really careful when working on this stuff
+
+72
+00:04:17,038 --> 00:04:20,312
+because if you're not careful, stuff could run out of your lab
+
+73
+00:04:21,326 --> 00:04:22,616
+But that gave me an idea
+
+74
+00:04:23,022 --> 00:04:27,399
+maybe we can actually help those poor creeps from their weird condition
+
+75
+00:04:28,205 --> 00:04:32,880
+and indeed, it turns out they were affected by a genetic condition called Explode Yourself
+
+76
+00:04:34,010 --> 00:04:38,872
+and after a lot of work, we managed to isolate and produce an antigen of Explode Yourself
+
+77
+00:04:39,310 --> 00:04:42,168
+This should create a vaccine for those poor creatures
+
+78
+00:04:42,830 --> 00:04:46,744
+Anyways, the real objective of this modpack is to actually explore the space
+
+79
+00:04:47,750 --> 00:04:50,663
+But after looking at it again
+
+80
+00:04:51,368 --> 00:04:55,451
+I'm just thinking I already did enough rockets in GTNH
+
+81
+00:04:56,142 --> 00:05:00,761
+and just making this stuff again
+
+82
+00:05:02,318 --> 00:05:07,416
+I think I'd rather simply follow the example that that creep gave us
+
+83
+00:05:08,078 --> 00:05:11,576
+and just do that
+
+84
+00:05:11,918 --> 00:05:12,300
+Wait...
+
+85
+00:05:16,814 --> 00:05:17,208
+Bye bye
