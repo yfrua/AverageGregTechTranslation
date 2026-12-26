@@ -1,339 +1,340 @@
 1
-00:00:00,430 --> 00:00:01,336
+00:00:00,400 --> 00:00:01,300
 Welcome back
 
 2
-00:00:01,806 --> 00:00:05,304
+00:00:01,800 --> 00:00:05,266
 and today we are going to play an old pack I remember liking a lot
 
 3
-00:00:05,710 --> 00:00:06,776
+00:00:05,700 --> 00:00:06,766
 Space Astronomy
 
 4
-00:00:07,406 --> 00:00:11,073
+00:00:07,400 --> 00:00:11,433
 This one has a quest book, which is the old version of this mod
 
 5
-00:00:11,240 --> 00:00:13,816
+00:00:11,433 --> 00:00:13,800
 This pack is on the same version of GTNH
 
 6
-00:00:14,414 --> 00:00:19,768
+00:00:14,400 --> 00:00:19,733
 which means that we can install GTNH NEI to make things way easier for us
 
 7
-00:00:20,398 --> 00:00:23,033
+00:00:20,366 --> 00:00:23,200
 And yes, I know we have to deal with Tinkers' Construct once again
 
 8
-00:00:23,200 --> 00:00:26,420
+00:00:23,200 --> 00:00:26,766
 but back in the day it was a cool mod, not overspammed
 
 9
-00:00:26,420 --> 00:00:30,328
+00:00:27,200 --> 00:00:30,300
 and there are going to be a couple really interesting mods we are going to see soon
 
 10
-00:00:30,766 --> 00:00:32,024
+00:00:30,766 --> 00:00:32,166
 Or rather, later
 
 11
-00:00:32,910 --> 00:00:37,272
+00:00:32,900 --> 00:00:37,366
 On the bright side, quests here pay quite a decent amount of stuff
 
 12
-00:00:37,774 --> 00:00:40,088
+00:00:37,766 --> 00:00:40,066
 and let's see what we get from a loot bag
 
 13
-00:00:41,966 --> 00:00:43,736
+00:00:41,966 --> 00:00:43,733
 Alright, that's even worse than GTNH
 
 14
-00:00:44,398 --> 00:00:45,640
-Anyways, following the quest book
+00:00:44,366 --> 00:00:49,200
+Anyways, following the quest book I quickly spotted one of my old favorite armors, the power armor
 
 15
-00:00:45,640 --> 00:00:49,208
-I quickly spotted one of my old favorite armors, the power armor
-
-16
-00:00:49,934 --> 00:00:54,240
+00:00:49,933 --> 00:00:54,233
 It's not much used outside of 1.4 and 1.6 and 1.7 versions
 
-17
-00:00:54,240 --> 00:00:55,928
+16
+00:00:54,233 --> 00:00:55,900
 but that was a really cool armor
 
-18
-00:00:56,398 --> 00:00:59,280
+17
+00:00:56,366 --> 00:00:59,700
 I really like how you can customize it with many, many options
 
-19
-00:00:59,280 --> 00:01:02,720
+18
+00:01:00,033 --> 00:01:03,466
 and even those options have inner options
 
-20
-00:01:03,080 --> 00:01:06,380
+19
+00:01:03,466 --> 00:01:06,900
 for example, you can decide how big you want your battery
 
-21
-00:01:06,540 --> 00:01:09,880
+20
+00:01:06,900 --> 00:01:10,066
 the bigger the battery, the heavier it is, the slower you walk
 
+21
+00:01:10,733 --> 00:01:16,066
+But the issue I have with this one is that I can't even equip the cool stuff
+
 22
-00:01:10,200 --> 00:01:13,960
-But the issue I have with this one is that I can't even equip
+00:01:16,666 --> 00:01:18,400
+because it's expensive
 
 23
-00:01:13,960 --> 00:01:17,673
-the cool stuff because it's expensive
-
-24
-00:01:17,673 --> 00:01:21,176
+00:01:19,100 --> 00:01:21,166
 and even the less cool stuff
 
-25
-00:01:21,774 --> 00:01:24,840
+24
+00:01:21,766 --> 00:01:25,066
 I can't equip it because I can't craft enough servo motors
 
-26
-00:01:24,840 --> 00:01:27,544
+25
+00:01:25,066 --> 00:01:27,533
 because those cost quite a bunch of invar
 
-27
-00:01:28,078 --> 00:01:31,820
+26
+00:01:28,066 --> 00:01:32,300
 I mean, I could do IC2 or Mekanism or Immersive Engineering
 
-28
-00:01:31,820 --> 00:01:34,456
+27
+00:01:32,300 --> 00:01:34,433
 but I'm not going to do those mods
 
-29
-00:01:35,022 --> 00:01:39,259
+28
+00:01:35,833 --> 00:01:39,700
 and the issue I have with invar is that I don't have enough nickel
 
-30
-00:01:39,259 --> 00:01:45,100
+29
+00:01:40,233 --> 00:01:45,566
 and yeah, I'm never going to call this ferrous metal, it's nickel
 
-31
-00:01:46,950 --> 00:01:48,440
+30
+00:01:46,933 --> 00:01:48,533
 but fear not, I have a plan
 
-32
-00:01:49,198 --> 00:01:53,720
+31
+00:01:49,166 --> 00:01:53,666
 First step is going to be one of the big reactors from Big Reactors, the original mod
 
-33
-00:01:54,926 --> 00:01:57,567
+32
+00:01:54,900 --> 00:01:57,533
 With that we can power a chemical decomposer
 
-34
-00:01:58,091 --> 00:02:01,380
+33
+00:01:58,066 --> 00:02:01,866
 which we can use to decompose water into hydrogen and oxygen
 
-35
-00:02:02,900 --> 00:02:06,424
+34
+00:02:02,900 --> 00:02:06,400
 We take the hydrogen and we bring it to our new fusion reactor
 
-36
-00:02:06,702 --> 00:02:08,152
+35
+00:02:06,700 --> 00:02:08,133
 which, by the way, was pretty cheap
 
-37
-00:02:08,462 --> 00:02:10,520
+36
+00:02:08,433 --> 00:02:10,466
 Then we fuse it into helium
 
-38
-00:02:11,342 --> 00:02:15,384
+37
+00:02:11,333 --> 00:02:15,366
 and then we take the helium and we fuse it with some iron
 
-39
-00:02:16,046 --> 00:02:17,528
+38
+00:02:16,033 --> 00:02:17,500
 and that's how we got nickel
 
-40
-00:02:18,286 --> 00:02:23,608
+39
+00:02:18,266 --> 00:02:23,566
 Finally, we take the nickel and move it to our 3D atomic printer
 
-41
-00:02:23,950 --> 00:02:25,386
+40
+00:02:23,933 --> 00:02:25,366
 well, it's called chemical synthesis
 
-42
-00:02:26,104 --> 00:02:28,952
+41
+00:02:26,100 --> 00:02:28,933
 and we turn it back into dust
 
-43
-00:02:29,550 --> 00:02:31,256
+42
+00:02:29,533 --> 00:02:31,233
 and that's how we got nickel
 
-44
-00:02:32,462 --> 00:02:35,704
+43
+00:02:32,433 --> 00:02:35,666
 By the way, in this way we can produce pretty much anything we want
 
-45
-00:02:36,622 --> 00:02:40,184
+44
+00:02:36,600 --> 00:02:40,266
 And with that we can get all of the cool empowerments for our armor
 
-46
-00:02:41,135 --> 00:02:47,448
+45
+00:02:41,133 --> 00:02:47,433
 but even the best empowerment still require me to keep some food inside it
 
-47
-00:02:47,854 --> 00:02:51,399
+46
+00:02:47,833 --> 00:02:51,366
 like even this one, I still need to source the food
 
-48
-00:02:51,888 --> 00:02:53,624
+47
+00:02:51,866 --> 00:02:53,600
 which is really annoying, because you see
 
-49
-00:02:53,998 --> 00:02:56,632
+48
+00:02:53,966 --> 00:02:56,600
 when I go outside and watch my animals
 
-50
-00:02:56,878 --> 00:03:00,248
+49
+00:02:56,866 --> 00:03:00,233
 they don't have to do any chore, grow their food, or whatever
 
-51
-00:03:00,430 --> 00:03:02,648
+50
+00:03:00,400 --> 00:03:02,600
 they just touch grass and live with it
 
-52
-00:03:03,758 --> 00:03:05,944
+51
+00:03:03,733 --> 00:03:05,900
 However, when I was grooming my sheep
 
-53
-00:03:06,222 --> 00:03:08,856
+52
+00:03:06,200 --> 00:03:08,833
 some weird stuff keep coming out of them
 
-54
-00:03:09,454 --> 00:03:13,336
+53
+00:03:09,433 --> 00:03:13,300
 so I decided it was better to do some analysis on it
 
-55
-00:03:13,934 --> 00:03:15,550
+54
+00:03:13,933 --> 00:03:15,533
 And after some analysis
 
-56
-00:03:15,870 --> 00:03:20,280
+55
+00:03:15,866 --> 00:03:20,500
 it turns out our sheep are affected by a weird genetic condition called Eat Grass
 
-57
-00:03:21,560 --> 00:03:23,992
+56
+00:03:21,533 --> 00:03:23,933
 and after properly isolating and breeding the gene
 
-58
-00:03:24,238 --> 00:03:27,096
+57
+00:03:24,233 --> 00:03:27,066
 it's time to do some mad scientist science
 
-59
-00:03:27,662 --> 00:03:29,976
+58
+00:03:27,633 --> 00:03:29,933
 We start by taking a sample of our own blood
 
-60
-00:03:30,830 --> 00:03:32,408
+59
+00:03:30,800 --> 00:03:32,366
 then we centrifuge it
 
-61
-00:03:34,062 --> 00:03:38,201
+60
+00:03:34,033 --> 00:03:38,600
 and we add inside it that gene we isolated from the sheep
 
-62
-00:03:39,502 --> 00:03:42,040
+61
+00:03:39,500 --> 00:03:42,033
 Finally, after another centrifuge
 
-63
-00:03:43,342 --> 00:03:45,848
+62
+00:03:43,333 --> 00:03:45,833
 round, we can inject it into ourself
 
+63
+00:03:47,133 --> 00:03:51,633
+And now, theoretically, we should be able to finally eat grass
+
 64
-00:03:47,150 --> 00:03:51,672
-And now, theoretically, we should be able to finally eat grass, yes
+00:03:52,600 --> 00:03:55,566
+Yes, we no longer need food, we can simply eat grass
 
 65
-00:03:52,610 --> 00:03:55,576
-We no longer need food, we can simply eat grass
-
-66
-00:03:56,526 --> 00:04:01,464
+00:03:56,500 --> 00:04:01,433
 And that made me wonder, what other cool genes could weird mobs have inside them?
 
-67
-00:04:02,766 --> 00:04:06,240
+66
+00:04:02,766 --> 00:04:06,233
 Turns out we can also fly like a bat, have the night vision
 
-68
-00:04:06,850 --> 00:04:08,530
+67
+00:04:06,833 --> 00:04:08,800
 have the no fall damage of a chicken
 
-69
-00:04:08,530 --> 00:04:11,073
+68
+00:04:09,200 --> 00:04:11,033
 have the water breathing of a squid
 
-70
-00:04:11,470 --> 00:04:13,048
+69
+00:04:11,466 --> 00:04:13,033
 and infinite milk like a cow
 
-71
-00:04:13,838 --> 00:04:16,728
+70
+00:04:13,833 --> 00:04:16,700
 And I think we should be really careful when working on this stuff
 
-72
-00:04:17,038 --> 00:04:20,312
+71
+00:04:17,033 --> 00:04:20,300
 because if you're not careful, stuff could run out of your lab
 
-73
-00:04:21,326 --> 00:04:22,616
+72
+00:04:21,300 --> 00:04:22,566
 But that gave me an idea
 
-74
-00:04:23,022 --> 00:04:27,399
+73
+00:04:23,000 --> 00:04:27,366
 maybe we can actually help those poor creeps from their weird condition
 
-75
-00:04:28,205 --> 00:04:32,880
+74
+00:04:28,200 --> 00:04:32,866
 and indeed, it turns out they were affected by a genetic condition called Explode Yourself
 
-76
-00:04:34,010 --> 00:04:38,872
+75
+00:04:34,000 --> 00:04:38,833
 and after a lot of work, we managed to isolate and produce an antigen of Explode Yourself
 
-77
-00:04:39,310 --> 00:04:42,168
+76
+00:04:39,300 --> 00:04:42,133
 This should create a vaccine for those poor creatures
 
-78
-00:04:42,830 --> 00:04:46,744
+77
+00:04:42,800 --> 00:04:46,700
 Anyways, the real objective of this modpack is to actually explore the space
 
-79
-00:04:47,750 --> 00:04:50,663
+78
+00:04:48,066 --> 00:04:50,633
 But after looking at it again
 
-80
-00:04:51,368 --> 00:04:55,451
+79
+00:04:51,366 --> 00:04:55,433
 I'm just thinking I already did enough rockets in GTNH
 
-81
-00:04:56,142 --> 00:05:00,761
+80
+00:04:56,133 --> 00:05:00,733
 and just making this stuff again
 
-82
-00:05:02,318 --> 00:05:07,416
+81
+00:05:02,300 --> 00:05:07,366
 I think I'd rather simply follow the example that that creep gave us
 
+82
+00:05:08,066 --> 00:05:10,100
+and just
+
 83
-00:05:08,078 --> 00:05:11,576
-and just do that
+00:05:11,033 --> 00:05:11,533
+do that
 
 84
-00:05:11,918 --> 00:05:12,300
+00:05:11,900 --> 00:05:12,266
 Wait...
 
 85
-00:05:16,814 --> 00:05:17,208
+00:05:16,800 --> 00:05:17,166
 Bye bye
+
