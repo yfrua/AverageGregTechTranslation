@@ -1,0 +1,2472 @@
+1
+00:00:09,166 --> 00:00:12,280
+Hello employees, and welcome to the HamCorp training manual
+
+2
+00:00:12,942 --> 00:00:14,420
+This is GregTech: New Horizons
+
+3
+00:00:14,420 --> 00:00:18,648
+and today I would like to solve a major obstacle in the early game... hunger
+
+4
+00:00:19,438 --> 00:00:22,840
+Our analysts found that while building the factory at the end of last episode
+
+5
+00:00:23,118 --> 00:00:26,424
+I spent an unacceptably large amount of time collecting and eating food
+
+6
+00:00:26,990 --> 00:00:29,210
+This is a critical bottleneck in HamCorp's productivity
+
+7
+00:00:29,470 --> 00:00:31,224
+and we have been ordered to address this
+
+8
+00:00:31,726 --> 00:00:32,152
+Let's begin
+
+9
+00:00:36,782 --> 00:00:39,768
+In order to solve hunger today, we will be making the healing axe
+
+10
+00:00:40,110 --> 00:00:42,360
+This is an item that restores your hunger as you hold it
+
+11
+00:00:42,574 --> 00:00:43,710
+and there are two ways to get it
+
+12
+00:00:43,982 --> 00:00:46,690
+One is by completing this quest, which needs a bit of exploration
+
+13
+00:00:46,690 --> 00:00:49,310
+because I need tropical gardens, I need water gardens
+
+14
+00:00:49,510 --> 00:00:52,888
+I also need a little bit of progression to get nether gardens
+
+15
+00:00:53,102 --> 00:00:56,056
+and then it's a bunch of crafting to get a bunch of different foods
+
+16
+00:00:56,686 --> 00:00:59,928
+The other way to get the healing axe is also exploration-based
+
+17
+00:01:00,846 --> 00:01:02,456
+and I will be looking for loot games
+
+18
+00:01:02,958 --> 00:01:05,176
+This was one of them, we did this in episode one
+
+19
+00:01:05,582 --> 00:01:07,653
+While I was digging, JourneyMap mapped out another one
+
+20
+00:01:07,820 --> 00:01:09,432
+So here's one, I'll go get that
+
+21
+00:01:09,966 --> 00:01:12,216
+There's probably more if I look around on this map
+
+22
+00:01:12,590 --> 00:01:13,752
+I haven't looked too closely yet
+
+23
+00:01:14,190 --> 00:01:16,408
+We'll be doing that as we travel for the gardens
+
+24
+00:01:16,878 --> 00:01:18,700
+And as part of making some of these foods
+
+25
+00:01:18,700 --> 00:01:21,752
+I need some... extra special things to look out for
+
+26
+00:01:22,222 --> 00:01:24,056
+Burning blossoms, which spawn in the nether
+
+27
+00:01:24,622 --> 00:01:27,032
+Blue orchids, which are just flowers that spawn in the world
+
+28
+00:01:27,438 --> 00:01:30,200
+And lavender, which spawns in a lavender fields biome
+
+29
+00:01:30,606 --> 00:01:33,400
+So we have a lot of things to look out for while exploring today
+
+30
+00:01:33,614 --> 00:01:34,936
+Oh, and coconuts
+
+31
+00:01:35,566 --> 00:01:37,304
+Remember, I mentioned this in episode one
+
+32
+00:01:37,838 --> 00:01:38,680
+We need coconuts
+
+33
+00:01:38,990 --> 00:01:42,020
+We're also going to have to set up a farm somewhere here, pretty big one
+
+34
+00:01:42,206 --> 00:01:45,528
+I think that will be a nice, pretty farm, like an actual build
+
+35
+00:01:45,774 --> 00:01:48,060
+which is maybe gonna suck a little bit without food
+
+36
+00:01:48,060 --> 00:01:49,360
+but... we'll see what happens
+
+37
+00:01:49,526 --> 00:01:51,704
+maybe I get the healing axe from the loot games first
+
+38
+00:01:51,982 --> 00:01:54,520
+Now, let me get my adventuring setup ready
+
+39
+00:01:54,720 --> 00:01:56,960
+I'll try to scrounge up some food, whatever I can
+
+40
+00:01:57,360 --> 00:01:58,306
+repair my tools
+
+41
+00:01:58,900 --> 00:02:01,060
+uh, organize my inventory, maybe make a backpack
+
+42
+00:02:01,686 --> 00:02:02,744
+this kind of backpack
+
+43
+00:02:03,342 --> 00:02:05,262
+This needs five tanned leather, it's fine though
+
+44
+00:02:05,442 --> 00:02:07,660
+Um, and also, I don't think I ever mentioned this
+
+45
+00:02:07,660 --> 00:02:09,720
+but you see these slots, they're pinned
+
+46
+00:02:10,158 --> 00:02:13,048
+You can pin slots in your inventory by Control middle-clicking
+
+47
+00:02:13,646 --> 00:02:17,048
+And what this does is anything that is in a pinned slot
+
+48
+00:02:18,094 --> 00:02:19,480
+isn't affected when you sort
+
+49
+00:02:21,038 --> 00:02:25,464
+nor is it affected when you space-click things to put them into an inventory
+
+50
+00:02:26,222 --> 00:02:27,928
+This stayed here, pretty handy
+
+51
+00:02:28,334 --> 00:02:31,448
+One really, really powerful early-game food you can make
+
+52
+00:02:31,758 --> 00:02:36,824
+requires mushrooms, dough, spinach, and mince meat or raw beef
+
+53
+00:02:37,614 --> 00:02:39,256
+Mince meat can be made from any kind of meat
+
+54
+00:02:39,566 --> 00:02:40,984
+Dough can be made from flour
+
+55
+00:02:41,422 --> 00:02:43,224
+and you get flour from grinding up wheat
+
+56
+00:02:43,822 --> 00:02:45,540
+You can then throw the flour into the cauldron
+
+57
+00:02:45,540 --> 00:02:47,480
+to convert it all into dough at once
+
+58
+00:02:47,662 --> 00:02:49,900
+Once you have that, you just combine these four items
+
+59
+00:02:49,900 --> 00:02:51,320
+and you get Beef Wellingtons
+
+60
+00:02:52,046 --> 00:02:54,600
+These are insanely cheap and insanely strong
+
+61
+00:02:54,600 --> 00:02:55,608
+Look at that hunger bar
+
+62
+00:02:56,142 --> 00:02:57,340
+Here, let me turn up the UI size
+
+63
+00:02:57,340 --> 00:02:58,712
+Look at that hunger bar
+
+64
+00:03:00,494 --> 00:03:00,888
+Beautiful
+
+65
+00:03:02,392 --> 00:03:02,792
+Nice
+
+66
+00:03:03,142 --> 00:03:04,142
+Super spacious
+
+67
+00:03:04,392 --> 00:03:06,648
+You can rename the backpack by Shift right-clicking
+
+68
+00:03:06,990 --> 00:03:09,742
+And you can equip this backpack by binding the keybind
+
+69
+00:03:09,942 --> 00:03:11,544
+and then holding Shift and pressing that keybind
+
+70
+00:03:13,902 --> 00:03:16,408
+You can also set certain things to be picked up automatically
+
+71
+00:03:16,718 --> 00:03:18,392
+And once this is in the backpack slot
+
+72
+00:03:18,766 --> 00:03:20,760
+you can press that same keybind without Shift
+
+73
+00:03:21,966 --> 00:03:22,968
+to open your backpack
+
+74
+00:03:23,182 --> 00:03:24,856
+You can also just see it in your inventory
+
+75
+00:03:25,774 --> 00:03:26,522
+which I think is new
+
+76
+00:03:26,692 --> 00:03:27,352
+That's pretty awesome though
+
+77
+00:03:27,630 --> 00:03:29,642
+I think we are now ready to go
+
+78
+00:03:29,822 --> 00:03:31,864
+I just need to take a quick nap, and then we're good
+
+79
+00:04:24,206 --> 00:04:27,160
+I have to welcome you back from the time lapse with terrible news
+
+80
+00:04:28,302 --> 00:04:29,112
+Hans is dead
+
+81
+00:04:29,646 --> 00:04:33,496
+We fell into some quicksand, and he died while I was trying to dig him out
+
+82
+00:04:34,318 --> 00:04:35,640
+At least I have the saddle
+
+83
+00:04:36,366 --> 00:04:40,568
+We managed to find some blue orchids along the way, near the wizard's tower
+
+84
+00:04:41,006 --> 00:04:43,380
+There are even more if I need more, and I think I do need more
+
+85
+00:04:43,380 --> 00:04:44,888
+so I'll pick them up on the way back
+
+86
+00:04:45,486 --> 00:04:49,040
+But now I am looking for coconuts, I am looking for water gardens
+
+87
+00:04:49,040 --> 00:04:52,632
+I am looking for tropical gardens, and I'm looking for desert gardens
+
+88
+00:04:53,486 --> 00:04:56,824
+Well, I couldn't save Hans, but I can probably save the sheep
+
+89
+00:04:58,190 --> 00:04:58,648
+You're free to go
+
+90
+00:05:04,590 --> 00:05:06,808
+You can't make this shit up — mm, some tropical gardens
+
+91
+00:05:07,886 --> 00:05:08,472
+Oh my god
+
+92
+00:05:09,454 --> 00:05:12,248
+It's Hans the Second, with better stats
+
+93
+00:05:12,782 --> 00:05:17,816
+Remember, employee, that you too are easily replaced and completely expendable
+
+94
+00:05:18,574 --> 00:05:20,600
+Also found my first desert gardens
+
+95
+00:05:20,878 --> 00:05:25,048
+These are annoyingly similar in appearance to the tiny cacti
+
+96
+00:05:25,774 --> 00:05:27,763
+Aha, here are some more blue orchids
+
+97
+00:05:27,930 --> 00:05:28,984
+I'll just get them here
+
+98
+00:05:29,870 --> 00:05:31,256
+Just a man and his horse
+
+99
+00:05:32,366 --> 00:05:33,336
+Out in the west
+
+100
+00:05:33,550 --> 00:05:34,712
+Wait, I am actually west
+
+101
+00:05:35,342 --> 00:05:36,312
+I went way west
+
+102
+00:05:37,646 --> 00:05:38,552
+I got a water garden
+
+103
+00:05:38,926 --> 00:05:39,720
+Oh my god, finally
+
+104
+00:05:39,900 --> 00:05:41,176
+Coconut! I found coconut
+
+105
+00:05:41,870 --> 00:05:44,300
+Now I think the only thing I don't have yet is lavender
+
+106
+00:05:44,300 --> 00:05:47,200
+and this does spawn in a Lavender Fields biome
+
+107
+00:05:47,950 --> 00:05:50,744
+If you feel like looking for that is a little bit of a headache
+
+108
+00:05:51,086 --> 00:05:53,240
+you can make a Nature's Compass and find it that way
+
+109
+00:05:53,550 --> 00:05:56,984
+And actually I probably should have mentioned this a while ago, but for all of these gardens
+
+110
+00:05:57,646 --> 00:06:00,184
+you can purchase loot bags to get gardens
+
+111
+00:06:01,006 --> 00:06:04,120
+You just need to make a Vending Machine, and you need to do this quest
+
+112
+00:06:04,334 --> 00:06:06,648
+Now the last thing I need is lavender, like I mentioned
+
+113
+00:06:07,086 --> 00:06:09,940
+and luckily, I think I know where to find some
+
+114
+00:06:09,940 --> 00:06:12,920
+and it's pretty close to home, so I'm actually going to start going back
+
+115
+00:06:13,294 --> 00:06:16,696
+but along the way, I'm going to do things like loot structures and so on
+
+116
+00:06:16,878 --> 00:06:19,960
+and I'm also going to look for loot games, and let me show you how to do that now
+
+117
+00:06:20,238 --> 00:06:20,952
+Stay here, Hans
+
+118
+00:06:21,454 --> 00:06:22,660
+I'm going to dig down to about
+
+119
+00:06:23,580 --> 00:06:25,048
+Y55, 54-ish
+
+120
+00:06:25,678 --> 00:06:28,824
+set my JourneyMap settings, specifically Cartography
+
+121
+00:06:29,326 --> 00:06:33,720
+to have Reveal Shape Square, Cave Min Distance 12, and Cave Max Distance 12
+
+122
+00:06:34,030 --> 00:06:36,120
+I'm also going to turn on Always Map Caves
+
+123
+00:06:36,462 --> 00:06:40,248
+and now, as long as I can't see the sky, like this
+
+124
+00:06:40,750 --> 00:06:42,712
+JourneyMap will show me—oh, there's one right there
+
+125
+00:06:43,150 --> 00:06:45,640
+JourneyMap will show me underground generation
+
+126
+00:06:46,230 --> 00:06:47,800
+which in this case is a...
+
+127
+00:06:48,280 --> 00:06:51,480
+This is insane, there's one in—literally in the chunk over
+
+128
+00:06:52,142 --> 00:06:54,520
+Okay, cool, let's do some minesweeper on the way back
+
+129
+00:07:00,210 --> 00:07:02,800
+And for loot, oh my god, two diamond chests
+
+130
+00:07:03,730 --> 00:07:05,816
+ingot mold, block mold
+
+131
+00:07:06,958 --> 00:07:09,016
+three reinforcement modifiers, TNT
+
+132
+00:07:09,646 --> 00:07:11,544
+iron tank valve—this is insane
+
+133
+00:07:11,854 --> 00:07:15,224
+some barrels, some drawers, some copper plates, lead casing—oh my god
+
+134
+00:07:16,558 --> 00:07:17,912
+Oh, Division Sigil, okay
+
+135
+00:07:18,478 --> 00:07:21,784
+This is one of the two items I needed to make the Healing Axe
+
+136
+00:07:22,094 --> 00:07:24,984
+the other being an enchantment table, which I can also get from LootGames
+
+137
+00:07:25,358 --> 00:07:29,688
+or I can get from the Wizard's Tower on the way back
+
+138
+00:07:30,062 --> 00:07:32,720
+I don't know, I—I don't have a lot of space, so I'll have to think about it
+
+139
+00:07:32,720 --> 00:07:35,160
+but cool, this is—this is half the work done
+
+140
+00:07:35,790 --> 00:07:37,700
+All right, here we are at the Wizard's Tower
+
+141
+00:07:37,960 --> 00:07:40,344
+Let's see if I can find an enchantment table
+
+142
+00:07:41,230 --> 00:07:43,576
+You can use JourneyMap to find this a lot easier here
+
+143
+00:07:44,014 --> 00:07:46,170
+Let me, uh, make my way down a little bit
+
+144
+00:07:46,542 --> 00:07:47,928
+and light it up and make it safe
+
+145
+00:07:48,142 --> 00:07:51,990
+Now, I don't think the enchantment table spawns on this first level
+
+146
+00:07:51,990 --> 00:07:54,552
+I think we actually have to go down a little bit more
+
+147
+00:07:55,854 --> 00:07:58,520
+which normally you go through the dungeon and you find the stairs
+
+148
+00:07:58,520 --> 00:08:00,312
+I'm not doing all that, I'm just going down
+
+149
+00:08:00,910 --> 00:08:02,080
+And in fact, I think I found it
+
+150
+00:08:02,310 --> 00:08:04,028
+so on the map it looks like this
+
+151
+00:08:04,240 --> 00:08:06,860
+it's this little purple kind of plus shape
+
+152
+00:08:06,860 --> 00:08:08,880
+and the enchantment table is right at the center
+
+153
+00:08:08,880 --> 00:08:10,460
+so I'm just going to dig my way towards that
+
+154
+00:08:10,460 --> 00:08:14,800
+because I'm not really equipped to—to deal with this dungeon properly
+
+155
+00:08:14,800 --> 00:08:17,656
+so I will just cheese my way towards it
+
+156
+00:08:17,998 --> 00:08:18,616
+Ow, what?
+
+157
+00:08:19,886 --> 00:08:21,304
+And there it is, right there
+
+158
+00:08:24,078 --> 00:08:25,128
+Okay, okay, I'll check the chest
+
+159
+00:08:26,498 --> 00:08:28,508
+Ooh, that's actually a lot of lapis, um...
+
+160
+00:08:28,758 --> 00:08:30,648
+and I can carry that in my backpacks
+
+161
+00:08:32,168 --> 00:08:32,824
+This might work out
+
+162
+00:08:33,774 --> 00:08:34,928
+And a second fortune book
+
+163
+00:08:35,098 --> 00:08:37,038
+Okay, actually I need that
+
+164
+00:08:37,398 --> 00:08:38,424
+Okay, cool, let's leave
+
+165
+00:08:39,374 --> 00:08:39,896
+(Make it) easy
+
+166
+00:08:40,802 --> 00:08:42,904
+Not gonna linger here any longer than I need to
+
+167
+00:08:43,342 --> 00:08:44,216
+And we're back home
+
+168
+00:08:44,718 --> 00:08:45,176
+Nice
+
+169
+00:08:45,418 --> 00:08:48,280
+Having both the division sigil and the enchantment table
+
+170
+00:08:48,494 --> 00:08:50,510
+is kind of as good as having a healing axe
+
+171
+00:08:50,510 --> 00:08:53,464
+I just need to do the actual ritual to activate the sigil
+
+172
+00:08:53,978 --> 00:08:55,768
+and then I can just craft myself a healing axe
+
+173
+00:08:56,268 --> 00:08:57,988
+But, um...
+
+174
+00:08:58,518 --> 00:09:00,536
+I've kind of been bitten by the Minesweeper bug
+
+175
+00:09:01,108 --> 00:09:04,056
+I'm gonna go do a bunch of Minesweeper until I can't handle it anymore
+
+176
+00:09:04,618 --> 00:09:07,192
+I'll be back when that's done and we can sift through all of the loot
+
+177
+00:09:07,558 --> 00:09:09,028
+I think I'm gonna stream that
+
+178
+00:09:09,028 --> 00:09:11,598
+so if you'd like to actually watch the Minesweeper happen
+
+179
+00:09:11,598 --> 00:09:12,696
+you can watch the VOD
+
+180
+00:09:15,218 --> 00:09:16,758
+Now that was a fun stream
+
+181
+00:09:16,758 --> 00:09:18,508
+and that was a lot of Minesweeper
+
+182
+00:09:18,508 --> 00:09:21,558
+I did like, I want to say, seven or eight Minesweepers
+
+183
+00:09:21,738 --> 00:09:23,848
+It was a lot, and we got some really good stuff
+
+184
+00:09:24,158 --> 00:09:26,296
+But first, Hans has been named
+
+185
+00:09:27,518 --> 00:09:27,978
+Hans
+
+186
+00:09:28,818 --> 00:09:30,058
+and let's go through the loot
+
+187
+00:09:30,438 --> 00:09:32,008
+First of all, the first thing I want to say
+
+188
+00:09:32,418 --> 00:09:34,040
+this is absolutely insane
+
+189
+00:09:34,658 --> 00:09:36,718
+I got an enchantment table and a division sigil
+
+190
+00:09:36,718 --> 00:09:38,552
+in the same chest from the same loot game
+
+191
+00:09:38,938 --> 00:09:40,920
+This is not the first time this has happened to me either
+
+192
+00:09:41,398 --> 00:09:42,440
+This happened to me in season one
+
+193
+00:09:42,440 --> 00:09:45,112
+before I understood the importance of these items
+
+194
+00:09:45,390 --> 00:09:46,712
+You can go back and look at it if you want
+
+195
+00:09:47,098 --> 00:09:48,216
+but that's crazy
+
+196
+00:09:48,846 --> 00:09:49,818
+That's actually just crazy
+
+197
+00:09:49,818 --> 00:09:51,858
+Anyway, besides that, some of the more notable things
+
+198
+00:09:51,858 --> 00:09:54,428
+I got a copter pack, which is good for flight
+
+199
+00:09:54,428 --> 00:09:55,640
+slimy saplings
+
+200
+00:09:55,938 --> 00:09:58,858
+a dolly, which lets me pick up and transport chests
+
+201
+00:09:59,098 --> 00:10:00,536
+while retaining their contents
+
+202
+00:10:00,818 --> 00:10:01,998
+three more diamond chests
+
+203
+00:10:02,358 --> 00:10:03,138
+some LV parts
+
+204
+00:10:03,138 --> 00:10:05,528
+some MV parts, item conduits
+
+205
+00:10:05,902 --> 00:10:08,502
+burning blossom, which I didn't know could appear in LootGames
+
+206
+00:10:08,882 --> 00:10:10,922
+But sadly, I need 20, so this isn't enough
+
+207
+00:10:11,222 --> 00:10:14,072
+and I need to get nether gardens anyway, so I still need to go to the nether
+
+208
+00:10:14,318 --> 00:10:16,462
+silky jewel to put silk touch on some tools
+
+209
+00:10:16,814 --> 00:10:17,656
+alvearies
+
+210
+00:10:18,022 --> 00:10:20,702
+I need a few more blocks to actually make an alveary
+
+211
+00:10:20,742 --> 00:10:23,602
+but this could be a really easy way to get an early alveary
+
+212
+00:10:24,102 --> 00:10:27,082
+four brewing stands, eight large aluminum fluid cells
+
+213
+00:10:27,322 --> 00:10:28,582
+a whole bunch of molds
+
+214
+00:10:28,822 --> 00:10:30,382
+uh, vishrooms for magic
+
+215
+00:10:30,722 --> 00:10:32,302
+a maple sapling, which I think I need
+
+216
+00:10:32,582 --> 00:10:35,192
+for the healing axe quest, so I'm gonna go plant that
+
+217
+00:10:35,502 --> 00:10:37,462
+Overall, a whole bunch of really good stuff
+
+218
+00:10:38,462 --> 00:10:39,902
+Do LootGames, they're worth your time
+
+219
+00:10:40,422 --> 00:10:43,582
+but they stop being worth your time around LV or probably MV
+
+220
+00:10:43,962 --> 00:10:44,792
+Now, to continue
+
+221
+00:10:45,422 --> 00:10:47,642
+like I mentioned a second ago, I need nether gardens
+
+222
+00:10:47,642 --> 00:10:49,442
+which means I need to go to the nether
+
+223
+00:10:49,642 --> 00:10:51,842
+We can do that now, let's make a flint and steel
+
+224
+00:10:56,366 --> 00:10:57,848
+The nether is a dangerous place
+
+225
+00:10:58,542 --> 00:11:00,762
+and I have a pretty nice spawn
+
+226
+00:11:01,362 --> 00:11:04,056
+I've spawned onto a fortress, which is kind of insane
+
+227
+00:11:04,402 --> 00:11:05,562
+I don't want to stay here too long
+
+228
+00:11:05,562 --> 00:11:07,082
+There's lots to do in the nether
+
+229
+00:11:07,102 --> 00:11:10,662
+but I'm just after nether gardens, so I'm gonna look for those
+
+230
+00:11:10,990 --> 00:11:13,208
+Also gonna get the rest of my burning blossoms
+
+231
+00:11:13,662 --> 00:11:15,802
+Don't punch them directly because it'll set you on fire
+
+232
+00:11:15,802 --> 00:11:17,022
+but break the block below it
+
+233
+00:11:18,722 --> 00:11:21,022
+The first of at least nine nether gardens
+
+234
+00:11:22,402 --> 00:11:22,936
+Ow, what the...
+
+235
+00:11:24,182 --> 00:11:24,888
+hell is this?
+
+236
+00:11:25,462 --> 00:11:25,982
+This is new
+
+237
+00:11:26,642 --> 00:11:27,922
+A phantom, I've never seen that before
+
+238
+00:11:28,622 --> 00:11:29,962
+All the gardens are done
+
+239
+00:11:29,962 --> 00:11:32,984
+All that's left is to actually craft the food
+
+240
+00:11:33,322 --> 00:11:35,022
+This is a bigger task than it sounds like
+
+241
+00:11:35,182 --> 00:11:37,442
+because I'm gonna need so much bone meal
+
+242
+00:11:37,806 --> 00:11:40,782
+I've also gathered up a whole bunch of things that I need
+
+243
+00:11:41,122 --> 00:11:42,502
+for the next big building
+
+244
+00:11:43,374 --> 00:11:45,070
+And there's a lot of terraforming that needs to happen
+
+245
+00:11:45,070 --> 00:11:48,408
+and surprisingly, I had more than enough dirt
+
+246
+00:11:48,750 --> 00:11:50,230
+There's even more left in my chests
+
+247
+00:11:50,410 --> 00:11:52,888
+That's crazy, but I guess it's not that surprising
+
+248
+00:11:53,166 --> 00:11:55,710
+But before I do that, I would like to do a couple of things
+
+249
+00:11:56,294 --> 00:12:00,088
+So first of all, I would like to put this Silky Jewel on my excavator
+
+250
+00:12:00,334 --> 00:12:03,160
+which means I need to go digging somewhere just to level this up
+
+251
+00:12:03,470 --> 00:12:07,530
+Only problem is I have no idea what would be useful for me to dig up
+
+252
+00:12:07,894 --> 00:12:09,944
+So, I don't know, I'll figure something out
+
+253
+00:12:10,190 --> 00:12:13,144
+Secondly, I am still missing all the deepslate that I need
+
+254
+00:12:14,062 --> 00:12:16,534
+The only deepslate I have is 28 slabs
+
+255
+00:12:16,974 --> 00:12:19,480
+So... I need quite a bit more
+
+256
+00:12:19,854 --> 00:12:20,696
+So I'm gonna go mining
+
+257
+00:12:21,070 --> 00:12:22,614
+Uh, and I'm gonna use this opportunity
+
+258
+00:12:22,614 --> 00:12:26,354
+to also gather a whole bunch of iron, copper, and tin if I can
+
+259
+00:12:26,594 --> 00:12:29,454
+Hopefully I can find veins that are spawned in the deepslate layers
+
+260
+00:12:29,774 --> 00:12:33,624
+and I will start processing these into bronze, into iron and steel
+
+261
+00:12:33,966 --> 00:12:35,096
+That'll be very useful soon
+
+262
+00:12:35,438 --> 00:12:38,424
+And one more thing I would like to do is to make a crossbow
+
+263
+00:12:38,638 --> 00:12:43,288
+I'm not sure if I actually need to make a wooden crossbow exactly to finish this quest
+
+264
+00:12:43,886 --> 00:12:45,048
+But I might, so I guess I will
+
+265
+00:12:45,654 --> 00:12:48,280
+Um, but crossbows are kind of the best weapon in the game
+
+266
+00:12:48,814 --> 00:12:52,280
+At least they were in 2.7, and I believe they still are in 2.9
+
+267
+00:12:52,654 --> 00:12:56,536
+And the ritual we're going to do that involves the Division Sigil and enchantment table
+
+268
+00:12:57,038 --> 00:12:58,712
+is going to spawn a whole bunch of mobs
+
+269
+00:12:59,022 --> 00:13:01,054
+Not only that, it's going to spawn Cursed Earth
+
+270
+00:13:01,334 --> 00:13:02,654
+which spawns even more mobs
+
+271
+00:13:02,958 --> 00:13:04,714
+and I need to gather some of this Cursed Earth
+
+272
+00:13:04,954 --> 00:13:06,936
+and that's what I actually wanted the Silky Jewel for
+
+273
+00:13:07,246 --> 00:13:09,464
+So a couple of just minor tasks to do
+
+274
+00:13:09,870 --> 00:13:14,392
+leveling up the excavator, gathering some deepslate and ores, and preparing for combat
+
+275
+00:13:14,830 --> 00:13:17,112
+I also have to make bolts, but we'll talk about that in a sec
+
+276
+00:13:17,422 --> 00:13:22,360
+Once all that is done, I would like to do the building first and then the ritual
+
+277
+00:13:22,766 --> 00:13:26,360
+Because if you're cool, you get your first Healing Axe from the quest
+
+278
+00:13:26,950 --> 00:13:27,896
+So, yeah
+
+279
+00:13:28,238 --> 00:13:29,432
+Oh, and one more thing
+
+280
+00:13:29,742 --> 00:13:30,904
+I need to go back to the nether
+
+281
+00:13:32,302 --> 00:13:34,968
+I need bones, and bone blocks spawn in the nether
+
+282
+00:13:35,214 --> 00:13:37,940
+I need a ton of bones, a ton of bone meal
+
+283
+00:13:37,940 --> 00:13:40,216
+so I can do the quest really quickly instead of having to wait
+
+284
+00:13:40,654 --> 00:13:41,592
+Let's get to work
+
+285
+00:13:41,998 --> 00:13:45,080
+Now that I think about it, the most efficient way for me to level up this excavator
+
+286
+00:13:45,080 --> 00:13:47,352
+is to also do the terraforming for the build
+
+287
+00:13:47,694 --> 00:13:49,176
+so I guess I may as well start doing that
+
+288
+00:13:49,454 --> 00:13:52,520
+I've had a lot of questions about how I go from my creative build
+
+289
+00:13:52,520 --> 00:13:55,384
+into my actual survival build, so I will show you how to do that
+
+290
+00:13:55,822 --> 00:14:00,540
+This is what I'm going to do until I get access to probably at least building wands
+
+291
+00:14:00,540 --> 00:14:03,064
+but more likely until I get Matter Manipulators
+
+292
+00:14:03,310 --> 00:14:05,540
+and all I'm gonna do is, first of all
+
+293
+00:14:05,540 --> 00:14:08,280
+I make my house, right, in creative mode
+
+294
+00:14:08,280 --> 00:14:10,136
+or in, uh, in the creative test world
+
+295
+00:14:10,478 --> 00:14:12,880
+and then I make a blueprint out of it
+
+296
+00:14:14,382 --> 00:14:16,568
+encasing the whole area, something like this
+
+297
+00:14:17,102 --> 00:14:21,880
+So everything inside of this red to blue cube is saved
+
+298
+00:14:22,126 --> 00:14:24,568
+All I have to do is type in a name for the schematic and click save
+
+299
+00:14:24,942 --> 00:14:25,940
+Obviously I'm not going to do that for this
+
+300
+00:14:25,940 --> 00:14:29,880
+but I'm not sure what the default keybinds are for these three screens
+
+301
+00:14:30,062 --> 00:14:32,600
+There's the making a schematic, loading a schematic
+
+302
+00:14:32,780 --> 00:14:34,648
+and manipulating a schematic
+
+303
+00:14:34,862 --> 00:14:37,944
+They're all part of the Schematica mod, so you can check the controls for that
+
+304
+00:14:38,190 --> 00:14:41,592
+So I make my schematic, save it, I load the schematic in survival
+
+305
+00:14:42,062 --> 00:14:43,896
+which in this case is Farmer Phil's
+
+306
+00:14:44,558 --> 00:14:48,220
+You may need to move the schematic around to line up with your world
+
+307
+00:14:48,220 --> 00:14:49,240
+which I've already done here
+
+308
+00:14:49,240 --> 00:14:51,768
+So everything is aligned, everything is where it's supposed to be
+
+309
+00:14:52,654 --> 00:14:53,840
+Bit of a spoiler alert, I guess
+
+310
+00:14:54,400 --> 00:14:57,620
+But once you have everything, first of all, you can click materials here
+
+311
+00:14:57,620 --> 00:14:59,340
+This gives you a whole list of things you need
+
+312
+00:14:59,340 --> 00:15:02,488
+It's a little buggy, um, it's not going to cover everything
+
+313
+00:15:02,670 --> 00:15:07,720
+It typically fails to account for ArchitectureCraft blocks and Forge Microblocks
+
+314
+00:15:07,720 --> 00:15:10,400
+so all of those I kind of have to just get myself
+
+315
+00:15:10,400 --> 00:15:13,720
+and count myself, which is very annoying, but it is what it is
+
+316
+00:15:13,902 --> 00:15:17,400
+And then you can, uh, flip it, you can rotate it, you can hide it
+
+317
+00:15:17,774 --> 00:15:20,216
+you can unload it, which is turning it off entirely
+
+318
+00:15:20,846 --> 00:15:22,008
+and if you turn on printer
+
+319
+00:15:22,766 --> 00:15:24,600
+Printer is what actually places blocks
+
+320
+00:15:24,926 --> 00:15:27,066
+Uh, I don't think I have any blocks to actually place
+
+321
+00:15:27,106 --> 00:15:30,584
+but if I did, it would start auto-placing blocks, uh, in a radius around me
+
+322
+00:15:31,310 --> 00:15:33,880
+and arguably that's cheating, and I agree
+
+323
+00:15:34,222 --> 00:15:36,000
+but it just looks so good in time lapses
+
+324
+00:15:36,000 --> 00:15:36,856
+I can't not do it
+
+325
+00:15:37,134 --> 00:15:40,216
+But once I get a Matter Manipulator, I think I could probably just
+
+326
+00:15:40,526 --> 00:15:44,056
+do all of this in the, in the main world instead of in a copy
+
+327
+00:15:44,334 --> 00:15:45,220
+So I'm gonna use this schematic
+
+328
+00:15:45,220 --> 00:15:48,126
+and I'm gonna start digging away blocks that don't match
+
+329
+00:15:48,126 --> 00:15:51,192
+So, blocks that are in red are the wrong block
+
+330
+00:15:51,534 --> 00:15:52,800
+Blue means this block is missing
+
+331
+00:15:52,800 --> 00:15:54,766
+This is what is supposed to be here
+
+332
+00:15:54,966 --> 00:15:57,528
+and purple means this block is not supposed to be here
+
+333
+00:15:58,318 --> 00:15:59,480
+means it's supposed to be air
+
+334
+00:16:00,782 --> 00:16:03,960
+So I'm gonna start digging away and I'll be back with a leveled-up shovel
+
+335
+00:16:30,616 --> 00:16:31,832
+Okay, that was uh...
+
+336
+00:16:33,310 --> 00:16:35,519
+less digging than I thought I would need to do
+
+337
+00:16:35,686 --> 00:16:37,166
+I think it's mostly placing dirt
+
+338
+00:16:37,326 --> 00:16:39,950
+Actually, it did get me about halfway to the level
+
+339
+00:16:39,950 --> 00:16:43,250
+So I guess I'll just go dig like gravel or something
+
+340
+00:16:43,250 --> 00:16:44,664
+I don't know, I'll go find something
+
+341
+00:16:45,740 --> 00:16:47,256
+Actually, how about this?
+
+342
+00:16:48,266 --> 00:16:51,526
+Binding the excavator with a diamond and a block of gold
+
+343
+00:16:51,726 --> 00:16:53,176
+gets me an extra modifier slot
+
+344
+00:16:54,862 --> 00:16:56,248
+You can only do this once per tool
+
+345
+00:16:56,750 --> 00:16:58,520
+and I'm gonna put silk touch on this
+
+346
+00:17:00,750 --> 00:17:02,140
+It wasn't a waste of my time to go digging
+
+347
+00:17:02,140 --> 00:17:04,440
+because... it's still closer to a level now
+
+348
+00:17:04,440 --> 00:17:06,000
+so I can put even more haste on it
+
+349
+00:17:06,862 --> 00:17:08,696
+But uh, yeah, free modifier slot
+
+350
+00:17:09,166 --> 00:17:10,392
+Now, let's make this crossbow
+
+351
+00:17:10,958 --> 00:17:12,216
+Bowstring made from string
+
+352
+00:17:12,782 --> 00:17:14,104
+crossbow body made from wood
+
+353
+00:17:14,638 --> 00:17:15,896
+crossbow limb made from wood
+
+354
+00:17:16,430 --> 00:17:18,776
+and a tough binding made from obsidian
+
+355
+00:17:19,342 --> 00:17:21,176
+Throw it all together and... crossbow
+
+356
+00:17:25,646 --> 00:17:28,640
+And now let's also make some bolts, for which I need a wooden tool rod
+
+357
+00:17:29,060 --> 00:17:30,220
+fletching made from feathers
+
+358
+00:17:30,552 --> 00:17:32,860
+And then, this is a bit of a weird step
+
+359
+00:17:32,860 --> 00:17:35,160
+but I need to melt down a little bit of iron
+
+360
+00:17:36,046 --> 00:17:38,200
+Actually, I have some Obzinite, which is nice
+
+361
+00:17:38,830 --> 00:17:39,830
+Hopefully that finishes the quest
+
+362
+00:17:39,830 --> 00:17:43,390
+If it doesn't, I'm just going to BQ admin force complete the quest
+
+363
+00:17:43,390 --> 00:17:47,864
+But... you get some molten metal, you pour it onto the tool rod
+
+364
+00:17:50,030 --> 00:17:52,600
+This will solidify, getting me a tipped bolt
+
+365
+00:17:53,006 --> 00:17:56,504
+which I can combine with the fletching to get Obzinite bolts
+
+366
+00:17:57,262 --> 00:17:58,023
+And that does finish the quest
+
+367
+00:17:58,190 --> 00:17:58,712
+Nice
+
+368
+00:17:59,630 --> 00:18:01,080
+So I guess this crossbow could have been better
+
+369
+00:18:01,646 --> 00:18:03,224
+In fact, let's make it better right now
+
+370
+00:18:03,630 --> 00:18:05,660
+I'm going to upgrade the crossbow in the following way
+
+371
+00:18:05,660 --> 00:18:07,992
+So first, I'm going to swap out the bowstring
+
+372
+00:18:08,654 --> 00:18:11,400
+with fiery bowstring, made from flamestring
+
+373
+00:18:11,400 --> 00:18:12,853
+which you can get in the nether by killing...
+
+374
+00:18:13,020 --> 00:18:15,352
+uh, I forget what they're called, but they're like spiders
+
+375
+00:18:15,726 --> 00:18:17,144
+Heatscar spiders, I think
+
+376
+00:18:17,742 --> 00:18:21,033
+Next, I'm going to look at my map for a slime island
+
+377
+00:18:21,200 --> 00:18:22,232
+which I see right here
+
+378
+00:18:22,894 --> 00:18:23,672
+I'm going to travel there
+
+379
+00:18:24,110 --> 00:18:24,984
+They look like this
+
+380
+00:18:25,262 --> 00:18:25,933
+They are pretty common
+
+381
+00:18:26,100 --> 00:18:28,312
+They're just floating islands made of slime
+
+382
+00:18:29,134 --> 00:18:31,150
+I'm definitely also going to get all this purple slime
+
+383
+00:18:31,150 --> 00:18:33,112
+because purple slime is very valuable
+
+384
+00:18:33,806 --> 00:18:36,935
+Because it can be centrifuged straight into rubber pulp
+
+385
+00:18:37,102 --> 00:18:38,008
+That's kind of a big deal
+
+386
+00:18:38,286 --> 00:18:39,270
+I'm going to get all the purple slime
+
+387
+00:18:39,430 --> 00:18:42,936
+I'm going to get as much slime from the trees and stuff as I can
+
+388
+00:18:43,406 --> 00:18:44,376
+And then I'll see you back home
+
+389
+00:18:46,670 --> 00:18:47,570
+I've said this so many times
+
+390
+00:18:47,570 --> 00:18:49,770
+I just cannot get enough of Distant Horizons
+
+391
+00:18:49,770 --> 00:18:52,750
+Just look at this, this is... this is a beautiful sunrise
+
+392
+00:18:52,750 --> 00:18:55,512
+Like... it's so good
+
+393
+00:18:56,014 --> 00:18:57,208
+I love Distant Horizons
+
+394
+00:18:57,902 --> 00:18:58,530
+Actually so good
+
+395
+00:18:58,530 --> 00:19:00,312
+Hey look, another slime island, you see that?
+
+396
+00:19:01,710 --> 00:19:02,498
+That's funny
+
+397
+00:19:02,498 --> 00:19:05,624
+I need, I believe, a total of 48 gelatinous slime
+
+398
+00:19:05,870 --> 00:19:07,850
+So I'm gonna grow some of these slimy saplings
+
+399
+00:19:07,850 --> 00:19:09,784
+which only grow on blue slime dirt
+
+400
+00:19:10,670 --> 00:19:12,728
+and also apparently can't be bonemealed
+
+401
+00:19:13,230 --> 00:19:15,608
+So I guess we'll look at the bolts in the meantime
+
+402
+00:19:15,982 --> 00:19:18,370
+Huh... unfortunately, those need slime trees too
+
+403
+00:19:18,370 --> 00:19:19,864
+So I might just hang out
+
+404
+00:19:20,270 --> 00:19:21,230
+I'll do some ore processing
+
+405
+00:19:21,390 --> 00:19:22,936
+I'll just wait for the slime trees to grow
+
+406
+00:19:23,502 --> 00:19:23,864
+I'll be back
+
+407
+00:19:26,122 --> 00:19:28,482
+All right, I have enough gelatinous slime and slimy saplings
+
+408
+00:19:28,530 --> 00:19:31,576
+but I do need to quickly make a Steam Extractor
+
+409
+00:19:32,046 --> 00:19:34,648
+'cause I need to convert the saplings into slime
+
+410
+00:19:34,862 --> 00:19:37,240
+so I can make slimy mud and then slime crystals
+
+411
+00:19:37,550 --> 00:19:38,808
+Should be pretty quick to craft, though
+
+412
+00:19:43,406 --> 00:19:45,140
+I think the bolts can't have their parts replaced
+
+413
+00:19:45,420 --> 00:19:47,080
+They just have to be made completely fresh
+
+414
+00:19:47,300 --> 00:19:49,112
+So, slime crystal tool rod
+
+415
+00:19:50,222 --> 00:19:54,360
+tipped with Obzinite, with slimeleaf fletching to make some new bolts
+
+416
+00:19:55,758 --> 00:19:58,520
+And this is the first place I'm actually gonna use the ball of moss
+
+417
+00:19:58,990 --> 00:20:00,152
+Gonna give it a modifier slot
+
+418
+00:20:01,646 --> 00:20:03,192
+and put a ball of moss on it for auto-repair
+
+419
+00:20:03,726 --> 00:20:05,880
+because the durability is the ammo count
+
+420
+00:20:06,286 --> 00:20:09,720
+So this just generates ammo until it's full, which is 87 bolts
+
+421
+00:20:10,478 --> 00:20:12,312
+And it goes into a bauble slot
+
+422
+00:20:12,718 --> 00:20:15,382
+The bolts are actually where you want to put all of your quartz
+
+423
+00:20:15,422 --> 00:20:17,880
+when you have modifier slots for more damage
+
+424
+00:20:18,382 --> 00:20:22,264
+And the crossbow is where you want to put redstone for haste, for faster reloading
+
+425
+00:20:22,702 --> 00:20:26,424
+And with my last four slime crystals, I'm gonna make a slime crossbow limb
+
+426
+00:20:26,894 --> 00:20:27,832
+I'm gonna replace this
+
+427
+00:20:29,522 --> 00:20:30,902
+And we have a volunteer
+
+428
+00:20:33,562 --> 00:20:34,322
+26 damage
+
+429
+00:20:35,742 --> 00:20:36,182
+That's quite a bit
+
+430
+00:20:36,782 --> 00:20:40,035
+And this is with, like, no quartz, no redstone
+
+431
+00:20:40,202 --> 00:20:43,102
+This thing becomes like a Gatling gun with enough redstone
+
+432
+00:20:43,120 --> 00:20:44,216
+It's actually insane
+
+433
+00:20:45,486 --> 00:20:48,152
+Now it is time for me to get the rest of the building materials
+
+434
+00:20:48,558 --> 00:20:50,648
+and it's time to put down the actual farmhouse
+
+435
+00:22:55,934 --> 00:22:57,752
+It ain't much, but it's honest work
+
+436
+00:23:00,238 --> 00:23:01,594
+Look at how nice the smoker looks
+
+437
+00:23:01,614 --> 00:23:02,904
+I could finally make some
+
+438
+00:23:03,118 --> 00:23:05,880
+It costs a bit of steel, it's not really worth making everywhere
+
+439
+00:23:05,880 --> 00:23:08,600
+but I just wanted to show off what it looks like, it's really nice
+
+440
+00:23:09,102 --> 00:23:11,096
+This building is mostly complete
+
+441
+00:23:11,278 --> 00:23:13,480
+Actually, all of these ice blocks are supposed to be water
+
+442
+00:23:13,480 --> 00:23:16,120
+so I guess I should, uh, probably break them
+
+443
+00:23:17,134 --> 00:23:20,216
+But the fields are tilled, the fields are irrigated
+
+444
+00:23:20,430 --> 00:23:22,200
+they are waiting for sowing season
+
+445
+00:23:22,798 --> 00:23:24,472
+which is any season at all
+
+446
+00:23:25,230 --> 00:23:26,968
+There are no seasons in GTNH, sadly
+
+447
+00:23:27,354 --> 00:23:31,608
+But one of the main things that's missing is the glass in these big window panes
+
+448
+00:23:31,982 --> 00:23:34,394
+Uh, glass is a little bit annoying to make
+
+449
+00:23:34,394 --> 00:23:37,592
+and also I want to make white stained glass, so I will do that when I can
+
+450
+00:23:38,318 --> 00:23:39,900
+I'm also missing candles here
+
+451
+00:23:39,900 --> 00:23:42,520
+because that needs a bit of Thaumcraft... uh oh
+
+452
+00:23:43,214 --> 00:23:47,672
+And this whole kitchen is completely non-functional
+
+453
+00:23:48,934 --> 00:23:50,194
+I need to make a bunch of kitchen blocks
+
+454
+00:23:50,214 --> 00:23:53,464
+which actually, now might be a good time to talk about that
+
+455
+00:23:53,806 --> 00:23:55,547
+In order to make the different things I need to make
+
+456
+00:23:55,714 --> 00:23:57,944
+I need to make a bunch of cooking utensils
+
+457
+00:23:58,158 --> 00:24:00,660
+I have some of it, like the mortar, soft mallets, and knives
+
+458
+00:24:00,820 --> 00:24:03,608
+but I need to make a skillet, I need to make a mixing bowl
+
+459
+00:24:03,854 --> 00:24:05,780
+I need to make a rolling pin, I need to make a pot
+
+460
+00:24:05,940 --> 00:24:07,128
+and I need to make a saucepan
+
+461
+00:24:07,394 --> 00:24:10,264
+Additionally, there's the Cooking for Blockheads mod
+
+462
+00:24:10,478 --> 00:24:12,935
+This quest is gated by a books quest
+
+463
+00:24:13,102 --> 00:24:14,720
+which is just to collect 12 books
+
+464
+00:24:14,900 --> 00:24:16,313
+I don't know why it's gated, but whatever
+
+465
+00:24:16,480 --> 00:24:17,304
+That's easy to do
+
+466
+00:24:17,678 --> 00:24:20,180
+And I'm gonna have to make a bunch of different cooking things
+
+467
+00:24:20,180 --> 00:24:24,480
+that, unfortunately, are kind of useless to me because of NEI auto crafting
+
+468
+00:24:24,640 --> 00:24:26,740
+The cooking table used to be really useful
+
+469
+00:24:26,740 --> 00:24:30,712
+because it allowed me to store stuff like in the kitchen cabinets and stuff
+
+470
+00:24:30,926 --> 00:24:32,020
+and then I just be able to craft
+
+471
+00:24:32,020 --> 00:24:36,056
+but NEI auto crafting completely shits on that and makes it pointless
+
+472
+00:24:36,462 --> 00:24:39,320
+And the sink, you may be familiar with the sink
+
+473
+00:24:39,534 --> 00:24:42,616
+from Cooking for Blockheads as a source of infinite water
+
+474
+00:24:42,830 --> 00:24:44,088
+In GTNH, it is not
+
+475
+00:24:44,270 --> 00:24:47,740
+so I've installed a Railcraft water tank as part of the chimney
+
+476
+00:24:47,740 --> 00:24:48,940
+it's hidden as part of the chimney
+
+477
+00:24:49,830 --> 00:24:52,632
+and there's a pipe leading down to provide the sink with water
+
+478
+00:24:53,070 --> 00:24:55,320
+You actually need to have plumbing, which is pretty cool
+
+479
+00:24:55,566 --> 00:24:57,930
+I'm gonna go craft up, uh, the rest of the kitchen blocks
+
+480
+00:24:57,930 --> 00:25:00,376
+I also still have to go collect the bones from the nether
+
+481
+00:25:00,942 --> 00:25:02,616
+so I can speedrun the crop growth
+
+482
+00:25:02,798 --> 00:25:04,536
+Oh, and I forgot to get lavender
+
+483
+00:25:04,782 --> 00:25:06,840
+We gotta go on one last journey with Hans
+
+484
+00:25:07,502 --> 00:25:09,816
+Hey, when did books get so hard to make? What the hell?
+
+485
+00:25:10,510 --> 00:25:12,344
+This looks new... well, I ain't doing all that
+
+486
+00:25:12,590 --> 00:25:13,368
+Let's go, Hans
+
+487
+00:25:13,998 --> 00:25:15,256
+Wait, where the fuck is Hans?
+
+488
+00:25:18,062 --> 00:25:18,648
+What the fu—
+
+489
+00:25:22,062 --> 00:25:25,752
+Now while Hans and I are out here looking for villages and for lavender fields
+
+490
+00:25:26,350 --> 00:25:28,600
+I figured I may as well do any loot games I find
+
+491
+00:25:28,782 --> 00:25:31,768
+and there happens to be one... right here
+
+492
+00:25:33,198 --> 00:25:34,264
+I love Minesweeper
+
+493
+00:25:34,670 --> 00:25:35,736
+Here's a lavender field
+
+494
+00:25:39,246 --> 00:25:41,368
+All right, I've been exploring for quite a while
+
+495
+00:25:41,550 --> 00:25:44,600
+I haven't found any villages with a ton of bookshelves
+
+496
+00:25:45,166 --> 00:25:47,416
+but brick houses have bookshelves
+
+497
+00:25:47,790 --> 00:25:51,800
+and you can sometimes kind of rarely get bookshelves from loot games
+
+498
+00:25:52,830 --> 00:25:55,064
+and by God, I have been doing a lot of loot games
+
+499
+00:25:55,278 --> 00:25:58,680
+So many loot games, and still, I only have two bookshelves
+
+500
+00:25:59,182 --> 00:25:59,960
+and five books
+
+501
+00:26:00,526 --> 00:26:02,584
+I am off by one book
+
+502
+00:26:02,926 --> 00:26:04,680
+I'm also looking for an Oblivion Frame
+
+503
+00:26:04,680 --> 00:26:08,056
+so if I can get that, then I'm totally done with loot games
+
+504
+00:26:08,366 --> 00:26:09,300
+but I still don't have it
+
+505
+00:26:10,574 --> 00:26:14,200
+Holy shit, bro, look at the... look at... oh my God
+
+506
+00:26:14,894 --> 00:26:17,848
+This is an amazing spot for a base... wow
+
+507
+00:26:19,470 --> 00:26:21,560
+Maybe I should have multiple bases, how about that?
+
+508
+00:26:22,190 --> 00:26:25,656
+God damn, man, I— I kind of almost regret building where I built
+
+509
+00:26:26,254 --> 00:26:27,064
+This is insane
+
+510
+00:26:28,142 --> 00:26:30,008
+I guess that's kind of the magic of Minecraft, though
+
+511
+00:26:30,446 --> 00:26:31,768
+There's always somewhere better
+
+512
+00:26:32,142 --> 00:26:35,064
+Well, no use, uh, beating myself up over it
+
+513
+00:26:35,950 --> 00:26:38,200
+I'm really thinking about this multiple bases idea
+
+514
+00:26:38,510 --> 00:26:39,416
+I think it could be really cool
+
+515
+00:26:39,982 --> 00:26:41,510
+Ah, that was a long journey
+
+516
+00:26:41,510 --> 00:26:42,936
+I am glad to be back home
+
+517
+00:26:43,630 --> 00:26:48,120
+I have an enormous haul of loot, but sadly still no Oblivion Frame
+
+518
+00:26:48,750 --> 00:26:50,968
+But luckily I do have enough books now
+
+519
+00:26:53,134 --> 00:26:55,928
+Cute little kitchen, needs a bit more lighting
+
+520
+00:26:56,238 --> 00:26:59,820
+Anyway, I am going to go gather up all the different crops I need
+
+521
+00:26:59,820 --> 00:27:01,620
+I'm gonna bone meal the shit out of them
+
+522
+00:27:01,620 --> 00:27:04,380
+I'm gonna get the maple syrup, the coconuts, everything
+
+523
+00:27:04,380 --> 00:27:06,471
+Everything can be bone mealed, which is really nice
+
+524
+00:27:06,638 --> 00:27:10,872
+and I will be back to craft all the foods required for a Healing Axe
+
+525
+00:27:23,470 --> 00:27:27,480
+I'm also slowly filling up this farm with rye just 'cause it looks nice
+
+526
+00:27:28,110 --> 00:27:30,520
+Not actually gonna be using much of this rye
+
+527
+00:27:31,214 --> 00:27:33,112
+In fact, I think I have everything I need
+
+528
+00:27:34,382 --> 00:27:35,480
+This should be everything
+
+529
+00:27:35,982 --> 00:27:38,808
+Let's do a little NEI auto crafting stress test, huh?
+
+530
+00:27:39,822 --> 00:27:44,184
+Let's see if I can craft all of this with one single button press
+
+531
+00:27:47,662 --> 00:27:48,568
+Almost, almost
+
+532
+00:27:48,878 --> 00:27:50,808
+Ah, and I had to do a little bit of cooking
+
+533
+00:27:51,054 --> 00:27:54,584
+so... wasn't totally NEI auto craftable in the first place
+
+534
+00:27:54,926 --> 00:27:56,216
+Last of the foods
+
+535
+00:27:58,574 --> 00:27:59,256
+Hunger no more
+
+536
+00:27:59,662 --> 00:28:03,352
+Now I did promise to show you the easy way to do this as well
+
+537
+00:28:03,662 --> 00:28:07,576
+and this has been possible ever since we got an enchantment table and a Division Sigil
+
+538
+00:28:07,790 --> 00:28:09,976
+Do be sure to armor up just a little bit
+
+539
+00:28:10,158 --> 00:28:13,272
+and get a crossbow or like a better weapon, something
+
+540
+00:28:13,582 --> 00:28:15,448
+'cause there's gonna be a little bit of a fight
+
+541
+00:28:15,758 --> 00:28:18,760
+I will go prepare the ritual, and I will meet you at midnight
+
+542
+00:28:18,760 --> 00:28:19,940
+It is currently sunrise
+
+543
+00:28:19,940 --> 00:28:22,392
+so... I guess I have to wait a little bit
+
+544
+00:28:22,990 --> 00:28:25,208
+Oh, but I'm so happy to have this now, oh my god
+
+545
+00:28:26,286 --> 00:28:28,423
+All right, here we are with the ritual setup
+
+546
+00:28:28,590 --> 00:28:31,448
+an enchantment table with eight redstone dust around it
+
+547
+00:28:31,950 --> 00:28:33,368
+with a willing sacrifice
+
+548
+00:28:33,934 --> 00:28:36,950
+You can check for conditions by shift right-clicking the enchantment table
+
+549
+00:28:36,950 --> 00:28:38,296
+with the Division Sigil
+
+550
+00:28:39,854 --> 00:28:42,840
+We'll know when the time is right, when this Division Sigil starts flashing
+
+551
+00:28:43,310 --> 00:28:45,560
+Uh, but until then I just need to kind of survive the night
+
+552
+00:28:45,560 --> 00:28:48,408
+I tried to turn off darker so that, uh...
+
+553
+00:28:49,294 --> 00:28:51,880
+you can see, because with the Hardcore Darkness
+
+554
+00:28:51,880 --> 00:28:53,784
+you literally can't see anything
+
+555
+00:28:54,030 --> 00:28:56,984
+I might also have to boost the light levels so you can see what's going on
+
+556
+00:28:57,390 --> 00:28:58,808
+but for now we're just waiting till midnight
+
+557
+00:28:59,438 --> 00:29:01,720
+I also have my Silk Touch excavator ready
+
+558
+00:29:01,720 --> 00:29:04,824
+because I want to gather some of the Cursed Earth that this is going to spawn
+
+559
+00:29:05,230 --> 00:29:07,000
+And now the Division Sigil is flashing
+
+560
+00:29:07,310 --> 00:29:08,920
+which means now is the right time
+
+561
+00:29:09,742 --> 00:29:12,024
+and all I need to do is kill the sheep
+
+562
+00:29:12,846 --> 00:29:14,520
+with a sword — don't do it with the crossbow
+
+563
+00:29:14,702 --> 00:29:15,576
+I learned this last time
+
+564
+00:29:25,134 --> 00:29:27,015
+Cursed Earth will continue to spawn mobs
+
+565
+00:29:27,182 --> 00:29:28,984
+so try to break as much of it as you can
+
+566
+00:29:29,550 --> 00:29:31,384
+It's also very useful because it spawns mobs
+
+567
+00:29:34,158 --> 00:29:35,693
+Okay, this is getting a little too hot
+
+568
+00:29:35,860 --> 00:29:37,886
+I'm gonna... I'm gonna leave
+
+569
+00:29:39,598 --> 00:29:42,310
+And come sunrise, the Cursed Earth will start burning
+
+570
+00:29:42,310 --> 00:29:45,624
+so you don't have an infinite amount of time to get this stuff
+
+571
+00:29:46,446 --> 00:29:48,088
+Trust me, it is absolutely worth getting
+
+572
+00:29:49,230 --> 00:29:50,730
+I might not use it for a few episodes
+
+573
+00:29:50,890 --> 00:29:53,176
+but I will definitely be using it to make a mob farm
+
+574
+00:29:55,598 --> 00:29:57,836
+Cool, a little bit less than a stack and a half. That's pretty good
+
+575
+00:29:58,036 --> 00:29:59,440
+This is pretty ugly
+
+576
+00:29:59,440 --> 00:30:00,376
+I need to fix this
+
+577
+00:30:00,718 --> 00:30:03,160
+But for now, I will tell you how to make a Healing Axe
+
+578
+00:30:03,160 --> 00:30:05,208
+with this new activated Division Sigil
+
+579
+00:30:05,646 --> 00:30:07,928
+This thing can be used to make Unstable Ingots
+
+580
+00:30:08,142 --> 00:30:09,272
+Be very careful with these
+
+581
+00:30:09,838 --> 00:30:12,920
+As soon as you close your crafting table, they will explode
+
+582
+00:30:13,486 --> 00:30:15,512
+After 10 seconds, they will explode
+
+583
+00:30:15,758 --> 00:30:18,616
+If you try to throw it on the ground, they will explode
+
+584
+00:30:18,894 --> 00:30:21,120
+So you need to do your craft within 10 seconds
+
+585
+00:30:21,120 --> 00:30:22,680
+You need to make the unstable ingots
+
+586
+00:30:22,680 --> 00:30:26,104
+and you need to use them in whatever you're trying to make within 10 seconds
+
+587
+00:30:26,382 --> 00:30:28,056
+10 seconds is longer than it sounds like
+
+588
+00:30:28,334 --> 00:30:31,832
+And basically, you will just use these ingots to craft a healing axe
+
+589
+00:30:32,366 --> 00:30:33,800
+You will also need some obsidian sticks
+
+590
+00:30:33,800 --> 00:30:36,220
+which you can make from obsidian tool rods
+
+591
+00:30:36,220 --> 00:30:38,680
+which you can get from casting obsidian
+
+592
+00:30:38,990 --> 00:30:41,080
+There used to be a bug with the unstable ingots
+
+593
+00:30:41,080 --> 00:30:43,832
+where if you shift-click them, they wouldn't explode
+
+594
+00:30:44,622 --> 00:30:46,008
+But that has since been fixed
+
+595
+00:30:46,350 --> 00:30:48,100
+They will now explode even if you shift-click them
+
+596
+00:30:48,100 --> 00:30:51,440
+So, don't shift-click like 26 of them into your inventory
+
+597
+00:30:51,440 --> 00:30:54,904
+and then be surprised when your head is found on the moon
+
+598
+00:30:55,278 --> 00:30:57,460
+I am actually not going to do that
+
+599
+00:30:57,460 --> 00:30:59,992
+I do still want this division sigil
+
+600
+00:31:00,366 --> 00:31:03,640
+but I won't be making another healing axe because I already have one
+
+601
+00:31:03,950 --> 00:31:07,620
+Now that I have achieved my goal for today, I will tend to my crops
+
+602
+00:31:07,620 --> 00:31:10,380
+I don't think any of them are harvestable right now
+
+603
+00:31:10,380 --> 00:31:11,700
+but I will tend to my crops
+
+604
+00:31:11,700 --> 00:31:13,528
+I will continue to spread these
+
+605
+00:31:13,710 --> 00:31:15,128
+and then next episode
+
+606
+00:31:15,790 --> 00:31:19,704
+we will continue on with more building and more progression
+
+607
+00:31:20,462 --> 00:31:21,912
+because the Steam Age factory has...
+
+608
+00:31:22,920 --> 00:31:24,216
+like no machines in it
+
+609
+00:31:24,654 --> 00:31:25,944
+We need to populate this place
+
+610
+00:31:26,542 --> 00:31:28,440
+and we need to light it up a little bit better
+
+611
+00:31:28,686 --> 00:31:30,072
+For now, thank you for watching
+
+612
+00:31:30,446 --> 00:31:32,960
+The reception to the series has been absolutely amazing
+
+613
+00:31:32,960 --> 00:31:37,560
+and the most impactful things you can do for me are to share the video and to comment
+
+614
+00:31:38,094 --> 00:31:39,960
+and like, and view it again and again
+
+615
+00:31:40,590 --> 00:31:41,272
+You know how it is
+
+616
+00:31:42,158 --> 00:31:42,904
+Right, Mr. Creeper?
+
+617
+00:31:44,398 --> 00:31:45,432
+I don't think he knows how it is
+
+618
+00:31:46,318 --> 00:31:47,256
+Anyway, see you next time
+
