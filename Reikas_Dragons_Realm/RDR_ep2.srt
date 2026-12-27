@@ -1,472 +1,452 @@
 1
-00:00:00,206 --> 00:00:00,920
+00:00:00,200 --> 00:00:00,900
 Welcome back!
 
 2
-00:00:01,422 --> 00:00:07,256
+00:00:01,400 --> 00:00:07,233
 Last episode we made a lot of cool machines powered by spinning cogs driven by a waterfall
 
 3
-00:00:07,438 --> 00:00:11,192
+00:00:07,433 --> 00:00:11,166
 however, the generator still couldn't power a Bedrock Breaker
 
 4
-00:00:11,694 --> 00:00:17,272
+00:00:11,666 --> 00:00:17,233
 To make more power, we can move on to the next manual, the ReactorCraft Handbook
 
 5
-00:00:17,742 --> 00:00:22,072
+00:00:17,733 --> 00:00:22,033
 This mod adds a lot of stuff, and we shall start from the fuel cores
 
 6
-00:00:22,862 --> 00:00:26,392
+00:00:22,833 --> 00:00:26,333
 To do that, we need some indium cadmium silver alloy
 
 7
-00:00:26,670 --> 00:00:28,920
+00:00:26,666 --> 00:00:28,900
 so we quickly process these ores
 
 8
-00:00:29,454 --> 00:00:30,840
+00:00:29,433 --> 00:00:30,800
 Once we have the raw ingots
 
 9
-00:00:31,140 --> 00:00:34,456
+00:00:31,133 --> 00:00:34,433
 we start heating up our blast furnace to do the alloy
 
 10
-00:00:34,990 --> 00:00:38,760
-And then we realize that our friction heater powered by waterfalls
+00:00:34,966 --> 00:00:40,966
+And then we realize that our friction heater powered by waterfalls can't reach a high enough temperature
 
 11
-00:00:38,760 --> 00:00:41,016
-can't reach a high enough temperature
-
-12
-00:00:41,806 --> 00:00:46,968
+00:00:41,800 --> 00:00:46,933
 So we transfer the power to our jet fuel production setup and stock up some of it
 
-13
-00:00:47,566 --> 00:00:48,760
+12
+00:00:47,566 --> 00:00:48,733
 Once we have enough
 
-14
-00:00:48,974 --> 00:00:51,370
+13
+00:00:48,966 --> 00:00:51,333
 we can use it to power some micro turbines
 
+14
+00:00:51,366 --> 00:00:57,966
+that will heat up a blast furnace to higher temperatures but still not high enough for our needs
+
 15
-00:00:51,370 --> 00:00:54,570
-that will heat up a blast furnace to higher temperatures
-
-16
-00:00:54,910 --> 00:00:58,008
-but still not high enough for our needs
-
-17
-00:00:58,638 --> 00:01:03,256
+00:00:58,633 --> 00:01:03,233
 And thus, we are forced into quickly crafting a normal-size gas turbine
 
-18
-00:01:03,630 --> 00:01:05,336
+16
+00:01:03,600 --> 00:01:05,300
 Now, as you can see
 
-19
-00:01:05,582 --> 00:01:08,632
+17
+00:01:05,566 --> 00:01:08,600
 that would be more than enough to drive a Bedrock Breaker
 
-20
-00:01:09,038 --> 00:01:11,410
+18
+00:01:09,033 --> 00:01:11,766
 However, this turbine eats a lot of fuel
 
-21
-00:01:11,410 --> 00:01:14,840
+19
+00:01:11,766 --> 00:01:14,800
 and the bedrock breaking process takes some time
 
-22
-00:01:15,246 --> 00:01:16,952
+20
+00:01:15,233 --> 00:01:16,933
 As the turbine speeds up
 
-23
-00:01:17,198 --> 00:01:20,440
+21
+00:01:17,166 --> 00:01:20,400
 even the gears gets so hot that we have sight issues
 
-24
-00:01:20,750 --> 00:01:23,896
+22
+00:01:20,733 --> 00:01:23,866
 But we finally managed to obtain the required alloy
 
-25
-00:01:24,526 --> 00:01:26,744
+23
+00:01:24,500 --> 00:01:26,700
 which we use for our fuel cores
 
-26
-00:01:27,054 --> 00:01:31,032
+24
+00:01:27,033 --> 00:01:31,000
 Now, to get proper fuel, we would need an isotope centrifuge
 
-27
-00:01:31,230 --> 00:01:33,208
+25
+00:01:31,200 --> 00:01:33,166
 but that is made out of bedrock stuff
 
-28
-00:01:33,806 --> 00:01:35,928
+26
+00:01:33,800 --> 00:01:35,900
 So we opt for the TRISO fuel
 
-29
-00:01:36,942 --> 00:01:39,064
+27
+00:01:36,933 --> 00:01:39,033
 which can be made with raw uranium
 
-30
-00:01:39,822 --> 00:01:43,960
+28
+00:01:39,800 --> 00:01:43,933
 Now we can start dropping our reactor cores and fill them with fuel
 
-31
-00:01:44,782 --> 00:01:48,088
+29
+00:01:44,766 --> 00:01:48,066
 However, even after filling 4 of these with TRISO
 
-32
-00:01:48,270 --> 00:01:50,264
+30
+00:01:48,266 --> 00:01:50,233
 the temperature still doesn't rise
 
-33
-00:01:51,086 --> 00:01:54,424
+31
+00:01:51,066 --> 00:01:54,400
 So, we grab them back and move to the next plan
 
-34
-00:01:55,150 --> 00:01:57,880
+32
+00:01:55,133 --> 00:01:57,833
 We upgrade the cores to pebble bed cores
 
-35
-00:01:58,510 --> 00:02:03,896
+33
+00:01:58,500 --> 00:02:03,866
 These are parts of the HTGR reactor, which also needs a CO2 heat exchanger
 
-36
-00:02:04,494 --> 00:02:05,816
+34
+00:02:04,466 --> 00:02:05,766
 To get the CO2
 
-37
-00:02:06,030 --> 00:02:10,430
+35
+00:02:06,000 --> 00:02:10,400
 we can put a gas collector over a furnace that is burning some carbon-based fuel
 
-38
-00:02:10,430 --> 00:02:12,350
+36
+00:02:10,400 --> 00:02:12,300
 and fill some tanks with it
 
-39
-00:02:12,910 --> 00:02:14,104
+37
+00:02:12,900 --> 00:02:14,066
 Once we have enough
 
-40
-00:02:14,286 --> 00:02:17,752
+38
+00:02:14,266 --> 00:02:18,133
 we can collect it and move to testing out our reactor components
 
-41
-00:02:18,830 --> 00:02:23,768
+39
+00:02:18,800 --> 00:02:23,733
 We start by laying down our cores and placing just one pebble inside one of them
 
-42
-00:02:24,366 --> 00:02:28,810
+40
+00:02:24,366 --> 00:02:29,266
 However, that barely manages to warm up our cores from the ambient temperature
 
-43
-00:02:29,110 --> 00:02:30,890
+41
+00:02:29,266 --> 00:02:31,166
 We can see the random heating bursts
 
-44
-00:02:30,890 --> 00:02:33,880
+42
+00:02:31,166 --> 00:02:33,833
 and then the temperature dropping back to ambient
 
-45
-00:02:34,254 --> 00:02:36,760
+43
+00:02:34,233 --> 00:02:36,733
 Now that we verified how that thing works
 
-46
-00:02:36,942 --> 00:02:38,250
+44
+00:02:36,933 --> 00:02:38,633
 we can feed the other cores
 
-47
-00:02:38,670 --> 00:02:42,712
+45
+00:02:38,933 --> 00:02:42,700
 But, to get a decent temperature, we should add some more
 
-48
-00:02:43,150 --> 00:02:45,464
+46
+00:02:43,133 --> 00:02:45,433
 And now our reactor can boil water
 
-49
-00:02:45,646 --> 00:02:48,888
+47
+00:02:45,633 --> 00:02:48,866
 but that is not the way this system is supposed to run
 
-50
-00:02:49,646 --> 00:02:55,128
+48
+00:02:49,633 --> 00:02:55,100
 Indeed, the heat isn't properly moving to a steam boiler placed nearby that kind of reactor
 
-51
-00:02:55,854 --> 00:03:00,312
+49
+00:02:55,833 --> 00:03:00,266
 A carbon dioxide heat exchanger can instead take the heat properly
 
-52
-00:03:00,910 --> 00:03:03,207
+50
+00:03:00,900 --> 00:03:03,166
 But, while we are getting some heat
 
-53
-00:03:03,374 --> 00:03:06,296
+51
+00:03:03,366 --> 00:03:06,266
 that is not enough to move a carbon dioxide loop
 
-54
-00:03:06,606 --> 00:03:10,520
+52
+00:03:06,600 --> 00:03:10,500
 We can make that work better by adding some insulation to the core
 
-55
-00:03:11,694 --> 00:03:14,040
+53
+00:03:11,666 --> 00:03:14,000
 Now that we are starting to heat it up more
 
-56
-00:03:14,222 --> 00:03:16,440
+54
+00:03:14,200 --> 00:03:16,400
 we can start building the CO2 loop
 
-57
-00:03:17,646 --> 00:03:20,630
+55
+00:03:17,633 --> 00:03:20,800
 We shall use Thermal Expansion pipes for that task
 
-58
-00:03:20,630 --> 00:03:24,280
+56
+00:03:20,800 --> 00:03:24,233
 since these don't require any weird pumping mechanics
 
-59
-00:03:25,230 --> 00:03:28,280
+57
+00:03:25,200 --> 00:03:28,233
 However, we are getting no output from the reactor
 
-60
-00:03:28,974 --> 00:03:32,630
-The issue is that we have to make the exchanger reach 800 degrees
+58
+00:03:28,966 --> 00:03:35,333
+The issue is that we have to make the exchanger reach 800 degrees before it starts emitting hot gas
 
-61
-00:03:32,630 --> 00:03:35,030
-before it starts emitting hot gas
-
-62
-00:03:36,302 --> 00:03:39,224
+59
+00:03:36,300 --> 00:03:39,200
 After a long wait, we managed to get there
 
-63
-00:03:39,438 --> 00:03:41,848
+60
+00:03:39,433 --> 00:03:41,833
 but that configuration is too slow
 
-64
-00:03:42,958 --> 00:03:45,272
+61
+00:03:42,933 --> 00:03:45,233
 And so we rearranged our reactor
 
-65
-00:03:46,350 --> 00:03:51,128
+62
+00:03:46,333 --> 00:03:51,100
 Now we can pipe our hot CO2 into an heat exchanger to boil water
 
-66
-00:03:51,726 --> 00:03:56,230
+63
+00:03:51,700 --> 00:03:56,433
 But that heat exchanger needs some rotational power to move around the fluids
 
-67
-00:03:56,530 --> 00:03:59,352
+64
+00:03:56,766 --> 00:03:59,300
 so we shall have a small motor set up beneath
 
-68
-00:04:00,046 --> 00:04:01,976
+65
+00:04:00,033 --> 00:04:01,933
 And while that was easy on the surface
 
-69
-00:04:02,190 --> 00:04:04,824
+66
+00:04:02,166 --> 00:04:04,800
 here where the ambient temperature is higher
 
-70
-00:04:05,006 --> 00:04:06,968
+67
+00:04:05,000 --> 00:04:06,933
 we end up blowing our motors
 
-71
-00:04:07,758 --> 00:04:10,040
-And thus we moved the motors for water production
+68
+00:04:07,733 --> 00:04:12,866
+And thus we moved the motors for water production and thermal exchanger rotational power
 
-72
-00:04:10,040 --> 00:04:12,620
-and thermal exchanger rotational power
-
-73
-00:04:12,620 --> 00:04:16,600
+69
+00:04:12,866 --> 00:04:16,566
 to a floor slightly higher where the temperature is manageable
 
-74
-00:04:17,454 --> 00:04:21,368
+70
+00:04:17,433 --> 00:04:21,333
 And thus we managed to extract the heat from the hot CO2
 
-75
-00:04:22,286 --> 00:04:24,888
+71
+00:04:22,266 --> 00:04:24,866
 which we shall transfer to our steam boiler
 
-76
-00:04:25,998 --> 00:04:29,720
+72
+00:04:25,966 --> 00:04:29,666
 While this takes the heat, we have to loop back the CO2
 
-77
-00:04:30,574 --> 00:04:33,976
+73
+00:04:30,566 --> 00:04:33,966
 Finally, we can take our steam with the apposite pipes
 
-78
-00:04:35,086 --> 00:04:38,060
+74
+00:04:35,066 --> 00:04:38,266
 This steam won't be moved inside a machinery UI
 
-79
-00:04:38,060 --> 00:04:41,368
+75
+00:04:38,266 --> 00:04:41,333
 but will have to be released back into the world with a grate
 
-80
-00:04:42,478 --> 00:04:45,880
+76
+00:04:42,466 --> 00:04:45,866
 And releasing it like that in this place was not a good idea
 
-81
-00:04:46,574 --> 00:04:48,056
+77
+00:04:46,566 --> 00:04:48,033
 Now, to get rid of it
 
-82
-00:04:48,238 --> 00:04:51,224
+78
+00:04:48,233 --> 00:04:51,200
 we can dig a chimney and let it free to go to the sky
 
-83
-00:04:52,046 --> 00:04:55,768
+79
+00:04:52,033 --> 00:04:55,733
 However, while it looks really cool and fun, it is laggy
 
-84
-00:04:56,398 --> 00:04:59,000
+80
+00:04:56,366 --> 00:04:58,966
 So, as suggested by the handbook
 
-85
-00:04:59,214 --> 00:05:03,032
+81
+00:04:59,200 --> 00:05:03,000
 we should use a condenser that will also help us recover some water
 
-86
-00:05:03,406 --> 00:05:06,072
+82
+00:05:03,400 --> 00:05:06,066
 Anyways, before voiding that steam
 
-87
-00:05:06,318 --> 00:05:08,344
+83
+00:05:06,300 --> 00:05:08,300
 we shall make it collide with a turbine
 
-88
-00:05:08,654 --> 00:05:12,600
+84
+00:05:08,633 --> 00:05:12,566
 so it is time to use half of our stocked-up steel to make a turbine
 
-89
-00:05:12,910 --> 00:05:15,495
+85
+00:05:12,900 --> 00:05:15,466
 but a single turbine looks kind of lame
 
-90
-00:05:15,662 --> 00:05:19,512
+86
+00:05:15,633 --> 00:05:19,466
 So we shall use the other half of our steel to make a second segment
 
-91
-00:05:19,982 --> 00:05:22,776
+87
+00:05:19,966 --> 00:05:22,733
 Now, while it looks better than the single one
 
-92
-00:05:22,958 --> 00:05:28,088
+88
+00:05:22,933 --> 00:05:28,033
 it is still lame compared to the full-size, 5 segments complete turbine
 
-93
-00:05:28,302 --> 00:05:29,944
+89
+00:05:28,300 --> 00:05:29,933
 but we got to make that be enough
 
-94
-00:05:30,286 --> 00:05:34,968
+90
+00:05:30,266 --> 00:05:34,933
 All we have left to do is to release some steam beneath it and look at it go
 
-95
-00:05:35,630 --> 00:05:39,992
+91
+00:05:35,600 --> 00:05:39,933
 Now, before using that power, we have to do some issue fixing
 
-96
-00:05:40,334 --> 00:05:42,264
+92
+00:05:40,333 --> 00:05:42,233
 such as refueling our reactor
 
-97
-00:05:42,830 --> 00:05:45,976
+93
+00:05:42,800 --> 00:05:45,933
 finding out why our heat exchanger doesn't work
 
-98
-00:05:46,510 --> 00:05:48,970
-going head deep into steamy hot situations
+94
+00:05:46,500 --> 00:05:49,466
+going head deep into steamy hot situations 
 
-99
-00:05:48,970 --> 00:05:53,688
+95
+00:05:49,466 --> 00:05:53,666
 to clean up the steam that putted out the fire that kept our engines spinning
 
-100
-00:05:54,350 --> 00:05:58,680
+96
+00:05:54,333 --> 00:05:58,633
 until we finally managed to make everything work again and spin up our turbine
 
-101
-00:05:59,150 --> 00:06:00,408
+97
+00:05:59,133 --> 00:06:00,366
 for a few seconds
 
-102
-00:06:00,590 --> 00:06:01,990
+98
+00:06:00,566 --> 00:06:02,200
 then we run out of water
 
-103
-00:06:01,990 --> 00:06:06,360
+99
+00:06:02,200 --> 00:06:06,333
 and even 2 upgraded aqueous accumulator couldn't keep up with it
 
-104
-00:06:06,830 --> 00:06:10,360
+100
+00:06:06,800 --> 00:06:10,300
 We could retrieve water using a condenser and a pressurizer
 
-105
-00:06:10,574 --> 00:06:14,680
+101
+00:06:10,566 --> 00:06:14,666
 but we are already making enough power for powering a Bedrock Breaker
 
-106
-00:06:15,182 --> 00:06:17,950
+102
+00:06:15,166 --> 00:06:17,933
 And that bottleneck will also help us preserve heat
 
-107
-00:06:17,950 --> 00:06:21,880
+103
+00:06:17,933 --> 00:06:21,833
 and thus make our fuel last longer in form of buffered CO2
 
-108
-00:06:23,406 --> 00:06:26,340
+104
+00:06:23,400 --> 00:06:26,733
 Anyways, now that our turbine is running steady
 
-109
-00:06:26,340 --> 00:06:29,528
+105
+00:06:26,733 --> 00:06:29,500
 and at a power level high enough for a Bedrock Breaker
 
-110
-00:06:29,710 --> 00:06:31,992
+106
+00:06:29,700 --> 00:06:31,966
 we can start digging some bedrock
 
-111
-00:06:33,006 --> 00:06:36,920
+107
+00:06:33,000 --> 00:06:36,900
 This is a slow process that will take about 4 minutes for each block
 
-112
-00:06:37,326 --> 00:06:39,064
+108
+00:06:37,300 --> 00:06:39,033
 and will yield 2 dusts
 
-113
-00:06:39,310 --> 00:06:42,168
+109
+00:06:39,300 --> 00:06:42,133
 half of the required for a bedrockium alloy ingot
 
-114
-00:06:42,926 --> 00:06:46,610
-While we wait, we can try to see if we can power a second turbine
+110
+00:06:42,900 --> 00:06:48,700
+While we wait, we can try to see if we can power a second turbine with the gas coming out of the chimney
 
-115
-00:06:46,610 --> 00:06:48,728
-with the gas coming out of the chimney
-
-116
-00:06:48,974 --> 00:06:50,712
+111
+00:06:48,966 --> 00:06:50,700
 but it looks like it won't work
 
-117
-00:06:51,758 --> 00:06:53,752
+112
+00:06:51,733 --> 00:06:53,700
 Going back to our Bedrock Breaker
 
-118
-00:06:53,934 --> 00:06:56,984
+113
+00:06:53,933 --> 00:06:56,966
 we now have enough bedrock dust to make one ingot
 
