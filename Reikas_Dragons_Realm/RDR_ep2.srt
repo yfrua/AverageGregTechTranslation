@@ -1,6 +1,6 @@
 1
 00:00:00,200 --> 00:00:00,900
-Welcome back!
+Welcome back
 
 2
 00:00:01,400 --> 00:00:07,233
@@ -8,7 +8,7 @@ Last episode we made a lot of cool machines powered by spinning cogs driven by a
 
 3
 00:00:07,433 --> 00:00:11,166
-however, the generator still couldn't power a Bedrock Breaker
+However, the generator still couldn't power a Bedrock Breaker
 
 4
 00:00:11,666 --> 00:00:17,233
